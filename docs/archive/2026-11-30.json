@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 06:39 KST",
+  "generated_at": "2026-11-30 07:35 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -15,7 +15,8 @@
       "related_article_urls": [
         "https://it.chosun.com/news/articleView.html?idxno=3000000002036",
         "https://www.edaily.co.kr/News/Read?newsId=01131606645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "https://www.edaily.co.kr/News/Read?newsId=01249686645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+        "https://www.edaily.co.kr/News/Read?newsId=01249686645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880043.html"
       ]
     },
     {
@@ -175,6 +176,25 @@
     "corp": [
       {
         "top": true,
+        "headline": "[Invest]대기업들에 여전히 인기많은 PRS…IB들 영업도 활발",
+        "source": "인베스트조선",
+        "pubDate": "2026-11-30",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-11-30T07:02:00+09:00",
+        "summary": [
+          "PRS는 지분 매각 없이 대규모 투자와 계열사 지원, 재무구조 개선용 자금 조달 수단으로 대기업에 인기 있음.",
+          "올해 조달금리 상승과 회사채 시장 변동성 확대가 PRS 활용 증가에 영향을 미침.",
+          "IB들은 PRS 관련 영업 활동을 활발히 진행하며 대기업 고객 대상 서비스를 확대하는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/11/28/2026112880043.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "SK·한투지주·다우기술, 12월 첫주 회사채 최대 1조 ‘노크’",
         "source": "이데일리",
         "pubDate": "2026-11-29",
@@ -196,6 +216,25 @@
     "ma": [
       {
         "top": true,
+        "headline": "갈림길 선 가상자산거래소…매각·M&A·경쟁력 '삼중고'",
+        "source": "머니투데이",
+        "pubDate": "2026-11-29",
+        "pubTime": "15:45 KST",
+        "publishedAt": "2026-11-29T15:45:00+09:00",
+        "summary": [
+          "가상자산거래소들이 매각, M&A, 경쟁력 확보라는 삼중고에 직면하며 갈림길에 서 있는 상황임.",
+          "지분 매각 부담과 위헌 논란이 겹치면서 전략적 투자자 유치 및 기업결합과 투자유치가 위축되는 구체적 배경임.",
+          "이로 인해 사업 다각화에 제약이 생겨 가상자산거래소들의 미래 경쟁력 확보와 지속가능성에 대한 관전 쟁점이 부각됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/stock/2026/11/29/2026112714271015562",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "국경 간 M&A에 프랜차이즈 계약까지 얽힌 KFC 인수…화우, '올해의 자문...",
         "source": "한국경제",
         "pubDate": "2026-11-29",
@@ -356,6 +395,25 @@
     "peer": [
       {
         "top": true,
+        "headline": "[두 개의 NCR] 3000% 대형 증권사, 옛 기준으론 '최하위권'…메리츠는 이...",
+        "source": "블로터",
+        "pubDate": "2026-11-30",
+        "pubTime": "07:30 KST",
+        "publishedAt": "2026-11-30T07:30:00+09:00",
+        "summary": [
+          "3000% 대형 증권사, 옛 기준으론 '최하위권'…메리츠는 이",
+          "증권사 건전성 지표인 순자본비율(NCR)은 2016년 산식이 바뀐 뒤 대형사일수록 수천%대로 불어나 회사별",
+          "지표로 증권사 자본을 평가한다. 금융위원회도 종합금융투자사업자(종투사)에 차별화된 자본규제를"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679734",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "\"이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되...",
         "source": "한국경제",
         "pubDate": "2026-11-30",
@@ -554,6 +612,25 @@
     "other": [
       {
         "top": true,
+        "headline": "트럼프·밴스, 약 11개월 만 골프 회동…엔비디아 청문회 대비?",
+        "source": "뉴시스",
+        "pubDate": "2026-11-30",
+        "pubTime": "07:06 KST",
+        "publishedAt": "2026-11-30T07:06:29+09:00",
+        "summary": [
+          "트럼프·밴스, 약 11개월 만 골프 회동…엔비디아 청문회 대비?",
+          "AP통신에 따르면 백악관은 두 사람이 이날 오전 플로리다주 웨스트 팜비치에 있는 트럼프 대통령 소유 골프장에서 함께 라운딩을 즐겼다고 발표했다",
+          "다만 AP통신은 \"백악관이 엔비디아 개입과 관련해 의회 조사를 앞둔 상황\"이라는 점에 주목했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261130_0003887907",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "AI 패권 외치던 트럼프, AI 발목 잡나... ‘럭비공 발언’에 업계·공급...",
         "source": "조선일보",
         "pubDate": "2026-11-30",
