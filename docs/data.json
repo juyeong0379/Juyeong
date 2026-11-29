@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 11:39 KST",
+  "generated_at": "2026-11-29 11:44 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -225,6 +225,25 @@
         "url": "https://www.newsis.com/view/NISX20261127_0003886621",
         "edition": "0730",
         "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌파구 찾는다",
+        "source": "뉴시스",
+        "pubDate": "2026-11-28",
+        "pubTime": "12:00 KST",
+        "publishedAt": "2026-11-28T12:00:00+09:00",
+        "summary": [
+          "삼성전자와 LG전자가 중국 경쟁 심화와 원가 부담 증가에 대응하기 위해 내년부터 B2B 사업을 강화하며 빌딩 및 AI 데이터센터 솔루션 사업에 집중한다.",
+          "삼성전자는 생활가전 사업부를 생활가전팀과 냉난방공조팀으로 분리해 전문성을 강화하고, 2400억원 규모 광주 공조 생산라인 착공으로 AI 데이터센터 냉각수 분배장치 등을 생산한다.",
+          "중앙공조 시장 집중 공략과 B2B 사업 확대가 삼성전자와 LG전자의 가전사업 수익성 제고 전략이자 성장동력으로 작용할지 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261127_0003886655",
+        "edition": "0730",
+        "editionLabel": "07:30"
       }
     ],
     "hana": [],
@@ -308,6 +327,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453033",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[주간증시전망] 청문회·GTC까지 ‘젠슨 황 위크’… 반도체주 촉각",
+        "source": "조선비즈",
+        "pubDate": "2026-11-29",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-11-29T06:01:00+09:00",
+        "summary": [
+          "청문회·GTC까지 ‘젠슨 황 위크’… 반도체주 촉각",
+          "인공지능(AI) 산업의 성장 경로를 둘러싼 불확실성이 글로벌 증시에 공포 심리를 키우는 가운데,",
+          "젠슨 황의 청문회 발언과 GTC에서 공개될 메시지가 시장의 방향을 가를 변수로 떠올랐다. 국내외 주요 경제지표도 잇따라"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/stock_general/2026/11/29/ZW4VTUZA6ZFSLOU262PPKBXYNM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
         "edition": "0730",
         "editionLabel": "07:30"
       },
