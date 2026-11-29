@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 12:03 KST",
+  "generated_at": "2026-11-29 12:11 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -88,6 +88,25 @@
     "ecm": [
       {
         "top": true,
+        "headline": "앤트로픽 공모가마저 깨졌는데…줄줄이 베팅 나선 이유 [이수의 ETF줌인...",
+        "source": "한국경제",
+        "pubDate": "2026-11-28",
+        "pubTime": "15:01 KST",
+        "publishedAt": "2026-11-28T15:01:00+09:00",
+        "summary": [
+          "앤트로픽이 나스닥 상장 후 4거래일 만에 공모가를 하회하는 주가 흐름을 보였다.",
+          "국내 자산운용사들이 투자자 기대에 못 미치는 상황에서도 자사 상장지수펀드(ETF)에 앤트로픽 주식을 계속 편입했다.",
+          "앤트로픽 주가 부진에도 불구하고 국내 자산운용사의 연이은 베팅이 향후 ETF 운용 전략과 투자자 신뢰 회복의 관전 포인트로 부각되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026112752156",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "공모주 냉기 속 이어지는 연말 IPO…다음 주 8곳 기관 평가",
         "source": "파이낸셜뉴스",
         "pubDate": "2026-11-28",
@@ -182,6 +201,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.news1.kr/industry/general-industry/6368567",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "伊 요트업체 경영권 분쟁에 소환된 '안보'…中 자본 사후심사의 딜레마",
+        "source": "머니투데이",
+        "pubDate": "2026-11-29",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-11-29T06:00:00+09:00",
+        "summary": [
+          "중국 자본의 약 2억1000만달러 규모 이탈리아 요트업체 매각 사례가 국가 안보 우려로 경영권 분쟁에 소환됨.",
+          "중국 항공방산그룹 AVIC의 자회사 CAIGA가 2011년에 해당 요트업체를 인수하는 과정에서 우회 M&A 심사 대상이 됨.",
+          "국가핵심기술 기업에 집중된 우회 M&A 규제는 중국 자본 투자에 대한 사후심사의 딜레마와 정책 적용 범위 제한을 야기함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/world/2026/11/29/2026112610092630838",
         "edition": "0730",
         "editionLabel": "07:30"
       },
