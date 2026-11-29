@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-11-29 18:57 KST",
+  "generated_at": "2026-11-30 06:39 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
   ],
-  "reports": [],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "2026년 10월 금융시장 동향",
+      "source": "한국은행",
+      "date": "2026-11-11",
+      "url": "https://www.bok.or.kr/portal/bbs/P0002017/view.do?menuNo=200365&nttId=11066469",
+      "type": "금융시장 보고서",
+      "related_article_urls": [
+        "https://it.chosun.com/news/articleView.html?idxno=3000000002036",
+        "https://www.edaily.co.kr/News/Read?newsId=01131606645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.edaily.co.kr/News/Read?newsId=01249686645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      ]
+    },
+    {
+      "id": "report-2",
+      "title": "AI 산업 자금조달의 주요 특징과 리스크 평가",
+      "source": "한국은행",
+      "date": "2026-10-27",
+      "url": "https://www.bok.or.kr/portal/bbs/B0000565/view.do?menuNo=201757&nttId=11065947",
+      "type": "국제경제이슈",
+      "related_article_urls": [
+        "https://www.khan.co.kr/article/202611291507001",
+        "https://www.mk.co.kr/article/12221217",
+        "https://www.news1.kr/economy/trend/6369612",
+        "https://www.newsis.com/view/NISX20261129_0003887377"
+      ]
+    }
+  ],
   "sections": [
     {
       "key": "ecm",
@@ -88,58 +116,58 @@
     "ecm": [
       {
         "top": true,
-        "headline": "앤트로픽 공모가마저 깨졌는데…줄줄이 베팅 나선 이유 [이수의 ETF줌인...",
-        "source": "한국경제",
-        "pubDate": "2026-11-28",
-        "pubTime": "15:01 KST",
-        "publishedAt": "2026-11-28T15:01:00+09:00",
+        "headline": "‘5G 장비업체’ 유캐스트 코스닥 상장…9곳 수요예측 시험대 [이번주 ...",
+        "source": "서울경제",
+        "pubDate": "2026-11-30",
+        "pubTime": "06:21 KST",
+        "publishedAt": "2026-11-30T06:21:00+09:00",
         "summary": [
-          "앤트로픽이 나스닥 상장 후 4거래일 만에 공모가를 하회하는 주가 흐름을 보였다.",
-          "국내 자산운용사들이 투자자 기대에 못 미치는 상황에서도 자사 상장지수펀드(ETF)에 앤트로픽 주식을 계속 편입했다.",
-          "앤트로픽 주가 부진에도 불구하고 국내 자산운용사의 연이은 베팅이 향후 ETF 운용 전략과 투자자 신뢰 회복의 관전 포인트로 부각되고 있다."
+          "5G 장비업체 유캐스트가 이번 주 코스닥 상장 데뷔전을 치르는 핵심 사건.",
+          "이번 주(11월 30~12월 4일) IPO 시장에서 유캐스트를 포함해 9곳이 기관 수요예측을 진행하며 6곳이 상장 중도 철회함.",
+          "유캐스트의 상장은 최근 경색된 IPO 시장에서 9곳 수요예측 시험대 역할이 되며 투자자 관심이 집중됨."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.hankyung.com/article/2026112752156",
+        "url": "https://www.sedaily.com/article/20120284?ref=naver",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "공모주 냉기 속 이어지는 연말 IPO…다음 주 8곳 기관 평가",
-        "source": "파이낸셜뉴스",
-        "pubDate": "2026-11-28",
-        "pubTime": "10:07 KST",
-        "publishedAt": "2026-11-28T10:07:00+09:00",
+        "headline": "이익 잘 내는 기업, 시총 줄어도 상장폐지 당하지 않는다",
+        "source": "동아일보",
+        "pubDate": "2026-11-30",
+        "pubTime": "04:32 KST",
+        "publishedAt": "2026-11-30T04:32:00+09:00",
         "summary": [
-          "공모주 냉기 속 이어지는 연말 IPO…다음 주 8곳 기관 평가",
-          "국내 기업공개(IPO) 시장에서 일반청약 미달 사례가 나온 것은 약 3년 10개월 만이다",
-          "화이트해커 솔루션 자동화 기업 엔키화이트햇은 오는 30일 공모가를 결정하고 12월 1~2일 일반청약을 진행한다. 희망 공모가는"
+          "내년부터 코스피는 시가총액이 300억 원 미만이어도 연간 30억 원 이상 이익을 내는 상장사가 상장폐지에서 제외된다.",
+          "코스닥은 시가총액 200억 원 미만이어도 연간 10억 원 이상 이익을 낼 경우 상장폐지 대상에서 제외하는 기준을 적용한다.",
+          "이 제도 변경으로 관리 종목에서 탈출이 용이해지고 한국거래소의 상장폐지 결정에 영향이 기대된다."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.fnnews.com/news/202611281001389053",
+        "url": "https://www.donga.com/news/Economy/article/all/20261130/135111745/2",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "[IPO챗] 연말 IPO 한파 속 내주 8개사 수요예측 예정",
-        "source": "연합뉴스",
-        "pubDate": "2026-11-28",
-        "pubTime": "09:00 KST",
-        "publishedAt": "2026-11-28T09:00:00+09:00",
+        "headline": "시총 미달해도 이익 내면 상장폐지 면한다…상폐 요건 대폭 완화",
+        "source": "동아일보",
+        "pubDate": "2026-11-29",
+        "pubTime": "14:50 KST",
+        "publishedAt": "2026-11-29T14:50:00+09:00",
         "summary": [
-          "국내 IPO 시장에서 일반청약 미달이 약 3년 10개월 만에 발생하여 투자심리 위축 현상이 확인됨",
-          "최근 IPO 시장에서 당초 다음 주 예정된 공모 일정이 연기 또는 취소되는 사례가 발생함",
-          "연말 IPO 한파 속에서 내주 8개사의 수요예측이 예정되어 업계의 관심이 집중됨"
+          "내년부터 시가총액 기준 미달 기업도 일정 이익 기준 충족 시 상장폐지가 면제되는 상장폐지 요건 완화 시행.",
+          "코스피 상장사는 시가총액 300억 원 미만이어도 연간 30억 원 이상의 이익을 내면, 코스닥은 시가총액 200억 원 미만에 연간 10억 원 이상 이익 시 해당됨.",
+          "한국거래소의 상장폐지 결정 기준 완화로 관리 종목에서 보다 용이하게 탈피할 수 있는 변화가 기대됨."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.yna.co.kr/view/AKR20261127122000008?input=1195m",
+        "url": "https://www.donga.com/news/Economy/article/all/20261129/135109407/1",
         "edition": "0730",
         "editionLabel": "07:30"
       }
@@ -147,39 +175,20 @@
     "corp": [
       {
         "top": true,
-        "headline": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
-        "source": "연합뉴스",
+        "headline": "SK·한투지주·다우기술, 12월 첫주 회사채 최대 1조 ‘노크’",
+        "source": "이데일리",
         "pubDate": "2026-11-29",
-        "pubTime": "06:25 KST",
-        "publishedAt": "2026-11-29T06:25:00+09:00",
+        "pubTime": "09:11 KST",
+        "publishedAt": "2026-11-29T09:11:00+09:00",
         "summary": [
-          "보험사들이 금리 부담에도 불구하고 하반기 들어 후순위채 발행을 재개해 자본확충에 나서는 변화가 확인됨.",
-          "올해 상반기에는 후순위채 발행이 크게 줄었으나 하반기에 발행이 다시 증가하는 현상이 배경임.",
-          "연말을 앞두고 보험사들의 자본확충을 위한 후순위채 발행 확대가 관전 쟁점임."
+          "SK·한투지주·다우기술, 12월 첫주 회사채 최대 1조 ‘노크’",
+          "다우기술은 12월 1일 3년 단일물로 총 1000억원 규모 회사채 발행을 위한 수요예측을 진행한다",
+          "수요예측 결과에 따라 최대 2000억원까지 증액할 수 있다. 희망 금리밴드는 개별 민간채권평가사 평균금리(민평금리)"
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.yna.co.kr/view/AKR20261128031000008",
-        "edition": "0730",
-        "editionLabel": "07:30"
-      },
-      {
-        "top": false,
-        "headline": "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-        "source": "연합뉴스",
-        "pubDate": "2026-11-29",
-        "pubTime": "06:20 KST",
-        "publishedAt": "2026-11-29T06:20:01+09:00",
-        "summary": [
-          "증안펀드 가동 논의에 채권시장도 촉각…추가 출자 규모가 변수",
-          "(서울=연합뉴스) 강수지 기자 = 증권시장안정펀드(증안펀드) 가동 및 확대",
-          "논의에 채권시장도 촉각을 곤두세우고 있다. 펀드에 참여한 금융회사가"
-        ],
-        "summary_mode": "preview_digest",
-        "insight": "",
-        "reporter": "",
-        "url": "https://www.yna.co.kr/view/AKR20261128018400008",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01249686645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "edition": "0730",
         "editionLabel": "07:30"
       }
@@ -187,140 +196,199 @@
     "ma": [
       {
         "top": true,
-        "headline": "'실탄 215조' 삼성, M&A 조직 격상…추가 '빅딜' 속도 낸다",
-        "source": "뉴스1",
+        "headline": "국경 간 M&A에 프랜차이즈 계약까지 얽힌 KFC 인수…화우, '올해의 자문...",
+        "source": "한국경제",
         "pubDate": "2026-11-29",
-        "pubTime": "07:00 KST",
-        "publishedAt": "2026-11-29T07:00:00+09:00",
+        "pubTime": "09:01 KST",
+        "publishedAt": "2026-11-29T09:01:00+09:00",
         "summary": [
-          "실탄 215조' 삼성, M&A 조직 격상…추가 '빅딜' 속도 낸다",
-          "삼성전자(005930)가 반도체 호황에 힘입어 215조 원에 육박하는 현금성 자산을 확보한 데 이어 인수합병(M&A)",
-          "앞서 정기 임원 인사에서 AI·로봇 분야 투자와 M&A를 이끌어 온 외국인 임원 마띠유 아포테커 기업개발그룹"
+          "법무법인 화우가 올해의 자문으로 선정되며 인수합병(M&A) 자문 시장에서 입지를 강화한 사실.",
+          "국경 간 거래 중심의 크로스보더 자문 시장이 확대되고 있으며 해외 투자자의 국내 기업 인수와 글로벌 프랜차이즈 계약이 주요 분야임.",
+          "화우의 성과는 국내 M&A 시장 내 글로벌 투자 및 프랜차이즈 확대의 관전 포인트로 평가됨."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.news1.kr/industry/general-industry/6368567",
+        "url": "https://magazine.hankyung.com/business/article/202611261317b",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "伊 요트업체 경영권 분쟁에 소환된 '안보'…中 자본 사후심사의 딜레마",
-        "source": "머니투데이",
+        "headline": "보로노이, 5회차 CB 속 공동매각권…1년 내 M&A 가능성 염두?",
+        "source": "이데일리",
         "pubDate": "2026-11-29",
-        "pubTime": "06:00 KST",
-        "publishedAt": "2026-11-29T06:00:00+09:00",
+        "pubTime": "07:43 KST",
+        "publishedAt": "2026-11-29T07:43:00+09:00",
         "summary": [
-          "중국 자본의 약 2억1000만달러 규모 이탈리아 요트업체 매각 사례가 국가 안보 우려로 경영권 분쟁에 소환됨.",
-          "중국 항공방산그룹 AVIC의 자회사 CAIGA가 2011년에 해당 요트업체를 인수하는 과정에서 우회 M&A 심사 대상이 됨.",
-          "국가핵심기술 기업에 집중된 우회 M&A 규제는 중국 자본 투자에 대한 사후심사의 딜레마와 정책 적용 범위 제한을 야기함."
-        ],
-        "summary_mode": "preview_digest",
-        "insight": "",
-        "reporter": "",
-        "url": "https://www.mt.co.kr/world/2026/11/29/2026112610092630838",
-        "edition": "0730",
-        "editionLabel": "07:30"
-      },
-      {
-        "top": false,
-        "headline": "중앙그룹 두 번째 대형 매각 시험대…SK호라이즌 거래 종결도 관심 [M&A...",
-        "source": "매일경제",
-        "pubDate": "2026-11-28",
-        "pubTime": "19:59 KST",
-        "publishedAt": "2026-11-28T19:59:00+09:00",
-        "summary": [
-          "다음주 인수·합병(M&A) 시장에서는 중앙그룹 회생 일정이 잇따라 돌아온다",
-          "JTBC, 4일 인수의향서 마감…중앙일보 이어 두 번째 시험대 28일 투자은행(IB)업계에 따르면 JTBC는 다음달 4일 인수의향서(LOI) 접수를 마감한다",
-          "앞서 중앙일보는 이달 5일 다우·CJ 컨소시엄과 5200억원 규모 조건부 신주인수계약을 체결했다"
+          "[이데일리 김새미 기자] 보로노이(310210)가 최근 발행을 결정한 527억원 규모의 신규 CB에서는 기존 콜옵션을 없애고 인수인의 공동매각청구권을 신설했다",
+          "회사는 1년 이내 인수합병(M&A) 가능성까지 고려한 투자자 보호 장치라는 입장이다",
+          "(자료=금융감독원 전자공시시스템) 23일 금융감독원 전자공시시스템에 따르면 보로노이는 지난 13일 527억원 규모의 5회차 CB 발행을 결정했다"
         ],
         "summary_mode": "source_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.mk.co.kr/article/12220763",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01131606645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "edition": "0730",
         "editionLabel": "07:30"
       }
     ],
-    "re": [],
+    "re": [
+      {
+        "top": true,
+        "headline": "CJ대한통운, 인천항에 국내 첫 해상 복합물류센터…\"아시아 허브 겨냥\"",
+        "source": "뉴시스",
+        "pubDate": "2026-11-29",
+        "pubTime": "13:40 KST",
+        "publishedAt": "2026-11-29T13:40:47+09:00",
+        "summary": [
+          "CJ대한통운이 인천항 아암물류2단지에 국내 최초 해상 기반 전자상거래 복합물류센터 '아암해상특송센터'를 구축해 운영에 들어감.",
+          "연면적 2만9090㎡ 규모로 하루 최대 18만 건 특송 화물을 처리하며, 중국발 상품이 센터를 통해 3일 만에 국내 소비자에게 도착하는 시스템을 갖춤.",
+          "이 센터는 중국과의 정기 카페리 항로를 활용해 아시아 전자상거래 물류 허브로서의 역할을 목표로 하며, 역직구와 글로벌 권역형 물류센터 사업 추진이 다음 과제로 확인됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261129_0003887602",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "infra": [
       {
         "top": true,
-        "headline": "'1단계만 15조·최대 120조'…허태수號 GS그룹, 동해 1.2GW AI데이터센터 첫 삽",
-        "source": "뉴시스",
-        "pubDate": "2026-11-28",
-        "pubTime": "12:05 KST",
-        "publishedAt": "2026-11-28T12:05:00+09:00",
+        "headline": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’...",
+        "source": "매일경제",
+        "pubDate": "2026-11-29",
+        "pubTime": "20:52 KST",
+        "publishedAt": "2026-11-29T20:52:00+09:00",
         "summary": [
-          "GS그룹은 강원 동해시 북평제2일반산업단지에서 인공지능(AI) 데이터센터 1단계 사업 착공식을 진행해 1.2GW 규모 데이터센터 건설에 돌입함.",
-          "총 2.4GW 규모로 계획된 AI 데이터센터는 1단계에서 1.2GW를 우선 구축하며, 8만평 부지에 700MW와 500MW 센터 두 구역으로 나누어 건설 중임.",
-          "GS는 2028년 2분기 100MW급 첫 데이터센터 준공을 시작으로 2029년까지 순차 가동할 예정이며, 이를 통해 국내 AI 산업에서 글로벌 허브 도약을 목표로 함."
+          "中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’",
+          "밀수 어려운 블랙웰, 中서 발견 정부 허가 없인 中수출 불가 장비 담보로 금융 대출까지 젠슨 황 복귀에",
+          "앨리스 황이 2023년 싱가포르에서 설립한 메가스피드는 이듬해 투자자들에게 이 시설을 자사 최대 데이터센터"
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.newsis.com/view/NISX20261127_0003886621",
+        "url": "https://www.mk.co.kr/article/12221217",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌파구 찾는다",
+        "headline": "삼성 충청 반도체 이어 GS 동해 데이터센터도 첫 삽…3대 '메가프로젝트' 본격화",
         "source": "뉴시스",
-        "pubDate": "2026-11-28",
-        "pubTime": "12:00 KST",
-        "publishedAt": "2026-11-28T12:00:00+09:00",
+        "pubDate": "2026-11-29",
+        "pubTime": "15:52 KST",
+        "publishedAt": "2026-11-29T15:52:56+09:00",
         "summary": [
-          "삼성전자와 LG전자가 중국 경쟁 심화와 원가 부담 증가에 대응하기 위해 내년부터 B2B 사업을 강화하며 빌딩 및 AI 데이터센터 솔루션 사업에 집중한다.",
-          "삼성전자는 생활가전 사업부를 생활가전팀과 냉난방공조팀으로 분리해 전문성을 강화하고, 2400억원 규모 광주 공조 생산라인 착공으로 AI 데이터센터 냉각수 분배장치 등을 생산한다.",
-          "중앙공조 시장 집중 공략과 B2B 사업 확대가 삼성전자와 LG전자의 가전사업 수익성 제고 전략이자 성장동력으로 작용할지 관전 포인트다."
+          "정부의 3대 메가프로젝트 반도체, 피지컬 AI, AI 데이터센터가 삼성과 GS의 잇따른 착공으로 실행 국면에 진입함.",
+          "삼성의 충청권 투자계획은 총 144조원으로 계열사별로 삼성전자 60조원, 삼성디스플레이 67조원, 삼성SDI 9조원, 삼성전기 8조원이며 각 사별 생산라인 확충에 착수함.",
+          "충청권에서 삼성 4개사와 SK하이닉스, SK텔레콤, 셀트리온, 네이버 등 8개 기업이 10개 사업을 추진하며, GS도 강원 동해시에서 AI 데이터센터 착공식을 연 것이 주요 관전 포인트임."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.newsis.com/view/NISX20261127_0003886655",
+        "url": "https://www.newsis.com/view/NISX20261129_0003887377",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드, 새만금 GPU 도입에 2조2000억 지원···현대차그룹 ‘피...",
+        "source": "경향신문",
+        "pubDate": "2026-11-29",
+        "pubTime": "15:07 KST",
+        "publishedAt": "2026-11-29T15:07:00+09:00",
+        "summary": [
+          "금융위원회는 국민성장펀드 기금운용심의회를 통해 새만금 프로젝트 GPU 도입 사업 등 5건에 약 2조2000억원을 지원하기로 결정함.",
+          "지원 규모는 투자(출자) 4408억원과 대출 1조7633억원으로 구성되며, 현대차그룹 HMG AI 팩토리가 새만금 데이터센터에 GPU를 도입함이 배경임.",
+          "이번 지원은 새만금 데이터센터 구축 가속화와 인공지능 산업 경쟁력 강화에 미칠 영향이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.khan.co.kr/article/202611291507001",
         "edition": "0730",
         "editionLabel": "07:30"
       }
     ],
-    "hana": [],
-    "peer": [
+    "hana": [
       {
         "top": true,
-        "headline": "“홍콩 ELS사태 이후 확 뒤집혔다”…증권사 점유율 60% 육박한 이 시장",
-        "source": "매일경제",
+        "headline": "하나금융, 13년간 지역사회 나눔 실천…과천시장 표창",
+        "source": "뉴시스",
         "pubDate": "2026-11-29",
-        "pubTime": "06:05 KST",
-        "publishedAt": "2026-11-29T06:05:00+09:00",
+        "pubTime": "12:38 KST",
+        "publishedAt": "2026-11-29T12:38:00+09:00",
         "summary": [
-          "한때 시장의 80% 이상을 차지했던 은행의 점유율은 40%대로 떨어졌고, 증권사 비중은 60%에 육박했다",
-          "같은 기간 증권사 ELT 수탁액은 5조6885억원에서 11조44억원으로 5조3159억원(93.4%) 증가했다",
-          "은행과 증권사를 합친 ELT 수탁액은 2022년 말 36조3232억원에서 올해 9월 말 18조6578억원으로 17조6654억원(48.6%) 감소했다"
+          "하나금융그룹이 13년간 지역사회 나눔 활동을 지속적으로 실천해 과천시장 표창을 받음.",
+          "13년간 이어온 봉사활동 공로를 인정받아 경기도 과천시청에서 개최된 2026년 과천종합사회복지관 송년행사에서 표창 수상.",
+          "과천시장 표창을 통해 하나금융그룹의 지역사회 나눔문화 확산 기여가 공식적으로 인정된 점이 관전 쟁점임."
         ],
-        "summary_mode": "source_digest",
+        "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.mk.co.kr/article/12220801",
+        "url": "https://www.newsis.com/view/NISX20261129_0003887556",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "스페이스X 59조원 조달에 KB증권 참여… 4000억원 주선",
-        "source": "조선비즈",
+        "headline": "하나금융그룹, 소외계층 봉사 공로로 과천시장 표창",
+        "source": "뉴스1",
         "pubDate": "2026-11-29",
-        "pubTime": "06:02 KST",
-        "publishedAt": "2026-11-29T06:02:00+09:00",
+        "pubTime": "10:20 KST",
+        "publishedAt": "2026-11-29T10:20:00+09:00",
         "summary": [
-          "KB증권이 스페이스X의 59조원 규모 자금 조달에 약 4000억원을 주선하며 글로벌 AI 인프라 투자에 참여했다.",
-          "국내 증권사 중 하나인 KB증권이 이번 자금 조달에서 차지하는 비중은 크지 않지만 27일 투자은행(IB) 업계에 따르면 스페이스X 사례를 통해 국내 투자자와 글로벌 AI 인프라 자금 조달을 연결하는 역할을 수행했다.",
-          "이번 참여로 KB증권은 국내 투자자들에게 글로벌 AI 인프라 투자 기회를 제공하며 국내 증권사의 해외 대규모 프로젝트 참여 가능성을 엿볼 수 있다는 점이 주목된다."
+          "하나금융그룹이 지역사회 나눔문화 확산에 기여한 공로로 과천시장 표창을 받음.",
+          "과천시청 대강당에서 열린 2026년 과천종합사회복지관 송년행사에서 표창 수여식이 진행됨.",
+          "하나금융그룹의 지역 소외계층 봉사활동이 공식적으로 인정받으며 사회적 책임 강화에 기여함."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/29/WBGCLJMOMRF5LM6BWOSSOBJSAY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "url": "https://www.news1.kr/finance/general-finance/6369389",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "\"이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되...",
+        "source": "한국경제",
+        "pubDate": "2026-11-30",
+        "pubTime": "06:31 KST",
+        "publishedAt": "2026-11-30T06:31:00+09:00",
+        "summary": [
+          "이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되",
+          "3분기 실적 시즌 내내 증권사들이 상장사 목표주가를 줄줄이 낮췄다. 하지만 대부분 주가가 이미 크게 빠진 뒤였다",
+          "지난주엔 목표주가 컨센서스(증권사 전망치 평균)가 내려간 종목 상당수의 실제 주가는"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026112858366",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "증권사, 연 5%대 발행어음 경쟁… 고금리 앞세워 고객 잡기",
+        "source": "조선일보",
+        "pubDate": "2026-11-29",
+        "pubTime": "08:30 KST",
+        "publishedAt": "2026-11-29T08:30:00+09:00",
+        "summary": [
+          "증권사들이 연 5%대 금리를 내건 발행어음 특별판매(특판) 상품을 내놓고 있다",
+          "29일 금융투자업계에 따르면 신한투자증권은 지난 27일 세전 연 5.0% 금리를 제공하는 만기 1년짜리 발행어음 특판 상품을 출시했다",
+          "메리츠증권은 23일 세전 연 5.9% 금리를 제공하는 만기 1년짜리 발행어음 특판을 선보였다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002036",
         "edition": "0730",
         "editionLabel": "07:30"
       }
@@ -328,81 +396,197 @@
     "sto": [
       {
         "top": true,
-        "headline": "[의정브리프] 원화 스테이블코인 발행 허용 추진…수능장 전파차단도 검...",
-        "source": "전자신문",
-        "pubDate": "2026-11-28",
-        "pubTime": "09:01 KST",
-        "publishedAt": "2026-11-28T09:01:00+09:00",
+        "headline": "“세계 최대 스테이블코인 ‘큰 손’은 러시아 억만장자”",
+        "source": "서울경제",
+        "pubDate": "2026-11-30",
+        "pubTime": "06:06 KST",
+        "publishedAt": "2026-11-30T06:06:00+09:00",
         "summary": [
-          "원화 스테이블코인 발행과 신규 디지털자산 발행 및 판매(ICO) 허용 추진이 법안 개정을 통해 검토되고 있음.",
-          "해킹이나 전산장애로 인한 이용자 손해에 대해 사업자 과실 여부와 무관한 무과실 배상제를 도입할 계획임.",
-          "수능장 내 휴대전화 전파차단 등 이용자 보호 강화를 위한 추가 규제 방안도 함께 논의되고 있음."
+          "세계 최대 스테이블코인 USDT 발행사 테더의 주요 주주 중 러시아 국적 억만장자가 존재하는 사건 발생.",
+          "영국 파이낸셜타임스(FT)는 28일 현지 시간 기준 러시아 벤처투자자 비탈리 베즈로드니흐가 테더의 주요 주주 중 한 명임을 보도.",
+          "테더의 주요 주주 구성에 러시아 억만장자가 포함됨에 따라 스테이블코인 시장 내 소유권 및 영향력 분석이 중요해짐."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.etnews.com/20261127000140",
+        "url": "https://www.sedaily.com/article/20120380?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "곽봉석 DB증권 대표, IB 경쟁력 앞세워 STO 신사업 확장 [금투업계 CEO 열...",
+        "source": "한국금융신문",
+        "pubDate": "2026-11-30",
+        "pubTime": "00:02 KST",
+        "publishedAt": "2026-11-30T00:02:00+09:00",
+        "summary": [
+          "곽봉석 DB증권 대표이사는 IB 경쟁력을 활용해 토큰증권(STO) 신사업 확장에 집중하고 있음",
+          "DB증권은 내년 2월 시행 예정인 토큰증권 관련 제도에 발맞춰 국내외 협력을 강화하고 있음",
+          "STO 사업 확대와 협력 기반 강화가 DB증권의 미래 성장 동력으로 주목받고 있음"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202611272206578011dd55077bc2_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "베일 벗은 디지털자산법…거래소 지분·스테이블코인 기준은 '시행령 변...",
+        "source": "뉴스1",
+        "pubDate": "2026-11-29",
+        "pubTime": "15:44 KST",
+        "publishedAt": "2026-11-29T15:44:00+09:00",
+        "summary": [
+          "디지털자산법 정부안이 국회에 발의되면서 가상자산 거래소 대주주 지분 제한과 원화 스테이블코인 발행 기준 등 핵심 규제가 공개됨.",
+          "3년여간 논의된 디지털자산법은 거래소 지분을 20% 넘게 소유하지 못하도록 제한하는 내용을 포함하며, 세부 기준은 시행령에서 확정될 예정임.",
+          "법 발의로 인해 디지털자산 시장의 규제 틀이 형성됨에 따라 거래소 운영과 스테이블코인 발행에 미칠 영향과 시행령 변동 상황이 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/blockchain-fintech/6369536",
         "edition": "0730",
         "editionLabel": "07:30"
       }
     ],
-    "productive": [],
-    "growthfund": [],
+    "productive": [
+      {
+        "top": true,
+        "headline": "산업성장펀드 10조원 규모 확대…정부, 기술이전·사업화 촉진계획 발표",
+        "source": "뉴스1",
+        "pubDate": "2026-11-30",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-11-30T06:00:00+09:00",
+        "summary": [
+          "정부가 산업성장펀드를 기존보다 10조원 규모로 확대하는 계획을 발표함.",
+          "한국전자기술연구원과 한국전력 등이 설립한 공공연구기관 기술지주를 기술창업, 벤처투자, 사업화 종합 플랫폼으로 육성하는 방안이 포함됨.",
+          "기술이전과 사업화 촉진을 위한 종합 계획을 통해 우수 모델 확산과 공공기술 개발자 지원이 예상됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/economy/trend/6369612",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "IBK 생산적금융펀드 1호, GP 10곳 선정…350억 배정",
+        "source": "연합인포맥스",
+        "pubDate": "2026-11-29",
+        "pubTime": "09:32 KST",
+        "publishedAt": "2026-11-29T09:32:00+09:00",
+        "summary": [
+          "IBK 생산적금융펀드 1호, GP 10곳 선정…350억 배정",
+          "중형·소형리그 각각 5곳 낙점 한국성장금융투자운용이 'IBK 생산적금융펀드 1호'의 위탁운용사(GP) 선정을 완료했다",
+          "GP 10곳은 3개월 이내에 펀드 결성을 완료해야 한다. 29일 투자(IB)업계에 따르면"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447076",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "국민성장펀드, 새만금 AI 사업 등 5건에 4조3000억원 지원 승인",
+        "source": "조선일보",
+        "pubDate": "2026-11-29",
+        "pubTime": "12:02 KST",
+        "publishedAt": "2026-11-29T12:02:00+09:00",
+        "summary": [
+          "국민성장펀드, 새만금 AI 사업 등 5건에 4조3000억원 지원 승인",
+          "3줄 요약 ㆍ현대차그룹 GPU 도입 사업에 2조2000억원 투입 ㆍ대한항공·두산·HD하이드로젠 시설 확충 및 투자",
+          "ㆍ올해 승인액 28조3000억원…30조원 목표 달성 전망 국민성장펀드가 현대차그룹의 새만금 인공지능(AI)"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.chosun.com/economy/stock-finance/2026/11/29/XOE765V5BVABVFZSHVGRGKOVJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+        "source": "연합뉴스",
+        "pubDate": "2026-11-29",
+        "pubTime": "12:00 KST",
+        "publishedAt": "2026-11-29T12:00:00+09:00",
+        "summary": [
+          "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+          "현대차 새만금 AI 팩토리에 2.2조원…GPU 2만장 도입 올해 누적 28.3조원 승인…30조원 목표 달성 눈앞",
+          "국민성장펀드가 현대차그룹의 새만금 인공지능(AI) 팩토리 구축과 두산·대한항공의 첨단산업 육성 사업 등에 약"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261128036900002?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드, 현대차 새만금 AI 사업 등 4.3조 지원…누적 28.3조",
+        "source": "뉴시스",
+        "pubDate": "2026-11-29",
+        "pubTime": "12:00 KST",
+        "publishedAt": "2026-11-29T12:00:00+09:00",
+        "summary": [
+          "국민성장펀드, 현대차 새만금 AI 사업 등 4.3조 지원…누적 28.3조",
+          "국민성장펀드가 현대차그룹의 새만금 인공지능(AI) 인프라 구축 사업 등 5개 사업에 4조3000억원 규모의 자금을 지원한다",
+          "이번 승인으로 올해 누적 승인액은 28조3000억원으로 늘었다. 금융위원회는 지난 26일"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261127_0003886608",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "other": [
       {
         "top": true,
-        "headline": "중국 미국과의 AI 경쟁 한계 직면, 엔비디아 대체하기 어렵고 투자 성과...",
-        "source": "비즈니스포스트",
-        "pubDate": "2026-11-29",
-        "pubTime": "06:02 KST",
-        "publishedAt": "2026-11-29T06:02:00+09:00",
+        "headline": "AI 패권 외치던 트럼프, AI 발목 잡나... ‘럭비공 발언’에 업계·공급...",
+        "source": "조선일보",
+        "pubDate": "2026-11-30",
+        "pubTime": "06:03 KST",
+        "publishedAt": "2026-11-30T06:03:00+09:00",
         "summary": [
-          "중국 미국과의 AI 경쟁 한계 직면, 엔비디아 대체하기 어렵고 투자 성과",
-          "중국이 미국과 AI 기술 패권 경쟁을 벌이고 있지만 엔비디아 반도체 공급망을 대체하기 어렵고 내수",
-          "미국 AI 기업들이 현지와 글로벌 시장에서 AI 서비스를 통해 막대한 매출을 올리고 있지만 중국 경쟁사들은 내수"
+          "트럼프 대통령이 지난해 8월 수입 반도체에 100% 관세 부과를 발표하며 글로벌 공급망에 혼란을 초래함.",
+          "트럼프 행정부는 AI 산업의 핵심 경쟁력인 해외 인재 확보에 대해 제약 정책을 실행함.",
+          "이러한 정책들은 AI 산업 발전에 부정적 영향을 미치며 업계와 공급망에서 우려를 낳고 있음."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453033",
+        "url": "https://www.chosun.com/economy/tech_it/2026/11/30/PX34KQYHUJHTTPRVDXL6N25GTA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
         "edition": "0730",
         "editionLabel": "07:30"
       },
       {
         "top": false,
-        "headline": "[주간증시전망] 청문회·GTC까지 ‘젠슨 황 위크’… 반도체주 촉각",
-        "source": "조선비즈",
-        "pubDate": "2026-11-29",
-        "pubTime": "06:01 KST",
-        "publishedAt": "2026-11-29T06:01:00+09:00",
-        "summary": [
-          "청문회·GTC까지 ‘젠슨 황 위크’… 반도체주 촉각",
-          "인공지능(AI) 산업의 성장 경로를 둘러싼 불확실성이 글로벌 증시에 공포 심리를 키우는 가운데,",
-          "젠슨 황의 청문회 발언과 GTC에서 공개될 메시지가 시장의 방향을 가를 변수로 떠올랐다. 국내외 주요 경제지표도 잇따라"
-        ],
-        "summary_mode": "preview_digest",
-        "insight": "",
-        "reporter": "",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/11/29/ZW4VTUZA6ZFSLOU262PPKBXYNM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-        "edition": "0730",
-        "editionLabel": "07:30"
-      },
-      {
-        "top": false,
-        "headline": "\"젠슨 황 복귀에도 2670조원 증발\"…엔비디아, 지금 사도 될까",
+        "headline": "젠슨 황 돌아왔지만…엔비디아 간판 행사 기조연설은 불투명",
         "source": "뉴시스",
-        "pubDate": "2026-11-28",
-        "pubTime": "16:41 KST",
-        "publishedAt": "2026-11-28T16:41:00+09:00",
+        "pubDate": "2026-11-29",
+        "pubTime": "12:27 KST",
+        "publishedAt": "2026-11-29T12:27:00+09:00",
         "summary": [
-          "젠슨 황 엔비디아 CEO의 복귀에도 미국 증시에서 약 2670조원 규모의 시가총액이 줄어들었다는 점이 핵심 변화이다.",
-          "엔비디아 주가는 고점 대비 약 40% 하락했고, 복귀 직후 주가가 급등했으나 이틀 만에 랠리가 꺾이면서 149.30달러에 거래를 마감했다.",
-          "황 CEO의 복귀로도 기술주 불확실성이 해소되지 않았으며, AI 인프라 투자 둔화와 수익성 우려가 지속되는 점이 관전 포인트다."
+          "젠슨 황 엔비디아 CEO가 복귀했으나 12월 1일 워싱턴DC에서 열리는 GTC DC 행사에서 기조연설을 하지 않을 가능성이 커지고 있음.",
+          "엔비디아 GTC DC 공식 웹사이트에 따르면 황 CEO 이름이 주요 발표 일정에서 제외되었고 대신 이언 벅 부사장과 여러 부사장이 발표자로 참가함.",
+          "기조연설 일정에서 황 CEO가 빠진 것은 이 CEO가 물러난 직후로 추정되며, 이번 변화는 엔비디아의 주요 행사 기조연설 구성 변화라는 점이 관전 쟁점임."
         ],
         "summary_mode": "preview_digest",
         "insight": "",
         "reporter": "",
-        "url": "https://www.newsis.com/view/NISX20261127_0003886440",
+        "url": "https://www.newsis.com/view/NISX20261129_0003887564",
         "edition": "0730",
         "editionLabel": "07:30"
       }
