@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 07:36 KST",
+  "generated_at": "2026-11-29 11:39 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -308,6 +308,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453033",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"젠슨 황 복귀에도 2670조원 증발\"…엔비디아, 지금 사도 될까",
+        "source": "뉴시스",
+        "pubDate": "2026-11-28",
+        "pubTime": "16:41 KST",
+        "publishedAt": "2026-11-28T16:41:00+09:00",
+        "summary": [
+          "젠슨 황 엔비디아 CEO의 복귀에도 미국 증시에서 약 2670조원 규모의 시가총액이 줄어들었다는 점이 핵심 변화이다.",
+          "엔비디아 주가는 고점 대비 약 40% 하락했고, 복귀 직후 주가가 급등했으나 이틀 만에 랠리가 꺾이면서 149.30달러에 거래를 마감했다.",
+          "황 CEO의 복귀로도 기술주 불확실성이 해소되지 않았으며, AI 인프라 투자 둔화와 수익성 우려가 지속되는 점이 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261127_0003886440",
         "edition": "0730",
         "editionLabel": "07:30"
       }
