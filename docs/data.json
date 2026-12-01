@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 00:49 KST",
+  "generated_at": "2026-12-02 03:50 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -480,6 +480,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.hankyung.com/article/202612011775i",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "KB·한화證, 토큰증권 컨소시엄 협약 체결",
+        "source": "한국경제",
+        "pubDate": "2026-12-01",
+        "pubTime": "14:39 KST",
+        "publishedAt": "2026-12-01T14:39:00+09:00",
+        "summary": [
+          "KB증권과 한화투자증권이 사모사채 및 사모 머니마켓펀드 토큰증권 사업 추진을 위한 컨소시엄 업무협약을 체결함.",
+          "양사는 금융 전문성과 기술 역량을 결합해 토큰증권 시장 진출을 목표로 협약을 추진함.",
+          "토큰증권 컨소시엄 체결은 양사의 협력 강화 및 토큰증권 시장에서의 새로운 기회 창출로 평가됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026120119406",
         "edition": "0730",
         "editionLabel": "07:30"
       },
