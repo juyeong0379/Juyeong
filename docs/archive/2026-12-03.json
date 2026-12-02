@@ -1,0 +1,719 @@
+{
+  "generated_at": "2026-12-03 02:10 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "엘앤에프 해외 전환사채 발행 추진… 2700억 규모 교환사채 상환",
+        "source": "동아일보",
+        "pubDate": "2026-12-02",
+        "pubTime": "19:55 KST",
+        "publishedAt": "2026-12-02T19:55:00+09:00",
+        "summary": [
+          "엘앤에프가 약 2723억 원 규모 해외 교환사채 상환을 위해 해외 전환사채 발행을 추진하는 결정 실시.",
+          "지난 1일 열린 이사회에서 2억530만 달러 규모의 채권 상환 재원 확보 방안으로 해외 전환사채 발행 승인됨.",
+          "이번 전환사채 발행 추진은 기존 채무 상환을 위한 자금 조달 계획이라는 점과 그 향방이 시장 관심사임 확인됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.donga.com/news/Economy/article/all/20261202/135133509/1",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "IPO 나선 마더스제약 \"약가인하 방어막 탄탄\"",
+        "source": "딜사이트",
+        "pubDate": "2026-12-02",
+        "pubTime": "16:26 KST",
+        "publishedAt": "2026-12-02T16:26:00+09:00",
+        "summary": [
+          "IPO 나선 마더스제약 \"약가인하 방어막 탄탄",
+          "김좌진 마더스제약 대표이사는 2일 서울 여의도 콘래드호텔에서 열린 기업공개(IPO) 기자간담회에서",
+          "한편 마더스제약은 이번 IPO를 통해 총 240만주(신주모집 190만주, 구주매출 50만주)를 공모한다. 희망 공모가는"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173956",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][이나인페이 IPO] 수요예측 앞두고 터진 보안사고, 금감원 조사·...",
+        "source": "더벨",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:02 KST",
+        "publishedAt": "2026-12-02T11:02:00+09:00",
+        "summary": [
+          "이나인페이는 12월 7일부터 예정된 기관 수요예측 일정을 보안사고로 인해 전면 취소하였다.",
+          "금융감독원의 조사 진행 상황에 따라 이나인페이의 상장 시점이 조정될 가능성이 있다.",
+          "구체적인 재상장 일정은 아직 확정되지 않아 향후 금감원 조사 결과가 중요한 관전 포인트가 되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301424399400107929",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "금감원 “기업에 위험 남는 PRS, 대출 채권으로 인식해야”",
+        "source": "서울경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "18:35 KST",
+        "publishedAt": "2026-12-02T18:35:00+09:00",
+        "summary": [
+          "금융감독원이 기업에 위험이 남는 PRS(지급보증부 채권)를 대출 채권으로 인식해야 한다고 지적함.",
+          "국내에서 양도자 회계처리에 대한 추가 논의가 필요하며, PRS 계약과 관계기업 투자주식 결합에 대한 국제회계기준 해석이 중요함.",
+          "PRS 증가로 인해 기업의 자금 조달에 차질이 생길 우려가 제기되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20121996?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "PRS 회계처리, 증권사 조건부 채권 인식…기업은 추가 논의",
+        "source": "뉴스1",
+        "pubDate": "2026-12-02",
+        "pubTime": "18:08 KST",
+        "publishedAt": "2026-12-02T18:08:00+09:00",
+        "summary": [
+          "PRS 회계처리에 따라 증권사가 조건부 채권으로 인식하는 사례가 증가하고 있음.",
+          "금융투자협회는 지난해 12월 한 기업이 보유한 관계기업 지분 23% 중 2%포인트를 증권사에 이전한 사례를 분석함.",
+          "최근 PRS 활용 자금조달 증가로 인해 기업의 재무제표에 남는 위험 반영 여부가 주요 쟁점으로 대두됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/financial-policy/6373946",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "금감원 \"PRS 위험·보상 양도자에 남으면 대출채권 인식\"",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-02",
+        "pubTime": "17:14 KST",
+        "publishedAt": "2026-12-02T17:14:00+09:00",
+        "summary": [
+          "금융감독원이 PRS(주식가격연계증권) 위험과 보상을 양도자에 남게 되면 대출채권으로 인식해야 한다고 발표함.",
+          "최근 PRS를 통한 자금조달 규모가 증가하여 기업의 잠재적 재무위험에 대한 적절한 공시 여부에 대한 우려가 제기되고 있음.",
+          "기업이 보유 주식을 매각한 후에도 PRS 체결로 주식 가치 변동 위험에 노출되는 경우, 이를 진성 매각으로 보지 않는 점이 핵심 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261202162900002?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "김동선, 한화M&S 2차 공개매수 마무리",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-02",
+        "pubTime": "17:41 KST",
+        "publishedAt": "2026-12-02T17:41:52+09:00",
+        "summary": [
+          "김동선 한화M&S 미래전략총괄 사장이 2차 공개매수를 마무리하며 회사 지배력을 한층 강화한 사건.",
+          "김 사장은 지난달 9일부터 30일까지 2차 공개매수를 통해 한화M&S 보통주 205만964주를 취득한 사실.",
+          "공개매수 완료로 김동선 사장의 지배력 확대가 확인되며 향후 경영권 행사와 전략적 방향성이 관전 포인트로 부각됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/179554",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "M&A 미공개 정보로 200억 ‘꿀꺽’…코스닥 상장사 임원 등 11명 적발",
+        "source": "동아일보",
+        "pubDate": "2026-12-02",
+        "pubTime": "16:59 KST",
+        "publishedAt": "2026-12-02T16:59:00+09:00",
+        "summary": [
+          "코스닥 상장사와 사모펀드 운용사 임원 등 11명이 미공개 M&A 정보를 이용해 200억 원대 부당이득을 취한 사건 발생.",
+          "이들은 자본시장 전문 지식과 긴밀한 인적 네트워크를 활용해 상장사의 우량기업 인수 정보를 활용한 점이 확인됨.",
+          "합동대응단이 이 사건을 적발하며 시장 내 미공개 정보 이용 문제에 대한 경각심을 높인 것이 주요 영향임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.donga.com/news/Economy/article/all/20261202/135129849/1",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "'미공개 M&A 정보'로 수백억 챙긴 코스닥 상장사·사모펀드 임원 등 11명 적발(종합)",
+        "source": "뉴시스",
+        "pubDate": "2026-12-02",
+        "pubTime": "13:57 KST",
+        "publishedAt": "2026-12-02T13:57:19+09:00",
+        "summary": [
+          "주가조작 근절 합동대응단은 미공개 M&A 정보를 이용해 200억원대 부당이득을 챙긴 코스닥 상장사 및 사모펀드 임원 등 11명을 적발하였다.",
+          "주요 혐의자는 코스닥 상장사 임원, 사모펀드 운용사 핵심 임원진, 그리고 상장사 임원 출신 전업투자자로, 혐의자 자택 및 근무지 약 20곳에 대한 압수수색이 진행되었다.",
+          "증권선물위원회는 혐의자들의 증권계좌에 대해 자본시장법에 따른 지급정지 조치를 시행해 부당이득 은닉과 유출 방지 및 불법이익 환수를 도모하고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261202_0003892377",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "JR리츠, 벨기에 대주단 EOD 경고 한 달 뒤 공개…변제안 설명 충분했나",
+        "source": "머니투데이",
+        "pubDate": "2026-12-02",
+        "pubTime": "17:09 KST",
+        "publishedAt": "2026-12-02T17:09:00+09:00",
+        "summary": [
+          "JR리츠가 벨기에 대주단의 EOD 경고 한 달 뒤 공개하여 환헤지 계약 만기 연장 협상 내용을 밝혔다.",
+          "지난 9월15일 벨기에 대주단은 리츠와 하나은행 간 환헤지 계약 만기 연장 협상이 EOD 사유였다고 공식 확인했다.",
+          "리츠 측은 대주단과 법원 제출 확약 유효기간 내에 협상을 완료하고 계약 연장도 이뤄졌다고 주장하고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/stock/2026/12/02/2026120216364911686",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "우리투자證, 여의도 업무시설 개발사업 8210억원 본PF 단독 주선",
+        "source": "이데일리",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:14 KST",
+        "publishedAt": "2026-12-02T11:14:00+09:00",
+        "summary": [
+          "[이데일리 신하연 기자] 우리투자증권이 서울 여의도 대형 업무시설 개발사업을 위한 8210억원 규모의 본 프로젝트파이낸싱(PF) 단독 금융주선을 완료했다",
+          "우리투자증권은 여의도 업무시설 개발사업의 본격적인 추진을 위해 총 8210억원 규모의 본PF 금융주선을 단독으로 완료했다고 2일 밝혔다",
+          "(사진=우리투자증권) 이번 사업은 서울 여의도 기존 업무시설 부지에 지하 8층~지상 31층 규모의 프라임급 업무시설을 신축하는 프로젝트다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02686326645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "우리투자증권, 여의도 업무시설 8000억원대 본PF 단독 주선",
+        "source": "아시아경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "09:32 KST",
+        "publishedAt": "2026-12-02T09:32:00+09:00",
+        "summary": [
+          "우리투자증권이 여의도 대형 업무시설 개발사업을 위한 8210억 원 규모의 본PF 단독 금융주선을 완료함.",
+          "이 사업은 2024년 우리일반사모부동산제1호투자유한회사 설정으로 시작해 약 2년간의 인허가 및 개발 과정이 예정되어 있음.",
+          "우리투자증권의 단독 주선으로 본PF가 조성되면서 여의도 업무시설 개발 추진과 금융주선 역량이 주목받는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026120209322512425",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "최병확(NH투자증권 인프라투자1부장)씨 부친상",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-02",
+        "pubTime": "15:24 KST",
+        "publishedAt": "2026-12-02T15:24:39+09:00",
+        "summary": [
+          "최병확(NH투자증권 인프라투자1부장)씨 부친상",
+          "▲ 최상국 님 별세, 최병확(NH투자증권 인프라투자1부장)씨 부친상 = 1일,",
+          "서울삼성병원 장례식장 1호실, 발인 3일, 장지 서울추모공원-용인공원. ☎ 02-3410-3151"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/179533",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"스페이스X, 최대 규모 GPU 금융\"…AI 부채, 회사채 밖으로 확대",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-02",
+        "pubTime": "08:43 KST",
+        "publishedAt": "2026-12-02T08:43:19+09:00",
+        "summary": [
+          "스페이스X, 최대 규모 GPU 금융\"…AI 부채, 회사채 밖으로 확대",
+          "(서울=연합뉴스) 황정우 기자 = 인공지능(AI) 인프라 투자 재원을 마련",
+          "하기 위한 자금 조달 방식이 전통적인 회사채 발행 밖으로 확대되고 있다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261202031100009",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"GS건설, 주택 회복에 AI 데이터센터까지…목표가↑\"-iM",
+        "source": "한국경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "07:46 KST",
+        "publishedAt": "2026-12-02T07:46:00+09:00",
+        "summary": [
+          "GS건설, 주택 회복에 AI 데이터센터까지…목표가↑\"-iM",
+          "동해 데이터센터 착공으로 중장기 재무 개선과 실적 증가 가능성이 높다\"며 목표주가를 기존",
+          "배 연구원은 \"임대차 계약이 확정되면 PF(프로젝트 파이낸싱) 조달과 후속 개발의 가시성이 높아질 전망\"이라고"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026120232736",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "[Biz & Now] 하나은행장 강성묵, 하나카드 대표 오정택",
+        "source": "중앙일보",
+        "pubDate": "2026-12-03",
+        "pubTime": "00:01 KST",
+        "publishedAt": "2026-12-03T00:01:00+09:00",
+        "summary": [
+          "더중앙플러스 회원이 되시면 창간호부터 전체 지면보기와 지면 다운로드가 가능합니다",
+          "하나금융지주 그룹임원후보추천위원회는 2일 차기 하나은행장에 강성묵 하나금융지주 부회장 겸 하나증권 대표(왼쪽 사진)를 내정했다",
+          "하나카드 대표이사 사장 후보로는 오정택 현 하나금융지주 부사장 겸 하나은행 부행장이 추천됐다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.joongang.co.kr/article/25484086",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[Invest]하나은행장에 강성묵 부회장 발탁...하나금융 차기 CEO 구도 윤곽",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-02",
+        "pubTime": "20:04 KST",
+        "publishedAt": "2026-12-02T20:04:00+09:00",
+        "summary": [
+          "하나금융그룹은 기존 핵심 경영진 간 보직 이동을 통해 차기 최고경영자(CEO) 구도를 자연스럽게 형성했다.",
+          "2일 하나금융은 그룹임원후보추천위원회(임추위)를 열고 강성묵 부회장을 차기 하나은행장 후보로 추천했다.",
+          "이번 임원 보직 이동은 하나금융 차기 CEO 구도의 윤곽을 드러내는 중요한 변화로 평가받는다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/02/2026120280229.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "함영주號 하나금융, 창업 431팀 육성…AI 협업·보증금융 확대 [금융지주...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:02 KST",
+        "publishedAt": "2026-12-02T11:02:00+09:00",
+        "summary": [
+          "함영주 행장 체제의 하나금융은 창업 431팀을 육성하며 신성장 동력 확보에 집중하고 있다",
+          "하나은행은 8월 21일 신용보증기금과 기술보증기금과 협력해 청년기업에 2000억 원 규모의 보증 금융 지원을 추진했다",
+          "이번 보증 금융지원은 창업 초기 청년기업의 자금조달 부담 완화와 AI와의 협업 확대 등 금융 혁신을 관전 포인트로 한다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120110462431325e6e69892f_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "우리투자증권, 8210억 여의도 업무시설 PF 단독 주선 완료",
+        "source": "매일경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "15:32 KST",
+        "publishedAt": "2026-12-02T15:32:00+09:00",
+        "summary": [
+          "우리투자증권이 서울 여의도에 들어설 프라임급 업무시설 개발사업의 총 8210억원 규모 본프로젝트파이낸싱(PF)을 단독 주선했다",
+          "우리투자증권이 2일 여의도 대형 업무시설 개발사업의 본격적인 추진을 위한 총 8210억 원 규모 본PF 단독 금융주선을 성공적으로 완료했다고 밝혔다",
+          "한편, 우리투자증권은 우리금융그룹 계열 증권사로, 기업금융(IB)과 자산관리(WM), 주식·채권 중개, 트레이딩 등 종합 금융투자 서비스를 제공하고 있다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12224017",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "유진·다올 결합, 중소형 증권사 생존 공식 바뀌나",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:18 KST",
+        "publishedAt": "2026-12-02T11:18:00+09:00",
+        "summary": [
+          "중소형 증권사 생존 공식이 유진과 다올의 결합 사례를 통해 변화하고 있음.",
+          "중소형 증권사는 대형 증권사가 IB, 자산관리, 글로벌 사업 확대에 나서는 가운데 외부 자본과 사업 기반 결합 필요성이 커지고 있음.",
+          "중소형 증권사의 경쟁력 확보를 위해 독자적 성장 대신 외부 자본과의 협력이 중요한 관전 쟁점으로 부각되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120211115319522a735e27af_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][CFO 인사코드] 미래에셋증권, 이강혁 부사장 승진…CFO 위상 강화",
+        "source": "더벨",
+        "pubDate": "2026-12-02",
+        "pubTime": "08:28 KST",
+        "publishedAt": "2026-12-02T08:28:00+09:00",
+        "summary": [
+          "미래에셋증권은 이강혁 부사장을 부사장으로 승진시키며 최고재무책임자(CFO)의 위상을 강화하는 인사를 단행함.",
+          "회사는 3분기 실적 발표 시 향후 3년 동안 연결 조정 당기순이익의 35% 이상을 주주환원에 사용할 계획임.",
+          "미국과 일본에서 증권사 인수 추진이라는 과제를 안고 있어 재무 책임자 역할의 중요성이 더욱 커지고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261525193800102085",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "준비금도 많았는데 가격 떨어진 스테이블코인 USD1…무슨 일이 있었나[...",
+        "source": "매일경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "14:02 KST",
+        "publishedAt": "2026-12-02T14:02:00+09:00",
+        "summary": [
+          "트럼프 일가가 참여한 월드리버티파이낸셜의 달러 스테이블코인 USD1이 11월 28일 오후 4시 3분 바이낸스에서 0.94달러까지 하락한 사건 발생",
+          "USD1은 충분한 준비금에도 불구하고 가격이 고정가 대비 낮아지는 이례적인 현상을 보인 점이 확인됨",
+          "가격 하락이 스테이블코인 신뢰도와 월드리버티의 토큰 WLFI 가치에 미치는 영향이 주요 관전 쟁점으로 부각됨"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12223872",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "디지털자산법 정부안 공개…지분제한·스테이블코인 논란 풀 수 있을까...",
+        "source": "한국경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "13:06 KST",
+        "publishedAt": "2026-12-02T13:06:00+09:00",
+        "summary": [
+          "정부가 디지털자산법 정부안을 공개하며 원화 스테이블코인을 디지털지급토큰으로 도입하는 방안을 제시함.",
+          "주식시장 내 증권사, 자산운용사, 예탁기관 분리와 유사한 구조를 디지털자산법에 반영하여 새로운 사업자 진입을 모색함.",
+          "지분제한과 스테이블코인 운용 방식을 두고 업계 내 논란이 해소될지 주목되는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://magazine.hankyung.com/business/article/202611261418b",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "헥토이노베이션·원스토어, 외국인 대상 스테이블코인 결제 실증 추진",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:54 KST",
+        "publishedAt": "2026-12-02T11:54:00+09:00",
+        "summary": [
+          "헥토이노베이션과 원스토어가 외국인 대상 스테이블코인 결제 실증을 추진함.",
+          "주요 검증 항목으로는 스테이블코인 전송 속도와 정확성, 국가 간 정산 시간 단축, 수수료 절감 효과, 자금세탁방지(AML) 규제 준수 여부가 포함됨.",
+          "금융 규제 준수 및 해외 결제 효율성 개선 여부가 이번 실증의 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026120210041492864",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "내년 벤처투자 돌파구 찾는다…코리아 VC 어워즈·모태펀드 포럼",
+        "source": "뉴스1",
+        "pubDate": "2026-12-02",
+        "pubTime": "17:00 KST",
+        "publishedAt": "2026-12-02T17:00:00+09:00",
+        "summary": [
+          "중소벤처기업부와 한국벤처투자는 2일 코리아 벤처투자사(VC) 어워즈 2026 및 4분기 모태펀드 정책포럼을 개최함.",
+          "행사에는 목승환 중기부 창업벤처혁신실장과 이대희 한국벤처투자 대표이사, VC 업계 전문가들이 참석함.",
+          "내년 벤처투자 활성화를 위한 돌파구 모색과 관련 정책 방향이 정책포럼 및 어워즈에서 논의된 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/industry/sb-founded/6373773",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "키움證, 'Npay 스타트업' 플랫폼 통해 벤처펀드에 10억 출자",
+        "source": "뉴스1",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:21 KST",
+        "publishedAt": "2026-12-02T11:21:00+09:00",
+        "summary": [
+          "키움증권이 미래과학기주가 조성하는 'KAIST-미래 딥테크 런치패드 투자조합'에 10억 원을 출자할 계획임.",
+          "모험자본 투자 플랫폼 'Npay 스타트업'을 통해 출자하며, 금융감독원 관련 절차가 진행 중임.",
+          "이번 출자를 통해 딥테크 분야 벤처펀드 활성화와 스타트업 지원이 기대되는 점이 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-stock/6373229",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "키움증권, 'Npay 스타트업' 통해 벤처펀드 출자한다",
+        "source": "아시아경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "09:09 KST",
+        "publishedAt": "2026-12-02T09:09:00+09:00",
+        "summary": [
+          "키움증권이 모험자본 투자 플랫폼 'Npay 스타트업'을 통해 미래과학기술지주가 조성하는 벤처펀드에 10억원을 출자한다.",
+          "출자 대상은 'KAIST-미래 딥테크 런치패드 투자조합(가칭)'으로, 미래과학기술지주가 조성하는 투자조합이다.",
+          "금융감독원과 관련한 'Npay 스타트업' 플랫폼을 활용한 이번 출자가 모험자본 투자의 활성화 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026120209091852823",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
+        "source": "한국경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "18:50 KST",
+        "publishedAt": "2026-12-02T18:50:00+09:00",
+        "summary": [
+          "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
+          "국민성장펀드의 바이오기업 투자가 모험자본 공급이라는 당초 취지를 살리지 못하고 있다는 지적이 나온다",
+          "자체 자금조달 능력을 갖춘 우량기업에 투자금이 쏠린 데다 투자 방식도 원금 회수에 무게를 둔 것으로"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026120254061",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드 '정책성펀드' 7조2천억 조기 결성, 12월 본격 투자 개시",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-02",
+        "pubTime": "11:44 KST",
+        "publishedAt": "2026-12-02T11:44:00+09:00",
+        "summary": [
+          "국민성장펀드 간접투자부문 정책성 펀드가 7조2천억 원 규모로 조기 결성됨.",
+          "금융위원회는 11월 말 기준 이 펀드가 모두 결성됐다고 12월 본격 투자가 시작됨을 알림.",
+          "국민성장펀드 정책성 펀드의 빠른 결성과 투자 개시가 금융시장 내 정책금융 활성화 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453462",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드, 7.2조원 블라인드펀드 조성…투자 본격화",
+        "source": "아주경제",
+        "pubDate": "2026-12-02",
+        "pubTime": "08:54 KST",
+        "publishedAt": "2026-12-02T08:54:00+09:00",
+        "summary": [
+          "국민성장펀드, 7.2조원 블라인드펀드 조성…투자 본격화",
+          "국민참여성장펀드(1조3000억원)와 프로젝트펀드(1조2000억원)를 포함한 국민성장펀드 간접투자 부문 전체 조성액은 약 9조8000억원이다",
+          "현재 자금을 모집 중인 초장기기술투자펀드까지 결성되면 규모는 더욱 확대될"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261202084852984",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "美 정부, 엔비디아 주주 되나…트럼프·젠슨 황 '한배' 타면 득일까",
+        "source": "뉴시스",
+        "pubDate": "2026-12-03",
+        "pubTime": "00:00 KST",
+        "publishedAt": "2026-12-03T00:00:00+09:00",
+        "summary": [
+          "트럼프 행정부가 엔비디아 지분 인수를 검토하면서 단기적으로 주가에 긍정적 영향을 줄 가능성이 부각됨.",
+          "이승우 유진투자증권 리서치센터장은 정부의 지원이 기대되지만, 주주로서의 경영 참여가 국가 안보 정책과 기업 이익 간 충돌을 야기할 수 있다고 분석함.",
+          "과거 인텔 지분 인수와 달리 엔비디아 사례는 재무적 목적이 아닌 통제 관련 목소리가 강해 정책과 기업 운영 간 변수를 형성할 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261202_0003892183",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "루비오 장관 “우크라이나 전쟁, 나토 영토 확산 위험”",
+        "source": "뉴시스",
+        "pubDate": "2026-12-02",
+        "pubTime": "20:37 KST",
+        "publishedAt": "2026-12-02T20:37:22+09:00",
+        "summary": [
+          "마코 루비오 미국 국무장관은 러시아-우크라이나 전쟁이 나토 영토로 확산될 위험성에 대해 매우 큰 우려를 표명함.",
+          "루비오 장관은 벨기에 브뤼셀 나토 외무장관 회의에서 사보타주와 암살 시도 등 예측 불가능한 활동으로 상황이 매우 위험하다고 경고함.",
+          "최근 여러 사건에서 우크라이나 국경을 넘어 분쟁 확산 징후가 관측되며 이에 대한 대책 마련의 시급성이 강조됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261202_0003893264",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
