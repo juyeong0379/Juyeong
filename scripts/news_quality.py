@@ -50,6 +50,10 @@ def numeric_claims_grounded(summary, source):
 def event_signature(title):
     """Cluster recurring coverage of the same specific policy or transaction."""
     t=cleanup_title(title)
+    if re.search(r"유진(?:그룹|투자증권|투자證)?", t) and re.search(r"다올(?:투자증권|투자證)?", t) and re.search(r"인수|합병|협상", t):
+        return "eugene-daol-acquisition"
+    if re.search(r"국민\s*성장\s*펀드", t) and re.search(r"AI|인공지능", t, re.I) and re.search(r"10\s*조", t):
+        return "growth-fund-ai-annual-ten-trillion"
     if re.search(r"금감원|금융감독원|금융당국",t) and "발행어음" in t:
         return "fss-commercial-paper-supervision"
     if "코너스톤" in t and re.search(r"사전수요예측|도입|시행",t):

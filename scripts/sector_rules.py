@@ -12,10 +12,19 @@ PREFIX = re.compile(r"^(?:\s*\[(?:더벨|Invest|단독|IPO 레이더|기획|분�
 def has(pattern, text):
     return bool(re.search(pattern,text,re.I))
 
+def non_ib_headline(title):
+    """Exclude unrelated contests and consumer marketing even in quota recovery."""
+    return has(
+        r"공모\s*전|사진\s*(?:공모|대회)|관광\s*공모|백일장|사생대회|"
+        r"팬미팅|광고모델|나라사랑카드.{0,20}(?:출시|에디션)|"
+        r"(?:출시|디자인).{0,25}나라사랑카드",
+        title or "",
+    )
+
 def classify_sector(title, description=""):
     title=PREFIX.sub("",title or "").strip()
     desc=description or ""
-    if not title:
+    if not title or non_ib_headline(title):
         return None
 
     # Pure staffing changes and profile stories have no market-wide impact.
@@ -87,7 +96,7 @@ def classify_sector(title, description=""):
     # in the headline. This is key for financing and FI exit analysis.
     if has(r"중복\s*상장|자회사\s*(?:기업공개|상장)|모자회사\s*동시상장|모회사\s*주주\s*동의", title):
         return "ecm"
-    if has(r"\bIPO\b|공모(주|가|청약|시장|규모)?|상장(예비심사|심사|추진|철회|폐지|규정|기업|주관|예정)|유상증자|메자닌|블록딜|전환사채|신주인수권부사채|코너스톤|프리\s*IPO|주식\s*발행",title):
+    if has(r"\bIPO\b|공모(?:주|가|청약|시장|규모|금액|주식|가격|절차|일정|희망가|밴드)|(?:주식|신주|구주|증권|일반|기관|상장)\s*공모|공모\s*(?:흥행|수요예측|자금|조달|확정|청약|예정|철회)|상장(예비심사|심사|추진|철회|폐지|규정|기업|주관|예정)|유상증자|메자닌|블록딜|전환사채|신주인수권부사채|코너스톤|프리\s*IPO|주식\s*발행",title):
         if not has(r"상장사\s*실적|상장사\s*영업이익|상장\s*이후\s*매출",title) or has(r"공모|IPO|상장규정|상장폐지|상장심사",title):
             return "ecm"
 
@@ -131,6 +140,8 @@ def classify_sector(title, description=""):
 
 def sector_matches(section, title, description=""):
     """Primary sector plus targeted headline-led fallback for specialist desks."""
+    if non_ib_headline(title):
+        return False
     # A basketball team sponsored by Hana Bank is NOT a Hana Financial Group
     # investment-banking development. Strictly prevent sports/news crossovers.
     if section == "hana" and re.search(

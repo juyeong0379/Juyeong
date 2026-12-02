@@ -30,7 +30,7 @@ from pathlib import Path
 
 import requests
 from openai import OpenAI, AuthenticationError, PermissionDeniedError, RateLimitError
-from sector_rules import classify_sector, sector_matches
+from sector_rules import classify_sector, sector_matches, non_ib_headline
 from article_digest import digest, preview_digest
 from news_quality import duplicate, validate_digest, deduplicate, numeric_claims_grounded, repeated_without_update
 from news_materiality import is_material_news
@@ -959,7 +959,7 @@ def build_section(meta: dict, used_urls: set, edition: str, prior_articles: list
                 return False
             if SHORT_NEWS_PATTERN.search(title) or is_personnel_only(title):
                 return False
-            if re.search(r"연예|사생활|불륜|팬미팅|광고모델|단순인사|포토", title):
+            if non_ib_headline(title) or re.search(r"연예|사생활|불륜|팬미팅|광고모델|단순인사|포토", title):
                 return False
             return True
 
@@ -1123,7 +1123,8 @@ def main():
         for article in previous_sections.get(key, []):
             if not is_current_day_article(article, now):
                 continue
-            if is_personnel_only(article.get("headline", "")):
+            if (is_personnel_only(article.get("headline", ""))
+                    or non_ib_headline(article.get("headline", ""))):
                 continue
             if repeated_last_days({
                     "title": article.get("headline", ""),
@@ -1162,6 +1163,7 @@ def main():
                                    for p in summary)
                             or not str(article.get("url", "")).startswith("https://")
                             or not is_current_day_article(article, now)
+                            or non_ib_headline(article.get("headline", ""))
                             or repeated_last_days({
                                 "title": article.get("headline", ""),
                                 "url": article.get("url", ""),

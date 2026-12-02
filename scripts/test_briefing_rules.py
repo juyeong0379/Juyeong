@@ -138,6 +138,23 @@ class BriefingRulesTest(unittest.TestCase):
         self.assertFalse(sector_matches(
             "ecm", "데이터센터 PF 투자 결정", "발전소 차환"))
 
+    def test_tourism_contest_is_never_ecm(self):
+        from sector_rules import classify_sector, sector_matches
+        title = "사진 속 아름다운 대한민국…‘오설록의봄’, 관광공모전 대상"
+        self.assertIsNone(classify_sector(title, "한국관광공사 사진 시상식"))
+        self.assertFalse(sector_matches("ecm", title, "공모전 수상"))
+        self.assertTrue(sector_matches("ecm", "코스닥 IPO 공모가 확정", "기업공개"))
+        self.assertFalse(sector_matches("hana", "하나은행, 지드래곤이 디자인한 나라사랑카드 출시", "카드 홍보"))
+
+    def test_same_event_different_headlines(self):
+        from news_quality import duplicate
+        self.assertTrue(duplicate(
+            {"headline": "유진투자證, 3002억 원에 다올투자증권 인수 계약"},
+            {"headline": "유진그룹, 다올투자증권 인수 추진"}))
+        self.assertTrue(duplicate(
+            {"headline": "국민성장펀드, AI에 매년 10조 이상 공급"},
+            {"headline": "이억원 내년 AI 산업에 국민성장펀드 등 10조 이상 지원"}))
+
     def test_specialist_desks_have_explicit_relaxed_rules(self):
         self.assertEqual(
             briefing.RELAXED_SECTIONS,
