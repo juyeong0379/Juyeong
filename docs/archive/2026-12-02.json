@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 03:50 KST",
+  "generated_at": "2026-12-02 14:37 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -110,6 +110,25 @@
     "ecm": [
       {
         "top": true,
+        "headline": "[우진산전 톺아보기] IPO 앞두고 550억 전환사채 '주식 전환'",
+        "source": "딜사이트",
+        "pubDate": "2026-12-02",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-02T07:02:00+09:00",
+        "summary": [
+          "우진산전이 2023년 11월 발행한 1회차 사모 전환사채 550억원이 IPO를 앞두고 주식으로 전환되는 상황임.",
+          "금융감독원 전자공시시스템에 따르면 해당 전환사채는 발행일 이후 36개월이 되는 날부터 투자자가 3개월 단위로 조기상환 청구가 가능함.",
+          "전환사채 주식 전환으로 인한 지분 변동과 IPO 준비 과정에서의 자금 조달 상황이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173491",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "와이즈버즈, 전환사채 잔여분 전액 조기 취득...자회사 별도 상장 미추...",
         "source": "한국경제",
         "pubDate": "2026-12-01",
@@ -244,6 +263,25 @@
         "url": "https://www.news1.kr/finance/general-stock/6372273",
         "edition": "0730",
         "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][유진그룹 증권 확장] 다올투자증권 품는다…지분 50% 인수",
+        "source": "더벨",
+        "pubDate": "2026-12-01",
+        "pubTime": "16:18 KST",
+        "publishedAt": "2026-12-01T16:18:00+09:00",
+        "summary": [
+          "유진그룹이 다올투자증권 지분 50%를 인수하며 증권사업 확장에 나섬을 확인함.",
+          "다올투자증권 매각 후 약 5년 만에 저축은행업을 재영위하는 변화가 나타남.",
+          "유진투자증권은 피인수 기업 직원 대상 2년간 고용 보장 안전장치를 마련해 내부 동요 방지를 준비함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011553102640105752",
+        "edition": "0730",
+        "editionLabel": "07:30"
       }
     ],
     "re": [
@@ -350,6 +388,25 @@
     "peer": [
       {
         "top": true,
+        "headline": "[C레벨] [삼성증권] 1조 벌었지만 여전히 리테일 증권…박종문 2.0의 과...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-02",
+        "pubTime": "07:22 KST",
+        "publishedAt": "2026-12-02T07:22:00+09:00",
+        "summary": [
+          "[삼성증권] 1조 벌었지만 여전히 리테일 증권…박종문 2.0의 과",
+          "올해도 3분기 누적 기준 순이익 1조2918억원을 달성했다. 삼성증권의 이익 창출력을 뒷받침하는 것은 WM",
+          "발행어음은 증권사가 자체 신용을 바탕으로 자금을 조달하고 이를 기업금융 등 다양한 자산에 운용할"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173604",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "공동 사용이냐 직접 구축이냐…엇갈린 증권사 인프라 전략",
         "source": "한국경제",
         "pubDate": "2026-12-01",
@@ -364,6 +421,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.hankyung.com/article/2026120126241",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[모닝 리포트] \"증권업종, 삼성증권 밸류업이 더한 상승 동력…'비중확...",
+        "source": "뉴스핌",
+        "pubDate": "2026-12-01",
+        "pubTime": "08:51 KST",
+        "publishedAt": "2026-12-01T08:51:00+09:00",
+        "summary": [
+          "증권업종, 삼성증권 밸류업이 더한 상승 동력…'비중확",
+          "다만 실적은 상고하저 흐름이 예상된다. 일평균 거래대금은 1분기 84조4000억원, 2분기 118조1000억원,",
+          "3분기... 국고채 과징금 비용도 증권사별로 3~4분기에 반영될 전망이다. 윤 연구원은 최근 주가 반등이 시장 회복"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newspim.com/news/view/20261201000107",
         "edition": "0730",
         "editionLabel": "07:30"
       }
@@ -470,6 +546,44 @@
     "growthfund": [
       {
         "top": true,
+        "headline": "국민성장펀드 먼저 따낸 VC 때문에…한투파 내부갈등",
+        "source": "딜사이트",
+        "pubDate": "2026-12-02",
+        "pubTime": "07:12 KST",
+        "publishedAt": "2026-12-02T07:12:00+09:00",
+        "summary": [
+          "한국투자파트너스 내 국민성장펀드 위탁운용사(GP) 선정을 두고 VC 부문과 PE 부문 간 내부 갈등 발생.",
+          "박민식 전무가 이끄는 VC 부문이 정책자금을 먼저 확보하였으며, 장학성 상무가 이끄는 PE 부문은 내년 펀딩 차질을 우려함.",
+          "내부 갈등이 국민성장펀드 사업 추진에 영향을 미칠 가능성과 향후 펀딩 전략이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173766",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드 블라인드 펀드 7.2조 조기 결성…이달 투자 개시",
+        "source": "뉴시스",
+        "pubDate": "2026-12-02",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-02T06:00:00+09:00",
+        "summary": [
+          "국민성장펀드 간접투자 부문 정책성 펀드가 7조2000억원 규모로 조기 결성을 완료함.",
+          "이달부터 국민성장펀드의 조기 결성된 7조2000억원 블라인드 펀드가 본격적인 투자 집행에 들어감.",
+          "직접투자 등을 포함한 전체 국민성장펀드 승인 규모가 지난달 말 기준으로 32조4000억원에 달함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261201_0003891285",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "금융위 국민성장펀드로 AI 산업에 매년 10조 이상 지원, 망분리 규제도...",
         "source": "비즈니스포스트",
         "pubDate": "2026-12-01",
