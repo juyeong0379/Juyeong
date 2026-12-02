@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 02:10 KST",
+  "generated_at": "2026-12-03 02:29 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -711,6 +711,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.newsis.com/view/NISX20261202_0003893264",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "엔비디아·세레브라스 동맹…삼성전자·SK하이닉스 'HBM 독주'에 제동 걸리나",
+        "source": "뉴시스",
+        "pubDate": "2026-12-02",
+        "pubTime": "17:56 KST",
+        "publishedAt": "2026-12-02T17:56:24+09:00",
+        "summary": [
+          "엔비디아가 AI 반도체 경쟁사 세레브라스와 다년 협력 계약을 체결하여 고대역폭메모리(HBM) 시장 동향에 변화를 예고함.",
+          "세레브라스는 웨이퍼스케일엔진(WSE)이라는 하나의 큰 단일 칩을 개발했으며, 이 칩에는 D램 대신 빠르고 전력 효율이 뛰어난 S램이 사용되고 있음.",
+          "이번 협력으로 인해 삼성전자와 SK하이닉스가 주도하고 있는 HBM 기반 반도체 수익 구조에 제동이 걸릴 가능성에 업계의 관심이 집중됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261202_0003892145",
         "edition": "0730",
         "editionLabel": "07:30"
       }
