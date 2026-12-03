@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 06:22 KST",
+  "generated_at": "2026-12-04 07:36 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -457,6 +457,25 @@
     "peer": [
       {
         "top": true,
+        "headline": "[Invest]증시 랠리 때 벌인 '고수익 장사'…연말 청구서에 증권사 진땀",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-04",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-04T07:02:00+09:00",
+        "summary": [
+          "증시 랠리 때 벌인 '고수익 장사'…연말 청구서에 증권사 진땀",
+          "상반기 증시 랠리를 타고 고수익 상품 판매에 열을 올렸던 증권사들이 연말 들어 사후관리 부담을 떠안고",
+          "당시 가격에서 조기상환 기준을 충족하려면 약 21%의 추가 상승이 필요한 상황이다.다른 증권사에서도 원금"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/03/2026120380105.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "'행장에서 증권行' 정상혁-이선훈 연임…'투톱' 신한투자증권, 그룹 시...",
         "source": "한국금융신문",
         "pubDate": "2026-12-03",
@@ -497,6 +516,25 @@
     "sto": [
       {
         "top": true,
+        "headline": "[증권 투데이] 코스콤, NH·키움증권과 정형증권 토큰화 추진 外",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-03",
+        "pubTime": "15:22 KST",
+        "publishedAt": "2026-12-03T15:22:00+09:00",
+        "summary": [
+          "코스콤은 NH투자증권, 키움증권과 함께 내년 2월 4일 토큰증권 제도 시행에 맞춰 정형증권 토큰화 추진을 위한 협약을 체결함.",
+          "NH투자증권과 키움증권은 토큰화 대상 증권 선정, 상품 구조 설계, 판매·환매·상환 등 고객 관련 업무를 맡아 실제 토큰증권 상품 발행을 준비함.",
+          "내년도 토큰증권 제도 시행에 맞춘 이번 협약은 증권 토큰화의 실질적 도입과 확산이라는 점에서 관전 포인트로 평가됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/179607",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "수호아이오, 신한카드에 블록체인 보안 노하우 전수…스테이블코인 시...",
         "source": "뉴시스",
         "pubDate": "2026-12-03",
@@ -655,6 +693,25 @@
     "other": [
       {
         "top": true,
+        "headline": "젠슨 황 \"사임 후 트럼프·밴스 통화…돌아오면 기쁠거라더라\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-04",
+        "pubTime": "02:38 KST",
+        "publishedAt": "2026-12-04T02:38:28+09:00",
+        "summary": [
+          "젠슨 황 엔비디아 CEO는 불륜 스캔들로 사임한 뒤 도널드 트럼프 대통령과 JD 밴스 부통령과 통화했다.",
+          "트럼프 대통령은 황 CEO에게 가족 안부를 묻고 복귀한다면 기쁘겠다고 했으며, 밴스 부통령은 행정부가 황의 복귀가 국가안보 위험이 없다고 보증할 의향이 있다고 설명했다.",
+          "황 CEO는 지난달 12일 자진 사임 후 11일 만에 복귀했으며, 트럼프 대통령과 밴스 부통령의 지원이 복귀에 긍정적 영향을 끼친 것으로 평가된다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261204_0003895236",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "데이터센터 규제에도 구글, 조지아주에 170억달러 투자",
         "source": "연합뉴스",
         "pubDate": "2026-12-03",
