@@ -1,0 +1,696 @@
+{
+  "generated_at": "2026-12-04 06:22 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "글로벌 시장을 통해 본 한국 세컨더리 시장 활성화 방안",
+      "source": "자본시장연구원",
+      "date": "2026-10-19",
+      "url": "https://www.kcmi.re.kr/publications/pub_detail_view?cno=6867&syear=2026&zcd=002001016&zno=1942",
+      "type": "자본시장포커스",
+      "related_article_urls": [
+        "https://www.fntimes.com/html/view.php?ud=2026120311383621505e6e69892f_18",
+        "https://www.fntimes.com/html/view.php?ud=202612031815358088179ad43907_18",
+        "https://www.hankyung.com/article/2026120382741",
+        "https://www.mt.co.kr/future/2026/12/03/2026120311580191693"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "[제논 IPO] 금융권 뚫은 AI 기술력…흑자 실적으로 IPO 승부수",
+        "source": "딜사이트",
+        "pubDate": "2026-12-03",
+        "pubTime": "19:22 KST",
+        "publishedAt": "2026-12-03T19:22:00+09:00",
+        "summary": [
+          "제논은 인공지능(AI) 기술력을 바탕으로 금융권 진출에 성공하고 서울 여의도의 IPO 기자간담회에서 상장 계획을 발표함.",
+          "올해 3분기까지 13% 이상의 영업이익률을 달성하며 흑자 기업임을 공고히 하고 있다.",
+          "고석태 제논 대표는 상장 전 흑자 실적을 기반으로 IPO 성공에 대한 자신감을 표명함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173978",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "라메디텍, 소액공모 유상증자 청약 마감…13억원 조달",
+        "source": "이데일리",
+        "pubDate": "2026-12-03",
+        "pubTime": "11:12 KST",
+        "publishedAt": "2026-12-03T11:12:00+09:00",
+        "summary": [
+          "라메디텍, 소액공모 유상증자 청약 마감…13억원 조달",
+          "의료·미용기기 전문기업 라메디텍(462510)이 소액공모 유상증자 청약을 마감한 결과 총 85만 1100주의 청약이 접수됐다고",
+          "3일 밝혔다. 라메디텍 CI.(사진=라메디텍) 총 청약금액은 12억 9877만 8600원이다. 이번 공모에는"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02676486645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "흥행에서 외면까지…반년 만에 뒤집힌 바이오 IPO",
+        "source": "비즈워치",
+        "pubDate": "2026-12-03",
+        "pubTime": "07:50 KST",
+        "publishedAt": "2026-12-03T07:50:00+09:00",
+        "summary": [
+          "바이오 기업 엠비디가 공모가를 당초 희망가 대비 27% 인하한 7000원으로 확정하며 IPO에 나섰다.",
+          "넥스아이와 엠비디의 주가는 공모가 대비 각각 49.2%, 45.8% 하락해 공모 후 반년 만에 주가가 큰 폭으로 밀려났다.",
+          "공모가 조정에도 불구하고 주가 하락세가 이어지는 점이 바이오 IPO 시장의 투자 심리 약화를 보여주는 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/02/0019",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "SK, 회사채 수요예측서 모집액의 10배 주문…3·5년물 모두 민평 '언더'",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-03",
+        "pubTime": "16:28 KST",
+        "publishedAt": "2026-12-03T16:28:00+09:00",
+        "summary": [
+          "SK(AA+)가 회사채 수요예측에서 모집액의 10배가 넘는 주문을 받음.",
+          "3년물과 5년물 회사채의 가산금리가 각각 11bp, 5bp 낮은 수준에서 형성됨.",
+          "수요예측 결과가 회사채 발행 조건의 민평 금리 대비 언더 발행을 시사함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447933",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[DCM] 한국투자금융지주, 한투증권 지원 위해 공모채 2500억 발행",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "14:28 KST",
+        "publishedAt": "2026-12-03T14:28:00+09:00",
+        "summary": [
+          "한국투자금융지주, 한투증권 지원 위해 공모채 2500억 발행",
+          "한국투자금융지주(대표이사 회장 김남구)가 7월과 10월에 이어 올해 세 번째 공모 회사채 발행에",
+          "희망금리밴드는 개별 민평금리 대비 -30bp~+30bp로 제시했다. 대표주관은 키움증권·우리투자증권·메리츠증권"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=20261203102542619141825007d_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "내년 회사채 ‘캡티브 영업’ 금지…기업·증권사 연초 발행시장 촉각",
+        "source": "한국경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "10:38 KST",
+        "publishedAt": "2026-12-03T10:38:00+09:00",
+        "summary": [
+          "내년 회사채 ‘캡티브 영업’ 금지…기업·증권사 연초 발행시장 촉각",
+          "증권사들이 계열 금융사와 사내 운용 부서를 동원해 회사채 발행금리를 인위적으로 낮추는 '캡티브 영업' 관",
+          "행이 이어지자 금융감독원은 주요 증권사를 대상으로 검사를 시행하고 제도 개선 방안을 마련했다. 2일"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612024749r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "바이오기업 간 첫 적대적 M&A",
+        "source": "한국경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "17:49 KST",
+        "publishedAt": "2026-12-03T17:49:00+09:00",
+        "summary": [
+          "바이오업계에서 첫 적대적 M&A가 이루어져 산업 내 인수합병 시장 활성화 가능성이 제기됨.",
+          "기술수출로 현금 확보한 바이오기업 증가와 중소형 바이오기업 주가 하락이 이번 공개매수 배경임.",
+          "바이오기업 공개매수가 시장 활성화의 계기가 될지 업계의 주목이 집중됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026120382741",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이병철 다올 회장 지분에 255% 프리미엄…증권사 M&A 기준점 될까",
+        "source": "한국경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "11:01 KST",
+        "publishedAt": "2026-12-03T11:01:00+09:00",
+        "summary": [
+          "이병철 다올 회장의 지분 매각 시 255%의 경영권 프리미엄이 적용된 점이 핵심 사건임.",
+          "이번 매각 사례는 증권사 최대주주 지분에 경영권 프리미엄이 붙는 현상을 재확인하는 구체적 사실임.",
+          "앞으로 증권사 M&A에서 최대주주의 프리미엄 눈높이가 이번 수준과 유사하게 형성될 것으로 관측됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612024601r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨]나우IB, 빙과류 제조사 어니스트에프앤티 인수 추진",
+        "source": "더벨",
+        "pubDate": "2026-12-03",
+        "pubTime": "08:38 KST",
+        "publishedAt": "2026-12-03T08:38:00+09:00",
+        "summary": [
+          "나우IB가 빙과류 제조사 어니스트에프앤티 경영권 인수를 위한 계약을 체결했다.",
+          "인수 대상은 어니스트에프앤티 지분 100%이며 거래 규모는 100억원 이상으로, 올해 결성한 110억원 규모의 나우아이비21호 펀드를 활용할 예정이다.",
+          "어니스트에프앤티 매각 주관은 삼일PwC가 담당하며, 이번 인수 추진의 향후 성과와 시장 영향이 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612010910164680104482",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "[핀포인트] [신세계건설] ‘깜깜이’ 450억 PF 보증…모회사 소액주주 뒷...",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-03",
+        "pubTime": "17:36 KST",
+        "publishedAt": "2026-12-03T17:36:00+09:00",
+        "summary": [
+          "[신세계건설] ‘깜깜이’ 450억 PF 보증…모회사 소액주주 뒷",
+          "개발사업 브릿지론에 대규모 신용보강을 제공하면서, 모회사 이마트로 리스크가 전이될 수 있다는 우려다",
+          "여기에 공사도급과 부담률 100%의 자금보충·채무인수 조건까지 결합 돼 있어, 향후 사업이 지연되거나 차환"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/179614",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "HUG, 인허가·PF보증 심사 동시 진행… 세종시 4개 블록 PF 보증 한 달 만...",
+        "source": "조선비즈",
+        "pubDate": "2026-12-03",
+        "pubTime": "16:41 KST",
+        "publishedAt": "2026-12-03T16:41:00+09:00",
+        "summary": [
+          "주택도시보증공사(HUG)가 인허가와 PF보증 심사를 동시에 진행하는 '원스톱 통합 심의'를 처음으로 적용함.",
+          "세종시 소재 4개 블록 사업장에 대해 사업계획승인 완료 후 1개월 이내에 PF 보증 1500억원을 승인함.",
+          "이로 인해 사업 추진 기간 단축과 신속한 금융 지원 가능성이 높아진 점이 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/03/34LZZUU36RCQBBUMNWU56ADDE4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "HUG, PF 보증승인 최대 2개월 단축…'원스톱 통합심의' 도입",
+        "source": "뉴시스",
+        "pubDate": "2026-12-03",
+        "pubTime": "15:16 KST",
+        "publishedAt": "2026-12-03T15:16:00+09:00",
+        "summary": [
+          "HUG는 인허가와 PF보증 심사를 병행하는 '원스톱 통합심의' 제도를 도입하여 보증승인 기간을 단축했다.",
+          "원스톱 통합심의는 인허가 신청 단계부터 PF보증 사전심사를 진행하며, 이를 통해 최대 2개월까지 보증승인 기간을 줄였다.",
+          "이 제도 도입으로 PF 보증 승인 절차의 신속성이 향상되어 관련 프로젝트의 진행 속도 개선이 기대된다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261203_0003894213",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "데이터센터 허가, 지방이 수도권 앞질렀다…부지값 가르는 '전력'",
+        "source": "한국경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "14:41 KST",
+        "publishedAt": "2026-12-03T14:41:00+09:00",
+        "summary": [
+          "데이터센터 허가, 지방이 수도권 앞질렀다…부지값 가르는 '전력",
+          "프로젝트파이낸싱(PF) 조달이나 착공 이후에 나오는 경우가 많다",
+          "GPU 클라우드 사업자의 임차 기간도 기존 대형 클라우드 사업자보다 짧은 경우가 있다. 신영에셋은 내년 데이터센터 시장에서 전력을 언제 얼마나"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026120374106",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "한화시스템, 1500억 해남 태양광 수주…에너지 인프라 확대",
+        "source": "블로터",
+        "pubDate": "2026-12-03",
+        "pubTime": "10:58 KST",
+        "publishedAt": "2026-12-03T10:58:00+09:00",
+        "summary": [
+          "한화시스템이 해남 태양광 발전사업에서 1500억 원 규모의 수주를 달성하며 에너지 인프라 영역을 확대하고 있음.",
+          "국민성장펀드 기금운용심의회가 10월29일 해남 태양광 발전사업에 대한 자금 지원을 승인한 사실이 금융감독원 전자공시시스템에 공시됨.",
+          "이번 해남 태양광 수주는 한화시스템의 에너지 인프라 사업 확대 전략과 국민성장펀드의 투자금 지원 결정이 맞물린 결과임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680313",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "두 번 유찰된 추자 해상풍력… 육지 송전·이익공유 재설계",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-03",
+        "pubTime": "08:37 KST",
+        "publishedAt": "2026-12-03T08:37:00+09:00",
+        "summary": [
+          "두 번 유찰된 추자 해상풍력… 육지 송전·이익공유 재설계",
+          "방식과 금융기관의 자금조달 확약, 사업 이행보증 조건 등을 어떻게 조정할지가 관건이다",
+          "변경된 사업계획에 대한 추자지역 주민과 어업인의 의견수렴도 과제로 남아 있다. 두 차례 유찰을 겪은 추자 해상풍력 사업은"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612030830237254",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "[프로필] 박재현 하나증권 WM대표이사 사장 후보자…WM 현장경험 풍부",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "20:02 KST",
+        "publishedAt": "2026-12-03T20:02:00+09:00",
+        "summary": [
+          "하나금융지주는 3일 그룹임원후보추천위원회에서 박재현을 하나증권 최고경영자(CEO) 후보로 추천함.",
+          "박재현 후보는 한투에서 PB 경험과 노하우를 축적했고, WM 분야 현장 경험이 풍부함.",
+          "하나금융지주의 새 사령탑 발탁으로 하나증권의 경영 변화와 WM 사업 강화가 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612031936303435179ad43907_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[프로필] 정영균 하나증권 관리대표이사 사장 후보자…IB 베테랑",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "19:56 KST",
+        "publishedAt": "2026-12-03T19:56:00+09:00",
+        "summary": [
+          "하나금융지주는 3일 그룹임원후보추천위원회에서 하나증권 최고경영자(CEO) 후보로 정영균 관리대표이사 사장을 추천하였음.",
+          "정영균 후보는 IB그룹장으로서 조직 재건 등의 성과를 인정받아 이번 CEO 후보로 선정되었음.",
+          "정영균 사장의 선임은 하나증권의 IB, S&T, 경영관리 부문을 아우르는 관리대표 체제 강화와 경영 안정에 중요한 영향을 미칠 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612031907482079179ad43907_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[In&Out] 하나증권, 각자대표 체제 전환…정영균·박재현 내정",
+        "source": "딜사이트",
+        "pubDate": "2026-12-03",
+        "pubTime": "17:42 KST",
+        "publishedAt": "2026-12-03T17:42:00+09:00",
+        "summary": [
+          "하나증권이 각자대표 체제로 전환하면서 정영균, 박재현을 대표이사로 내정함을 확인함.",
+          "정영균은 2015년 삼성증권 투자금융본부장을 거쳐 2023년 11월 하나증권 IB그룹장(부사장)으로 임명된 인물임.",
+          "하나증권은 부동산 프로젝트파이낸싱과 대체투자 의존도를 낮추고 ECM, DCM, 인수금융 등 주식자본시장과 채권자본시장 강화에 주력하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174081",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "'행장에서 증권行' 정상혁-이선훈 연임…'투톱' 신한투자증권, 그룹 시...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "22:24 KST",
+        "publishedAt": "2026-12-03T22:24:00+09:00",
+        "summary": [
+          "신한투자증권의 정상혁, 이선훈 대표가 연임되며 '투톱' 체제를 유지했다.",
+          "정상혁 대표는 재임 기간 발행어음 사업 진출을 주도했고, 내부통제 강화를 위해 지난해 4월 내부통제 이슈 발생 후 전 임원의 성과급을 일괄 차감했다.",
+          "대표 연임과 내부통제 강화는 신한투자증권의 새로운 성장 기반 마련과 기업 신뢰 회복의 관전 쟁점으로 평가된다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120319355593170f4390e77d_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨]미래에셋증권, 발행어음으로 블래스트 투자 저울질",
+        "source": "더벨",
+        "pubDate": "2026-12-03",
+        "pubTime": "17:52 KST",
+        "publishedAt": "2026-12-03T17:52:00+09:00",
+        "summary": [
+          "미래에셋증권이 발행어음 자금을 활용해 버추얼 아이돌 그룹 플레이브 제작사 블래스트에 투자할 방안을 검토하고 있다.",
+          "블래스트는 시리즈B 라운드에서 높은 수익성을 이유로 다수의 투자금이 유입되고 있다.",
+          "미래에셋증권의 블래스트 투자는 발행어음 자금의 운용 다변화와 높은 수익 추구라는 관전 포인트가 된다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011427508160103418",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "수호아이오, 신한카드에 블록체인 보안 노하우 전수…스테이블코인 시...",
+        "source": "뉴시스",
+        "pubDate": "2026-12-03",
+        "pubTime": "10:51 KST",
+        "publishedAt": "2026-12-03T10:51:00+09:00",
+        "summary": [
+          "수호아이오가 신한카드에 블록체인 보안 노하우를 전수하는 협력을 진행함.",
+          "수호아이오는 스마트컨트랙트 보안 기술을 기반으로 스테이블코인 결제·정산 및 CBDC, 실물자산 토큰화, 토큰증권 등 분야로 사업 영역을 확대해왔다.",
+          "이번 협력은 전통금융과 디지털자산을 연결하는 기술 인프라 확장에 중요한 영향을 미칠 전망이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261203_0003893983",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "NH투자증권, 키움증권·코스콤과 맞손…'정형증권 토큰화' 공동 추진",
+        "source": "이데일리",
+        "pubDate": "2026-12-03",
+        "pubTime": "09:43 KST",
+        "publishedAt": "2026-12-03T09:43:00+09:00",
+        "summary": [
+          "NH투자증권이 키움증권 및 코스콤과 협력해 정형증권 토큰화를 공동 추진하는 협력을 체결함.",
+          "내년 2월 토큰증권(STO) 제도가 본격 시행됨에 따라 증권사 및 자본시장 인프라 기관들이 정형증권 토큰화 시장을 선점하려는 배경이 있음.",
+          "정형증권 토큰화는 기존의 조각투자 등 비정형 자산 중심을 벗어나 기관투자자용 사모 머니마켓펀드(MMF)에 적용되는 점이 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02220566645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "모험자본의 글로벌화…한국성장금융 \"국내·해외 잇는 가교 역할 힘쓸 ...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "18:32 KST",
+        "publishedAt": "2026-12-03T18:32:00+09:00",
+        "summary": [
+          "모험자본의 글로벌화…한국성장금융 \"국내·해외 잇는 가교 역할 힘쓸",
+          "생산적금융 확대, 산업구조 재편…장상익 대표 \"글로벌 무대로 시야 넓혀야\" 이날 포럼 인사말에서 장",
+          "상익 한국성장금융 대표이사는 최근 생산적 금융 확대를 위한 투자재원이 늘어나고, 기술패권 경쟁과"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612031815358088179ad43907_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[현장] 강승준 신보 이사장 “글로벌 정책금융 기준 세울 것”…내년 보...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-03",
+        "pubTime": "15:02 KST",
+        "publishedAt": "2026-12-03T15:02:00+09:00",
+        "summary": [
+          "신용보증기금이 창립 50주년을 맞아 ‘글로벌 정책금융의 기준’을 세우는 새로운 비전을 제시함.",
+          "신보는 4대 전략목표로 생산적 금융, 포용금융, 미래금융, 지속가능 금융을 설정하고 12대 전략과제를 추진할 계획임.",
+          "강승준 신보 이사장이 내년에 글로벌 정책금융 기준 설정을 목표로 정책 방향을 구체화할 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120311383621505e6e69892f_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "한국성장금융, 2026 베스트 운용사 '키움인베·아이온운용' 선정",
+        "source": "머니투데이",
+        "pubDate": "2026-12-03",
+        "pubTime": "14:00 KST",
+        "publishedAt": "2026-12-03T14:00:00+09:00",
+        "summary": [
+          "한국성장금융, 2026 베스트 운용사 '키움인베·아이온운용' 선정",
+          "한국성장금융투자운용은 3일 서울 여의도 SK증권빌딩 내 본사 대강당에서 '2026 모험투자포럼 및 K-Growth Awards'를 열고",
+          "국내 모험자본의 글로벌 투자 방향을 논의했다고 밝혔다. 올해 11회째인 모험투자포럼은 매년"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/future/2026/12/03/2026120311580191693",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "스틱, 1조 규모 국민성장펀드 스케일업 펀드 결성",
+        "source": "딜사이트",
+        "pubDate": "2026-12-03",
+        "pubTime": "16:04 KST",
+        "publishedAt": "2026-12-03T16:04:00+09:00",
+        "summary": [
+          "스틱, 1조 규모 국민성장펀드 스케일업 펀드 결성",
+          "(LP)가 참여했다. 스틱인베스트먼트도 운용사 출자금(GP 커밋)으로 160억원을 부담한다",
+          "스틱인베스트먼트는 지난 7월 국민성장펀드 2차 출자사업에서 스케일업 분야 GP로 선정됐다. 당시 정책출자금 약 2000억원을"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174058",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "스틱, 국민성장펀드 첫 스케일업에 목표 2배인 1조 투자한다",
+        "source": "한국경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "15:43 KST",
+        "publishedAt": "2026-12-03T15:43:00+09:00",
+        "summary": [
+          "스틱, 국민성장펀드 첫 스케일업에 목표 2배인 1조 투자한다",
+          "핵심 출자자인 산업은행(국민성장펀드)을 비롯해 수출입은행, 시중은행, 증권사 등 30개 이상 기관이 출자자로 참여했다",
+          "당초 국민성장펀드 출자 조건은 정책출자금 약 2000억원을 바탕으로 최소 5000억원 이상의 펀드를"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612037671r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "ATU, NX3에 950억 투자 추진…국민성장펀드로 결성 [시그널]",
+        "source": "서울경제",
+        "pubDate": "2026-12-03",
+        "pubTime": "09:52 KST",
+        "publishedAt": "2026-12-03T09:52:00+09:00",
+        "summary": [
+          "사모펀드(PEF) 운용사 ATU파트너스가 게임 개발사 NX3게임즈에 950억 원 투자를 추진한다",
+          "투자 재원은 한국산업은행의 첨단전략산업기금 400억 원에 민간 자금을 더해 정부와 민간이 함께 만드는 국민성장펀드로 결성된다",
+          "ATU는 NX3 투자를 위한 프로젝트 펀드 ‘ATU컬쳐테크7호사모투자 합자회사(가칭)’ 결성을 추진한다고 3일 밝혔다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20122143?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "데이터센터 규제에도 구글, 조지아주에 170억달러 투자",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-03",
+        "pubTime": "07:55 KST",
+        "publishedAt": "2026-12-03T07:55:50+09:00",
+        "summary": [
+          "미국 민주당의 중간선거 승리로 데이터센터 건설 규제가 예상되는 상황에서 구글이 조지아주 오거스타 인근에 데이터센터를 건설하기로 결정함.",
+          "구글이 조지아주에 170억 달러 규모의 투자를 단행하는 구체적 계획을 추진 중임.",
+          "투자 결정은 데이터센터 규제 강화에도 불구하고 구글의 미국 내 대규모 인프라 확장 전략임을 보여줌."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261203021300009",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[ETF 리그테이블] [2026년 11월] 400조 바닥서 튕긴 ETF 시장…젠슨황·블...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-03",
+        "pubTime": "07:46 KST",
+        "publishedAt": "2026-12-03T07:46:00+09:00",
+        "summary": [
+          "2026년 11월 ETF 시장은 400조 원대 바닥에서 반등하는 모습을 보임.",
+          "민주당이 AI 데이터센터 신규 건설을 규제함에 따라 반도체 산업 전망에 부담이 가중됨.",
+          "국내 ETF 월간 수익률 하위 20개는 모두 미국과 글로벌 AI 기술주 상품으로 구성됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/173903",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
