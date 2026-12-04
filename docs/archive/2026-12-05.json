@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 06:38 KST",
+  "generated_at": "2026-12-05 07:36 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -621,7 +621,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "growthfund": [],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "\"국민성장펀드로 모험자본 공급↑… 회수시장 활성화해야\"-메리츠",
+        "source": "머니투데이",
+        "pubDate": "2026-12-04",
+        "pubTime": "08:51 KST",
+        "publishedAt": "2026-12-04T08:51:00+09:00",
+        "summary": [
+          "국민성장펀드를 통한 모험자본 공급이 이달부터 본격화되는 변화가 발생함.",
+          "올해 1~3분기 신규 벤처펀드 결성액이 전년 동기 대비 29.7% 증가한 13조원으로 역대 최대 실적을 기록함.",
+          "내년 국민성장펀드 간접투자 목표가 기존 연간 7조원에서 증가할 가능성이 있어 회수시장 활성화가 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/stock/2026/12/04/2026120408083676131",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "other": [
       {
         "top": true,
