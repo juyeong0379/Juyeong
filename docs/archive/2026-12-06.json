@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 06:34 KST",
+  "generated_at": "2026-12-06 07:35 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -147,6 +147,25 @@
     "corp": [
       {
         "top": true,
+        "headline": "[더벨][IB 풍향계] 롯데케미칼 PRS 조기정산 가능성, IB업계는 '글쎄'",
+        "source": "더벨",
+        "pubDate": "2026-12-06",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-06T07:02:00+09:00",
+        "summary": [
+          "롯데케미칼 PRS 계약에 기업신용등급 또는 회사채 유효등급이 A0 이하로 하락 시 조기 정산 가능 조건이 포함됨을 확인함.",
+          "롯데케미칼 장기 신용등급은 지난달 27일 나이스신용평가에서 평가받아 등급 하락 여부가 관건임.",
+          "이 조건은 만기 전에 조기 정산 옵션을 열어두어 IB업계 내 의견을 분분하게 만드는 주요 쟁점이 됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031559437160108765",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "\"시장안정프로그램 연장에 비우량 회사채 투자 매력↑\"",
         "source": "연합인포맥스",
         "pubDate": "2026-12-05",
@@ -224,7 +243,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "re": [],
+    "re": [
+      {
+        "top": true,
+        "headline": "'롯데 덕평'도 팔렸다…올해 대형 물류센터 거래 잇따라",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:35 KST",
+        "publishedAt": "2026-12-06T06:35:00+09:00",
+        "summary": [
+          "롯데 덕평 물류센터가 매각되면서 올해 대형 물류센터 거래가 활발히 진행되고 있음.",
+          "롯데 덕평 물류센터는 2016년 준공됐으며, 최근에는 공사비와 금융비용 상승, 인허가 규제 강화 등의 어려움이 존재함.",
+          "신규 프로젝트파이낸싱(PF) 환경 변화가 물류센터 개발과 투자에 영향을 미치고 있는 점이 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261205033800008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "infra": [
       {
         "top": true,
@@ -268,7 +307,27 @@
       }
     ],
     "peer": [],
-    "sto": [],
+    "sto": [
+      {
+        "top": true,
+        "headline": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:55 KST",
+        "publishedAt": "2026-12-06T06:55:00+09:00",
+        "summary": [
+          "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
+          "(서울=연합뉴스) 강수련 기자 = 국회가 내년도 예산안을 법정시한 내에 처리하면서",
+          "해킹 사고에 대한 금융사 책임 강화와 ESG(환경·사회·지배구"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261205052700002",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "productive": [],
     "growthfund": [],
     "other": [
