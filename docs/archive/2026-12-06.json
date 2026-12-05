@@ -1,0 +1,334 @@
+{
+  "generated_at": "2026-12-06 06:34 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "범한메카텍, 공모자금으로 생산능력 늘린다 했는데... 실제로는 빚 상환",
+        "source": "조선비즈",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-06T06:02:00+09:00",
+        "summary": [
+          "범한메카텍은 코스닥시장 상장을 준비하면서 공모자금 971억 원 중 대부분을 당초 계획과 달리 생산능력 증가가 아닌 빚 상환에 사용함.",
+          "공모자금은 창원1공장 재매입에 할당되었으나 실제로는 지난 4년간 매각된 공장의 재매입이 미뤄지고, 매각대금은 장부상 부채 상환에 쓰인 것으로 확인됨.",
+          "이 같은 자금 운용 방식은 투자자 대상 공모 당시의 계획과 차이를 보이며, 향후 상장 과정에서 신뢰도 및 자금 집행 투명성이 관전 포인트로 작용할 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/market_trend/2026/12/07/RTW2YTBPGJDDLMNFQJIN636QWE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "한화솔루션 연이은 미국 정책 훈풍에 '들썩', 김동관 유상증자에도 연말...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-06T06:02:00+09:00",
+        "summary": [
+          "한화솔루션은 올해 1조 원 규모의 유상증자를 단행했으나 연이은 미국 정책 훈풍에도 불구하고 차입금과 부채비율 개선에는 성과를 거두지 못함.",
+          "자회사 매각까지 검토 중인 상황에서 연말 재무개선 목표 달성을 위한 김동관 부회장의 고민이 깊어지고 있음.",
+          "미국 정책 훈풍과 유상증자에도 불구하고 재무구조 개선이 지연되면서 향후 자회사 매각 여부가 주요 관전 포인트로 부각되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453497",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[올댓차이나] 中 웨이퍼 상하이차오구이, 1조원 규모 IPO 자진 철회",
+        "source": "뉴시스",
+        "pubDate": "2026-12-05",
+        "pubTime": "22:50 KST",
+        "publishedAt": "2026-12-05T22:50:00+09:00",
+        "summary": [
+          "중국 상하이 차오구이의 웨이퍼 사업 관련 1조원 규모 IPO가 자진 철회되어 기업공개 심사 상태가 종료로 변경됨.",
+          "상하이 차오구이는 IPO를 통해 49억6500만 위안(약 1조원)을 모금하려 했으며, 자금은 주로 집적회로용 기기에 투입될 예정이었음.",
+          "자진 철회 결정은 상하이 차오구이 및 주관사 측의 의사에 따른 것으로 IPO 재개 여부와 향후 자금 조달 전략이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261205_0003897201",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "\"시장안정프로그램 연장에 비우량 회사채 투자 매력↑\"",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-05",
+        "pubTime": "09:18 KST",
+        "publishedAt": "2026-12-05T09:18:00+09:00",
+        "summary": [
+          "시장안정프로그램 연장으로 비우량 등급 3년물 회사채의 금리가 우량등급 장기 회사채보다 높아진 상황이 발생함.",
+          "김 연구원은 비우량 등급 3년물 회사채의 절대금리 투자 매력이 부각될 것이라고 전망함.",
+          "AA- 등급 5년물 회사채와 A+ 등급 3년물 회사채의 금리 차이가 투자 매력 판단의 구체적 배경으로 제시됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448177",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "시가 3.3배 챙긴 이병철 다올 회장… 다시 불붙은 ‘의무공개매수’ 딜...",
+        "source": "서울경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-06T06:02:00+09:00",
+        "summary": [
+          "이병철 다올 회장이 시가 대비 3.3배 가격으로 주식을 매수하며 의무공개매수 이슈가 재점화됨.",
+          "이번 거래 구조는 가격 격차와 선행매수, 실사 정보를 포함해 대주주에게 일정 수준 프리미엄이 인정되어야 매각 유인이 유지됨.",
+          "100% 의무공개매수 강제 시 M&A 시장이 위축될 수 있어 균형점을 찾는 것이 핵심 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20123118?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
+        "source": "매일경제",
+        "pubDate": "2026-12-05",
+        "pubTime": "21:30 KST",
+        "publishedAt": "2026-12-05T21:30:00+09:00",
+        "summary": [
+          "맘스터치·케이조선·BKR…올해 ‘빅 딜’ 해 넘길까 [M&A복덕방]",
+          "올해 인수·합병(M&A) 시장을 달군 대형 딜 일부가 해를 넘겨야 마무리될 전망이다. 맘스터치와 BKR(버거킹)",
+          "매각 측은 기업가치 1조원 안팎을 기대하는 것으로 알려졌다. 맘스터치는 지난해 매출 4790억원, 영업이익"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12226943",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바...",
+        "source": "전자신문",
+        "pubDate": "2026-12-05",
+        "pubTime": "14:35 KST",
+        "publishedAt": "2026-12-05T14:35:00+09:00",
+        "summary": [
+          "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바",
+          "삼성전자가 미국 데이터센터 냉각시스템 기업 모덱서스 솔루션스 인수를 위한 막바지 협상을 벌이고 있다",
+          "거래가 성사되면 2017년 하만(80억달러) 인수를 넘어 삼성전자 역대 최대 규모 인수합병(M&A)이 될 전망이다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261205000074",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [
+      {
+        "top": true,
+        "headline": "삼성, AI 데이터센터 '냉각' 승부수…모덱서스 인수 막바지",
+        "source": "이데일리",
+        "pubDate": "2026-12-05",
+        "pubTime": "07:59 KST",
+        "publishedAt": "2026-12-05T07:59:00+09:00",
+        "summary": [
+          "[뉴욕=이데일리 성주원 특파원] 삼성전자가 미국의 냉각·공조 기업 모덱서스솔루션스를 인수하기 위한 막바지 협상을 벌이고 있다고 블룸버그통신이 4일(현지시간) 보도했다",
+          "거래가 성사되면 한국 기업의 해외 인수합병(M&A) 가운데 사상 최대 규모가 될 전망이다",
+          "모덱서스는 2005년 영국 에어데일을 인수하며 데이터센터 냉각 시장에 발을 들였고, 이후 꾸준한 인수로 덩치를 키워 2018년 매출 20억달러를 넘어섰다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01692486645675568&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "은행장 출신에 외부인사까지…'각자대표' 신한·하나증권의 전략은?",
+        "source": "머니투데이",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-06T06:02:00+09:00",
+        "summary": [
+          "신한금융그룹과 하나금융지주는 각각 은행장 출신과 외부 WM 전문가를 신한투자증권과 하나증권 각자대표로 선임하는 인사 변화를 단행함.",
+          "정상혁 신한은행장을 신한투자증권 대표로 낙점하고, 하나금융은 박재현 전 한국투자증권 전무를 대표로 영입하는 파격적 인사 실행.",
+          "양사의 각자대표 선임 전략은 자본시장 경쟁력 강화를 위한 인적 구성 다변화와 전문성 강화가 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/stock/2026/12/06/2026120415264163265",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [],
+    "sto": [],
+    "productive": [],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "\"산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
+        "source": "뉴스1",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-06T06:00:00+09:00",
+        "summary": [
+          "산타랠리는 기대하기 어렵다\"…12월 코스피, FOMC·CPI 주목",
+          "美 고용 깜짝 감소…FOMC 점도표·물가지표 주목 이번 주 증시의 최대 관심사는 8~9일(현지시간) 열리는 올해 마지막 FOMC 회의다",
+          "이번 회의에서 기준금리 인상이 예상되는데 시장의 관심은 연방준비제도(Fed·연준)가"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-stock/6377186",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이란 혁명수비대 \"호르무즈 해협 동쪽서 유조선 5척 폭발·화재\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-06",
+        "pubTime": "05:45 KST",
+        "publishedAt": "2026-12-06T05:45:16+09:00",
+        "summary": [
+          "이란 혁명수비대는 호르무즈 해협 동쪽 해상에서 유조선 5척이 폭발과 화재사고를 겪었다고 발표함.",
+          "이들 유조선은 원유 불법 운송, 허가되지 않은 항로 이용, 대형 유조선으로 환적 등 다수 규정 위반 사실이 확인됨.",
+          "혁명수비대는 유조선 소유주와 해운회사, 선장들에게 이란 법률과 해상 규정 준수 및 원유 불법 반출 중단을 강력 경고함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261206_0003897234",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "트럼프엔 보고, 당사자엔 침묵?…젠슨 황 '루비오, 전용기서 그 여성 얘기 안 꺼내'",
+        "source": "뉴시스",
+        "pubDate": "2026-12-05",
+        "pubTime": "20:41 KST",
+        "publishedAt": "2026-12-05T20:41:58+09:00",
+        "summary": [
+          "젠슨 황 엔비디아 CEO가 지난 5월 대통령 전용기에서 마코 루비오 국무장관과 대화했으나, 앨리스 황과의 관계에 대한 경고를 받지 못했다고 미 의회에서 증언함.",
+          "루비오 장관은 도널드 트럼프 대통령에게 젠슨 황 CEO와 앨리스 황의 관계 관련 첩보를 보고했으나, 대통령 전용기 대화에서는 이 내용이 전혀 언급되지 않았음.",
+          "앨리스 황은 엔비디아 반도체 중국 우회 반출 의혹에 연루된 싱가포르 기술기업 메가스피드의 전직 임원이며, 젠슨 황 CEO는 그녀가 중국 정보원이라고 생각하지 않는다는 입장임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261205_0003897175",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
