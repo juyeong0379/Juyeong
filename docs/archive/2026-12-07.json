@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 06:35 KST",
+  "generated_at": "2026-12-07 07:33 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -147,6 +147,44 @@
     "corp": [
       {
         "top": true,
+        "headline": "[더벨][New Issuer] 첫 외화채 발행 비바리퍼블리카, 주관사 선정",
+        "source": "더벨",
+        "pubDate": "2026-12-07",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-07T07:02:00+09:00",
+        "summary": [
+          "비바리퍼블리카가 첫 외화채 발행을 추진하며 주관사를 선정한 사실.",
+          "회사는 지난달 무디스와 피치에서 글로벌 신용등급을 받았고, 2024년 국내 IPO 대신 미국 상장을 계획 중임.",
+          "모건스탠리가 올해 초부터 비바리퍼블리카의 금융 전략에 관여하며 외화채 발행 및 상장 방향에 영향을 미침."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612030921143160102287",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[DCM] 흥국화재, 후순위채 1000억 발행에도 기본자본 확충 한계",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-07",
+        "pubTime": "07:00 KST",
+        "publishedAt": "2026-12-07T07:00:00+09:00",
+        "summary": [
+          "흥국화재가 후순위채 1000억 원을 발행했으나 기본자본 확충에 한계가 존재함을 알림.",
+          "후순위채 발행은 만기 10년에 콜옵션이 5년 경과 후 조기상환 가능하며, 대표주관사는 현대차증권과 메리츠증권임.",
+          "이번 자본 확충 시도는 지급여력비율 개선 목적으로 진행되었으나 신용등급 A0 하에서의 영향과 향후 대응이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612041542476802141825007d_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "김경호號 씨티은행, 글로벌 네트워크 앞세워 기업금융 강화 [CEO 경영전...",
         "source": "한국금융신문",
         "pubDate": "2026-12-07",
