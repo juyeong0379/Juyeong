@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 07:35 KST",
+  "generated_at": "2026-12-06 11:42 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -306,7 +306,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "peer": [],
+    "peer": [
+      {
+        "top": true,
+        "headline": "미국 증시 '23시간 거래' 개막, 증권사 서학개미 겨냥 수수료 경쟁 대신...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-06",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-06T06:02:00+09:00",
+        "summary": [
+          "미국 증시 거래 시간이 23시간으로 확대되면서 국내 증권사들이 서학개미를 대상으로 거래 서비스 강화를 추진하고 있다.",
+          "서학개미 대상 해외주식 위탁매매는 국내주식 대비 수수료율이 높고 환전 관련 부가수익 확보도 가능하다.",
+          "증권사들의 수수료 경쟁 대신 거래 서비스 개선에 집중하는 변화가 서학개미 시장에서의 차별화 전략으로 부각되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453656",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "sto": [
       {
         "top": true,
