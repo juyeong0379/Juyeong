@@ -1,0 +1,508 @@
+{
+  "generated_at": "2026-12-07 06:35 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "제약·바이오 잔혹사…올해 상장한 15곳 중 14곳 공모가 밑돌아",
+        "source": "조선비즈",
+        "pubDate": "2026-12-07",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-07T06:02:00+09:00",
+        "summary": [
+          "06:00 조선비즈 구글 검색 먼저 보기 올해 코스피, 코스닥 시장에 상장한 제약·바이오 등 관련 기업 15곳 가운데 14곳(93%) 주가가 공모가보다 떨어졌다",
+          "기존 투자자들이 100억원 넘는 매도 물량을 쏟아내며 바로팜은 공모가 대비 주가가 65% 떨어졌다",
+          "엠에스바이오(-39%), 아이엠바이오로직스(-38%), 메쥬(-36%), 스카이랩스(-35%), 코스모로보틱스(-2%) 주가도 공모가를 밑돌고 있다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/07/7M7BP63O3RAGXGXC4DAQJVSOXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "상장도 철회도 '막판 쏠림'…IPO 시장 온도차 극심",
+        "source": "이데일리",
+        "pubDate": "2026-12-06",
+        "pubTime": "13:30 KST",
+        "publishedAt": "2026-12-06T13:30:00+09:00",
+        "summary": [
+          "상장도 철회도 '막판 쏠림'…IPO 시장 온도차 극심",
+          "올해 4분기 기업공개(IPO) 시장이 신규 상장 기업 수와 공모 철회 건수 모두 쏠림 현상을 보이며 극심한",
+          "올해 신규 IPO가 예년에 비해 저조한 가운데 4분기만큼은 전년 동기(23곳)를 넘어설 것으로 보인다. 강인혜 삼정KPMG"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01466166645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "“투자자 외면하면 퇴출” 코스닥 상장사 IR 의무화",
+        "source": "한국경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "10:28 KST",
+        "publishedAt": "2026-12-06T10:28:00+09:00",
+        "summary": [
+          "코스닥 상장사의 기업설명회(IR) 개최가 내년부터 의무화될 전망임.",
+          "한국거래소는 내달 코스닥 상장사의 IR 의무화 방안을 두고 업계와 투자자들의 의견을 수렴하는 공청회를 추진 중임.",
+          "IR 의무화는 투자자의 외면 시 상장사의 퇴출 가능성이라는 시장 경고 효과를 내는 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://magazine.hankyung.com/business/article/202612061861b",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "김경호號 씨티은행, 글로벌 네트워크 앞세워 기업금융 강화 [CEO 경영전...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-07",
+        "pubTime": "00:02 KST",
+        "publishedAt": "2026-12-07T00:02:00+09:00",
+        "summary": [
+          "김경호 대표가 씨티은행의 글로벌 네트워크를 앞세워 기업금융을 강화하는 경영 전환을 추진하고 있음",
+          "김경호 대표는 5년 이상 기업금융을 총괄해왔으며, 사업구조 전환기에 수장으로 임명되어 기존 전략의 연속성을 유지하고 있음",
+          "해외 생산기지 자금 조달, 블록체인 기반 실시간 자금관리, 디지털 채권 발행 등이 씨티은행 기업금융 강화의 주요 과제로 부각되고 있음"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612042345074100dd55077bc2_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "군인·선생님 돈도 주식에 물렸다…공제회 돈줄 막히자 사모펀드 ‘비상...",
+        "source": "매일경제",
+        "pubDate": "2026-12-07",
+        "pubTime": "05:59 KST",
+        "publishedAt": "2026-12-07T05:59:00+09:00",
+        "summary": [
+          "공제회의 사모펀드(PEF) 출자가 올해 크게 줄어들어 군인·선생님 등 공제회 회원 투자자금 운용에 변화가 발생함.",
+          "P.E.F. 출자의 감소로 인해 내년에도 M&A와 기업 구조조정 관련 투자가 복구되지 않을 전망임.",
+          "공제회를 통한 사모펀드 투자 감소가 중소기업 바이아웃과 대기업 비핵심사업 인수에 미치는 영향이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12227358",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"국가에 의한 적대적 인수합병\"… 출발부터 진통 겪는 디지털자산법",
+        "source": "한국일보",
+        "pubDate": "2026-12-07",
+        "pubTime": "04:30 KST",
+        "publishedAt": "2026-12-07T04:30:00+09:00",
+        "summary": [
+          "국가에 의한 적대적 인수합병\"… 출발부터 진통 겪는 디지털자산법",
+          "국가에 의한 적대적 인수합병\"이란 강도 높은 비판까지 나오는 데다 여당 내에서도 이견이 적지 않아 실제",
+          "법안은 대주주가 특수관계인과 합산해 보유할 수 있는 지분을 원칙적으로 20%로 제한하되, 금융회사 등이"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankookilbo.com/news/article/A2026120614310003022?did=NA",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "경영권 분쟁에 주가 뛰자…CB·EB 투자자들 ‘방긋’ [시그널]",
+        "source": "서울경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "20:08 KST",
+        "publishedAt": "2026-12-06T20:08:00+09:00",
+        "summary": [
+          "경영권 분쟁에 주가 뛰자…CB·EB 투자자들 ‘방긋’ [시그널]",
+          "전환가액 상단으로 비교해도 투자자가 주식 전환 후 매각 시 얻을 수 있는 수익률은 단순 계산으로 약 26%다",
+          "한진 주가는 최근 3개월간 약 40% 상승했다. 한진칼 경영권 분쟁에 따른 그룹주 동반 상승과 자사주 소각"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20123229?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [],
+    "hana": [
+      {
+        "top": true,
+        "headline": "대전투자금융 새 대표에 하나금융 출신 강태희…500억 출자사업 지휘",
+        "source": "머니투데이",
+        "pubDate": "2026-12-06",
+        "pubTime": "16:00 KST",
+        "publishedAt": "2026-12-06T16:00:00+09:00",
+        "summary": [
+          "대전투자금융 새 대표로 하나금융 출신 강태희가 선임되어 500억원 출자사업을 지휘하게 됨.",
+          "강태희 대표는 하나은행 심사부장, 충남북영업본부장, 하나금융지주 전무를 역임하였으며 2024년 10월 충남신용보증재단 초대 상임이사로 선임된 경력이 있음.",
+          "대전투자금융은 대전시가 자본금 500억원을 전액 출자하여 설립되었으며, 강태희 대표 선임으로 자본운용 전략과 사업 추진력의 향상이 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/future/2026/12/06/2026120215295161566",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"외환 고수 찾아라\"...하나은행 '외국환 골든벨' 개최",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "13:38 KST",
+        "publishedAt": "2026-12-06T13:38:00+09:00",
+        "summary": [
+          "국내 금융권 최초 외국환 지식 경연대회 [파이낸셜뉴스] 하나은행 직원 100명이 모여 외국환 지식을 겨뤘다",
+          "6일 금융권에 따르면 지난 4일 서울 중구 하나금융그룹 명동사옥에서 '2026년 외국환 골든벨' 결선을 개최했다",
+          "하나은행은 올해 '외국환 골든벨 유니버시티'를 주제로 자율학습 프로그램 '작심이주 챌린지'를 도입했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612061228067705",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "외국환 골든벨 기념촬영하는 이호성 하나은행장",
+        "source": "뉴스1",
+        "pubDate": "2026-12-06",
+        "pubTime": "13:31 KST",
+        "publishedAt": "2026-12-06T13:31:00+09:00",
+        "summary": [
+          "이호성 하나은행장이 하나금융그룹 명동사옥에서 열린 '2026년 외국환 골든벨' 지식 경연대회에서 임원 및 우수 직원들과 기념촬영을 진행함.",
+          "'외국환 골든벨'은 직원들의 외국환 업무 역량 강화와 전문 인재 육성을 목표로 개최된 지식 경연대회임.",
+          "이 행사는 직원들의 전문성 제고와 함께 조직 내 우수 직원들의 성과를 인정하는 관전 쟁점으로 볼 수 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/photos/8249653",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "[단독] 5대 금융지주 \"이익 본 곳이 더\"… 증권사 \"건전성 따져보고\"[증...",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "18:33 KST",
+        "publishedAt": "2026-12-06T18:33:00+09:00",
+        "summary": [
+          "5대 금융지주 \"이익 본 곳이 더\"… 증권사 \"건전성 따져보고\"[증",
+          "기존엔 은행 중심이었으나 앞으로는 '수익자 부담 원칙'에 따라 증권사 등 금융투자업계가",
+          "6일 복수의 금융권 고위 관계자는 \"은행이나 보험사의 경우 증시와 직접 관련이 없음에도 증권사를 대신해 그간 증안펀드"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612061832126620",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[단독] 5대 금융그룹 \"증안펀드 증권사 부담 확대하라\"...증권사 \"건전성...",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "17:57 KST",
+        "publishedAt": "2026-12-06T17:57:00+09:00",
+        "summary": [
+          "5대 금융그룹이 증권시장 건전성 강화를 위해 증권사의 증안펀드 부담 확대를 요구하고 있음.",
+          "기존에는 은행 중심으로 부담이 부과됐으나 앞으로는 수익자 부담 원칙에 따라 증권사를 포함한 금융투자업계로 확대될 예정임.",
+          "증권사 부담 확대에 따른 건전성 영향과 향후 금융시장 규제 방향이 주요 관전 쟁점으로 부상하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612061624558262",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[단독] \"수익자 부담 원칙\"...증안펀드, 증권사 출자 부담 50% 이상 추진",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-06",
+        "pubTime": "16:08 KST",
+        "publishedAt": "2026-12-06T16:08:00+09:00",
+        "summary": [
+          "금융투자업계의 증권사 출자 비중을 증안펀드 조성액의 50% 이상으로 대폭 확대하는 방안이 추진됨",
+          "현재 증안펀드에서 증권사의 부담 비중은 이를 밑돌고 있으며, 5대 금융그룹 등 금융권의 참여 확대로 변화가 예상됨",
+          "증권사에게 부담이 커지는 수익자 부담 원칙 적용에 따른 출자 비중 증가는 향후 펀드 조성과 운영에 중요한 관전 포인트임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612061420011405",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "[챗ICT]진화하는 게임 결제창…간편결제 넘어 스테이블코인으로",
+        "source": "비즈워치",
+        "pubDate": "2026-12-06",
+        "pubTime": "12:00 KST",
+        "publishedAt": "2026-12-06T12:00:00+09:00",
+        "summary": [
+          "결제는 더 간편하게, 그러면서 수수료 부담은 낮추는 게 핵심입니다",
+          "최근에는 대형 플랫폼과 손잡거나 새로운 결제수단을 도입하며 결제창 자체를 바꾸는 시도도 이어지고 있습니다",
+          "익숙한 결제창, 줄어드는 수수료 넷마블은 최근 카카오그룹과 원화 스테이블코인 기반 게임 결제 생태계 구축을 위한 업무협약(MOU)을 체결했습니다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.bizwatch.co.kr/article/mobile/2026/12/03/0027",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "전남광주 벤처·ICT인 한자리에…3년간 1천억 지역 성장펀드 투자",
+        "source": "아시아경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "17:57 KST",
+        "publishedAt": "2026-12-06T17:57:00+09:00",
+        "summary": [
+          "전남광주 벤처·ICT인 한자리에…3년간 1천억 지역 성장펀드 투자",
+          "강명수 산업경제부시장은 축사에서 \"전남광주 지역 1,400여 개 벤처기업이 혁신과 도전으로 지역경제의 미래를 열고",
+          "있다\"며 \"지역 성장펀드를 통해 향후 3년간 약 1,000억 원 규모의 유망 벤처기업 집중 투자를 추진하고"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026120614171763144",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "임대 1채당 232만원 손해…‘생산적 금융’ 원칙도 역행",
+        "source": "서울경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "17:45 KST",
+        "publishedAt": "2026-12-06T17:45:00+09:00",
+        "summary": [
+          "임대 1채당 232만원 손해…‘생산적 금융’ 원칙도 역행",
+          "우선 정부가 내세우는 ‘생산적 금융’ 원칙에 위배된다. 이재명 대통령은 그동안 “부동산에 집중된 금융권",
+          "의 자금 흐름을 기업과 모험자본으로 돌리는 대전환이 필요하다”고 여러차례 강조해왔다. 미래대응기금이"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20123293?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[이슈인터뷰]712명 중 5명…우리은행 생산적 금융 '최정예 요원'을 만나...",
+        "source": "아시아경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "10:00 KST",
+        "publishedAt": "2026-12-06T10:00:00+09:00",
+        "summary": [
+          "우리은행은 9월에 712명 중 5명을 선발해 '블루스타 RM' 1기를 구성하여 생산적 금융을 담당하는 최정예 인력으로 임명함.",
+          "이들 블루스타 RM은 성장 기업을 발굴하고 필요한 금융을 연결하며, 현장 노하우를 후배들에게 전수하는 역할을 수행함.",
+          "생산적 금융의 최전선에 선 이들 인력은 우리은행의 금융 서비스 경쟁력 강화와 성장 기업 지원 전략의 핵심 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026120414005899821",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "AI로 향하는 뭉칫돈…국민성장펀드가 바꿀 벤처투자 지형",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-06",
+        "pubTime": "08:08 KST",
+        "publishedAt": "2026-12-06T08:08:00+09:00",
+        "summary": [
+          "AI로 향하는 뭉칫돈…국민성장펀드가 바꿀 벤처투자 지형",
+          "정책성 블라인드 펀드 7.2조 결성…반도체·AI·데이터센터 투자 쏠림 심화 국민성장펀드 (PG)[김선영 제작]",
+          "일러스트 정부의 생산적 금융 기조에 힘입어 '역대급' 뭉칫돈이 벤처투자 시장으로 향하고 있다. 국민성장펀드의"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448191",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "[외환-주간] 다가온 연말, 연저점 또 낮출까…'美 FOMC·CPI' 대기",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-06",
+        "pubTime": "13:02 KST",
+        "publishedAt": "2026-12-06T13:02:00+09:00",
+        "summary": [
+          "연말을 앞두고 외환시장이 미국 연방준비제도(Fed)와 소비자물가지수(CPI)를 주시하며 1,310원대에서 방향성을 탐색 중임.",
+          "미국의 고용 감소로 연준의 빅스텝(50bp 금리 인상) 기대가 낮아졌으며, 25bp 금리 인상이 유력한 상황임.",
+          "연준의 금리 인상 폭 축소 기대가 달러 환율에 미칠 영향과, 연저점 경신 여부가 향후 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448212",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-06",
+        "pubTime": "09:02 KST",
+        "publishedAt": "2026-12-06T09:02:00+09:00",
+        "summary": [
+          "9일에는 올해 마지막 연방공개시장위원회(FOMC) 정례회의 2일차가 진행되어 금리 결정과 경제전망이 발표됨.",
+          "케빈 워시 연준 의장의 기자회견과 11월 기존주택판매 지표가 이번 주 핵심 경제 이벤트에 포함됨.",
+          "12월 10일 예정된 11월 소비자물가지수(CPI) 발표와 주간 신규 실업수당 청구 건수, 주요 기업 실적도 투자 판단의 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448201",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "뜻밖의 화제, 젠슨 황의 손톱…무슨 사연이 있길래",
+        "source": "경향신문",
+        "pubDate": "2026-12-06",
+        "pubTime": "08:42 KST",
+        "publishedAt": "2026-12-06T08:42:00+09:00",
+        "summary": [
+          "뜻밖의 화제, 젠슨 황의 손톱…무슨 사연이 있길래",
+          "젠슨 황 엔비디아 최고경영자(CEO)의 손톱이 뜻밖의 화제가 됐다. 지난 12월 3일(현지시간) 미국 연방 상원",
+          "손톱이 마치 GPU(그래픽처리장치)를 하나하나 맨손으로 깎아 만든 것 같다는 농담도 나왔다. 청문회 생중계"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://weekly.khan.co.kr/article/202612060842001",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
