@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 07:33 KST",
+  "generated_at": "2026-12-07 11:52 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -385,6 +385,25 @@
     "sto": [
       {
         "top": true,
+        "headline": "볼록체인 석학의 경고…“은행 중심 스테이블코인, 韓 금융혁신 가로막...",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-06",
+        "pubTime": "17:01 KST",
+        "publishedAt": "2026-12-06T17:01:00+09:00",
+        "summary": [
+          "은행권이 과반 지분을 보유한 컨소시엄에 원화 스테이블코인 발행을 우선 허용하는 구조가 마련됨을 확인.",
+          "기술기업 등 다른 주체보다 은행 중심 발행이 우위를 갖도록 정부가 제도적으로 지원하는 점이 강조됨.",
+          "탭스콧 회장은 이러한 은행 중심 스테이블코인 체제가 한국 금융혁신을 가로막는 요인으로 작용할 수 있음을 경고함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10959581?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[챗ICT]진화하는 게임 결제창…간편결제 넘어 스테이블코인으로",
         "source": "비즈워치",
         "pubDate": "2026-12-06",
