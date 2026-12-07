@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 06:42 KST",
+  "generated_at": "2026-12-08 07:34 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -663,6 +663,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.edaily.co.kr/News/Read?newsId=03890086645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "IBK국민성장펀드, 초장기 기술투자에 230억 출자",
+        "source": "딜사이트",
+        "pubDate": "2026-12-07",
+        "pubTime": "18:34 KST",
+        "publishedAt": "2026-12-07T18:34:00+09:00",
+        "summary": [
+          "IBK국민성장펀드 1호가 초장기기술투자펀드에 최대 230억원을 출자하는 계획을 밝혔다.",
+          "산은·우리운용이 선정한 위탁운용사(GP)를 대상으로 매칭 출자를 실시하며, 운용 기간은 최장 15년으로 내년 3월 결성을 목표로 하고 있다.",
+          "이번 출자는 초장기 기술투자 분야에 대한 지속적 지원을 강화하며, 펀드 운용 및 결성 일정이 투자 활성화의 중요한 관전 쟁점으로 부각되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174252",
         "edition": "0730",
         "editionLabel": "07:30"
       },
