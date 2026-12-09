@@ -1,20 +1,20 @@
 {
-  "attempted_at": "2026-12-09 07:34 KST",
+  "attempted_at": "2026-12-10 06:41 KST",
   "state": "published",
-  "run_url": "https://github.com/juyeong0379/Juyeong/actions/runs/48177712829",
+  "run_url": "https://github.com/juyeong0379/Juyeong/actions/runs/48409112700",
   "steps": {
     "GENERATE": "success",
     "VALIDATE": "success",
     "PUBLISH": "success",
     "PAGES": "success"
   },
-  "data_generated_at": "2026-12-09 07:34 KST",
+  "data_generated_at": "2026-12-10 06:41 KST",
   "article_counts": {
     "ecm": 3,
     "corp": 3,
     "ma": 3,
     "re": 3,
-    "infra": 3,
+    "infra": 2,
     "hana": 3,
     "peer": 3,
     "sto": 3,
