@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 06:41 KST",
+  "generated_at": "2026-12-10 18:56 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -346,6 +346,25 @@
     "infra": [
       {
         "top": true,
+        "headline": "[더벨][2026 SGC 인사] 'AI 데이터센터' 띄운 이우성, SGC 부회장 승진…...",
+        "source": "더벨",
+        "pubDate": "2026-12-10",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-10T07:02:00+09:00",
+        "summary": [
+          "이우성 사장이 인공지능 데이터센터 사업을 주도하며 SGC그룹 부회장으로 승진함.",
+          "SGC그룹은 재무구조를 감안해 부채비율에 영향이 없는 사모펀드 방식을 활용한 프로젝트파이낸싱 조달을 시행함.",
+          "AI 데이터센터 사업이 SGC그룹의 신성장동력 발굴에 기여한 점이 그룹 내 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081712530760105967",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "S&P \"韓, AI 인프라 구축 힘입어 성장…AI 쏠림·조달비용 부담은 변수\"...",
         "source": "연합인포맥스",
         "pubDate": "2026-12-09",
