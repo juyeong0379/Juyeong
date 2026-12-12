@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-12-13 01:40 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "글로벌 시장을 통해 본 한국 세컨더리 시장 활성화 방안",
+      "source": "자본시장연구원",
+      "date": "2026-10-19",
+      "url": "https://www.kcmi.re.kr/publications/pub_detail_view?cno=6867&syear=2026&zcd=002001016&zno=1942",
+      "type": "자본시장포커스",
+      "related_article_urls": [
+        "https://www.fntimes.com/html/view.php?ud=2026121215193378198a55064dd1_18"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "[IPO챗] 연말 IPO 한파 속 내주 제논 등 4개사 공모주 청약",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-12",
+        "pubTime": "09:00 KST",
+        "publishedAt": "2026-12-12T09:00:00+09:00",
+        "summary": [
+          "다음 주(14∼18일)에는 제논과 엠디에스코리아 등 4개 기업이 일반투자자 대상 공모주 청약에 나선다",
+          "12일 금융투자업계에 따르면 전력변환 설비 전문 제조기업 데스틴파워는 오는 14일까지 일반투자자 대상 공모주 청약을 진행한다",
+          "◇ 기관 수요예측 ▲ 피지티, 코스닥, 1만8천∼2만원(12월 16일 확정 예정), 8∼14일, 공모주 청약 17∼18일, 대표주관사 한국투자증권, 인수회사 유안타증권"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261209134251008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [],
+    "ma": [],
+    "re": [],
+    "infra": [],
+    "hana": [],
+    "peer": [
+      {
+        "top": true,
+        "headline": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-12",
+        "pubTime": "13:00 KST",
+        "publishedAt": "2026-12-12T13:00:00+09:00",
+        "summary": [
+          "가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+          "은행과 증권사 등 기존 금융회사들도 스테이블코인 결제·송금부터 가상자산 보관·중개에 이르기까지",
+          "정부안은 디지털자산 매매·중개·보관업을 인가 대상으로 두면서 은행과 증권사 등 기존 금융사를 인가 대상에서"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261211175700002?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "“2028년 디지털자산기본법 시행 전 토큰화 인프라 갖춰야” [크립토360...",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-12",
+        "pubTime": "13:38 KST",
+        "publishedAt": "2026-12-12T13:38:00+09:00",
+        "summary": [
+          "2028년 디지털자산기본법 시행 전 국내 금융사들은 자산 토큰화 인프라를 구축해야 한다는 전망이 제기됨.",
+          "내년 2월 토큰증권 제도 시행을 앞둔 상황에서 디지털자산기본법 시행이 토큰화 사업 본격화의 계기가 될 것으로 평가됨.",
+          "초기 수익성 불확실성에도 불구하고 시장 선점이 중요한 관전 포인트로 부각됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10967480?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-12",
+        "pubTime": "09:00 KST",
+        "publishedAt": "2026-12-12T09:00:00+09:00",
+        "summary": [
+          "디지털자산법 도입으로 기존 코인 다단계 사업에 대한 처벌 사각지대 해소 가능성이 제기됨을 알림.",
+          "C 업체는 스테이블코인을 포함한 여러 코인을 수년간 발행하며 투자금을 모았으나, 발행 코인 가치는 1년여 만에 최고가 대비 90% 이상 폭락함.",
+          "코인 가치 급락과 디지털자산법 시행에 따른 투자자 피해 구제 및 시장 신뢰 회복이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261211174900002?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "[프로필] 조효승 BNK벤처투자 대표 내정자, 증권사·VC서 투자경험 쌓아...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-12",
+        "pubTime": "17:10 KST",
+        "publishedAt": "2026-12-12T17:10:00+09:00",
+        "summary": [
+          "조효승 씨가 BNK벤처투자 대표로 내정되어 부산 지역 생산적 금융과 지역 기업 투자 활성화에 중요한 역할을 맡게 됨.",
+          "조 내정자는 증권사와 벤처캐피털 투자 경험을 바탕으로 BNK금융지주 내에서 IB 전문성을 인정받음.",
+          "조 내정자 선임이 BNK벤처투자의 투자 역량 강화와 지역 금융 생태계 활성화에 미칠 영향이 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026121215193378198a55064dd1_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "BNK금융 자회사 4곳 수장 교체… 증권·운용·벤처투자 외부 전문가 영입",
+        "source": "아시아경제",
+        "pubDate": "2026-12-12",
+        "pubTime": "16:51 KST",
+        "publishedAt": "2026-12-12T16:51:00+09:00",
+        "summary": [
+          "BNK금융 자회사 4곳 수장 교체… 증권·운용·벤처투자 외부 전문가 영입",
+          "투자증권과 자산운용, 벤처투자 등 자본시장 관련 계열사 3곳에는 외부 전문가를 영입하고,",
+          "저축은행은 그룹 내부 인사로 세대교체를 추진한다. 신용정보는 현 대표 체제를 유지한다. BNK금융지주는 지난 11일"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026121216510331337",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "\"젠슨 황·트럼프 친분에 美 상무부, 엔비디아 칩 中 밀수조사 지연\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-12",
+        "pubTime": "18:37 KST",
+        "publishedAt": "2026-12-12T18:37:23+09:00",
+        "summary": [
+          "젠슨 황 엔비디아 CEO와 도널드 트럼프 대통령의 친분으로 미국 상무부의 엔비디아 AI 반도체 중국 밀수 의혹 조사가 지연됨이 보고되었음",
+          "미 상무부 고위 관계자들은 황 CEO의 대통령 영향력을 이유로 엔비디아 관련 조사가 소극적으로 진행되었으나 조사 중단이나 특혜 제공 명시는 없었다고 밝힘",
+          "이 조사는 하워드 러트닉 상무장관 취임 후 3개월 이내에 조사관들의 소환장 발부와 현장 조사를 포함한 밀접 사건 조사가 중단된 정황과 연관됨"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261212_0003906465",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
