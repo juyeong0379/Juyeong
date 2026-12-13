@@ -1,0 +1,373 @@
+{
+  "generated_at": "2026-12-14 00:43 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "앤트로픽 흥행에 고무됐나...오픈AI, IPO 속도 낸다",
+        "source": "서울경제",
+        "pubDate": "2026-12-13",
+        "pubTime": "17:44 KST",
+        "publishedAt": "2026-12-13T17:44:00+09:00",
+        "summary": [
+          "오픈AI가 이르면 내년 초를 목표로 기업공개(IPO) 준비를 서두르고 있다는 외신 보도가 있었다.",
+          "미 경제매체 비즈니스인사이더는 복수의 소식통을 인용해 오픈AI가 2027년 상반기 중 IPO를 계획 중임을 전했다.",
+          "오픈AI의 IPO 추진은 경쟁사 동향과 시장 흥행 효과가 배경으로 추정되며 향후 시장 영향을 주목할 필요성이 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20126072?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "‘Mr. IPO’ Jay Ritter: High-Valuation IPOs Like Anthropic Have Lagged M...",
+        "source": "조선일보",
+        "pubDate": "2026-12-13",
+        "pubTime": "11:41 KST",
+        "publishedAt": "2026-12-13T11:41:00+09:00",
+        "summary": [
+          "‘Mr. IPO’ Jay Ritter: High-Valuation IPOs Like Anthropic Have Lagged M",
+          "Delaying an IPO to Chase a Higher Valuation Is a ‘Risky Strategy,’ He Says of OpenAI His",
+          "IPO,” Ritter spoke with WEEKLY BIZ three times before and after Anthropic’s listing. Of"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.chosun.com/english/long-reads-en/2026/12/13/EQKSNY33HFFKNHDSM74H5FXLI4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[이번주 IPO]12월 셋째 주 수요예측·청약 일정",
+        "source": "아시아경제",
+        "pubDate": "2026-12-13",
+        "pubTime": "08:00 KST",
+        "publishedAt": "2026-12-13T08:00:00+09:00",
+        "summary": [
+          "이달 12월 셋째 주에는 엠디에스코리아, 제논, 피지티가 일반 청약을 진행하는 일정이 예정됨.",
+          "엠디에스코리아는 최종 공모가를 희망 공모가 밴드 상단인 1만1500원으로 확정하고, 수요예측 경쟁률이 879.9대 1에 달함.",
+          "이번 청약 일정은 투자자의 관심이 높은 가운데 각 사의 공모가 책정과 수요예측 결과가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026121210072858823",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "오픈AI, 내년 상반기 상장 추진…매출 부진 속 자금 조달 시급",
+        "source": "매일경제",
+        "pubDate": "2026-12-13",
+        "pubTime": "15:22 KST",
+        "publishedAt": "2026-12-13T15:22:00+09:00",
+        "summary": [
+          "오픈AI, 내년 상반기 상장 추진…매출 부진 속 자금 조달 시급",
+          "미국 경제매체 비즈니스 인사이더는 현지 시각 12일, 오픈AI가 내년 상반기 중에 기업공개(IPO)를 하겠다는",
+          "통한 자금 조달이 시급합니다. 그러나 최근 자금 조달 라운드에서 인정받은 1조 2천500억 달러(약 1천700조 원)"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5236103",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "신동준 오스코텍 대표 \"경영권 매각땐 일반주주도…가격 프리미엄 보장...",
+        "source": "한국경제",
+        "pubDate": "2026-12-13",
+        "pubTime": "17:38 KST",
+        "publishedAt": "2026-12-13T17:38:00+09:00",
+        "summary": [
+          "오스코텍의 경영권 매각 과정에서 인수 가격을 둘러싼 신동준 대표와 김씨 간 분쟁이 발생하고 있음.",
+          "신 대표는 외부 전문기관의 기업가치 평가를 통해 적절한 거래 가격 산정을 추진하고 있음.",
+          "경영권 매각 시 일반주주에게도 가격 프리미엄이 보장되는 것이 분쟁의 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121367271",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "'50%+1주냐, 100% 매수냐'...의무공개매수 절충 고심하는 당정",
+        "source": "머니투데이",
+        "pubDate": "2026-12-13",
+        "pubTime": "16:08 KST",
+        "publishedAt": "2026-12-13T16:08:00+09:00",
+        "summary": [
+          "민주당과 정부는 의무공개매수 기준을 둘러싸고 50%+1주와 100% 매수 사이에서 절충안을 마련하는 방안을 고심하고 있음.",
+          "절충안 마련 과정에서 자대위의 문제 의식과 일반주주, 기업 등의 의견을 반영하고 있어 다양한 이해관계자가 참여하는 배경이 존재함.",
+          "100% 공개매수가 인수자의 자금 부담을 증가시켜 M&A 시장을 위축시킬 수 있다는 점이 당정의 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/politics/2026/12/13/2026121312173555625",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "대전환위, 의무공개매수 70%대 검토 부인",
+        "source": "뉴스핌",
+        "pubDate": "2026-12-13",
+        "pubTime": "11:09 KST",
+        "publishedAt": "2026-12-13T11:09:00+09:00",
+        "summary": [
+          "대전환위원회가 상장사 경영권 인수 시 의무공개매수 물량을 70%대로 확대하는 방안을 검토 중이라는 보도를 부인함.",
+          "국회에 계류 중인 법안을 보완해 일반주주의 매각 기회를 보장할 필요가 제기되고 있음.",
+          "의무공개매수 비율 확대 방안 관련 정부와 국회 간 논의 및 법안 보완이 관전 쟁점으로 부상함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newspim.com/news/view/20261213000022",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나금융, 안산 취약계층 자립에 8000만원 기부",
+        "source": "전자신문",
+        "pubDate": "2026-12-13",
+        "pubTime": "09:28 KST",
+        "publishedAt": "2026-12-13T09:28:00+09:00",
+        "summary": [
+          "하나금융, 안산 취약계층 자립에 8000만원 기부",
+          "하나금융그룹은 지난 10일 경기도 안산 지역 고용취약계층의 자립과 지역사회 상생을 위해 8000만원을 기부했다",
+          "지난 9월 안산에서 열린 골프대회 수익과 매칭그랜트 기금을 지역 복지 현장에 환원해 맞춤형 자립"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261213000013",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [],
+    "sto": [
+      {
+        "top": true,
+        "headline": "IB·자산관리 강자 한투…토큰증권 주도권 총력전",
+        "source": "매일경제",
+        "pubDate": "2026-12-13",
+        "pubTime": "17:23 KST",
+        "publishedAt": "2026-12-13T17:23:00+09:00",
+        "summary": [
+          "한국투자증권은 기업금융과 자산관리 분야의 강점을 바탕으로 토큰증권 시장 주도권 확보에 총력을 기울이고 있음.",
+          "회사는 자체 토큰증권 플랫폼을 구축하여 경쟁력 있는 상품을 소비자들에게 제공하고 있음.",
+          "토큰증권 시대를 대비해 기존 IB·자산관리 역량과 신기술을 융합하는 전략이 시장 주도권 확보의 핵심 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12233008",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "조각투자 넘어 ETF·채권까지… 금투업계, 토큰증권 선점 경쟁",
+        "source": "조선일보",
+        "pubDate": "2026-12-13",
+        "pubTime": "08:00 KST",
+        "publishedAt": "2026-12-13T08:00:00+09:00",
+        "summary": [
+          "토큰증권(STO) 제도 시행을 앞두고 금융투자업계에서 시장 선점 경쟁이 치열해지고 있음.",
+          "기존 조각투자 중심 토큰증권 사업이 내년 2월 제도 시행에 맞춰 MMF, 채권, ETF 등 전통 금융상품으로 확대되고 있음.",
+          "금투업계의 토큰증권 사업 확대는 제도 시행 이후 다양한 금융상품의 토큰화 가능성을 보여주며 시장 경쟁을 촉진할 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003212",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "신한은행, 기업여신 공급 3조 늘 때 생산적금융 5조 늘렸다",
+        "source": "블로터",
+        "pubDate": "2026-12-13",
+        "pubTime": "13:00 KST",
+        "publishedAt": "2026-12-13T13:00:00+09:00",
+        "summary": [
+          "신한은행, 기업여신 공급 3조 늘 때 생산적금융 5조 늘렸다",
+          "올해 1~9월 생산적금융 공급 증가액은 전체 기업여신 공급 증가액의 1.5배에 이르렀다",
+          "같은 기간 나머지 기업여신 공급은 1조6000억원가량 줄었다. 영업점 성과평가 기준부터 기업여신 심사체계까지 손질하며"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681080",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "4대 금융 VC 수장 모두 재신임…벤처펀드 성장 속 안정에 방점",
+        "source": "머니투데이",
+        "pubDate": "2026-12-13",
+        "pubTime": "09:00 KST",
+        "publishedAt": "2026-12-13T09:00:00+09:00",
+        "summary": [
+          "4대 금융 벤처캐피탈(VC) 수장이 모두 재신임되어 벤처펀드 성장과 안정에 주목하는 인사 결정이 이루어짐.",
+          "은행과 증권 등 주요 계열사와 달리 투자 회수까지 긴 시간이 필요한 모험자본 투자 특성을 감안하여 연임이 결정된 사실.",
+          "재신임을 통한 안정적 경영 유지가 벤처펀드 성장에 미칠 영향과 장기 투자 전략에 관한 업계 관심이 집중됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/future/2026/12/13/2026121016474672459",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "벨기에 총리, 예산안 합의 불발에 사임···프랑스 이어 유럽 재정 갈등...",
+        "source": "경향신문",
+        "pubDate": "2026-12-13",
+        "pubTime": "17:39 KST",
+        "publishedAt": "2026-12-13T17:39:00+09:00",
+        "summary": [
+          "벨기에 총리가 예산안 합의 실패로 인한 정부 위기 상황 속에서 사임을 결정함.",
+          "벨기에 재정 상황이 유로존 내 취약한 편이며 EU 집행위원회가 관련 상황을 주시하고 있음.",
+          "프랑스에 이어 벨기에에서도 재정 건전성 확보를 둘러싼 정치적 갈등이 유럽 전역의 재정 문제 확산을 시사함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.khan.co.kr/article/202612131739001",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"11일간 CEO 맡고 269억원\"…엔비디아 CFO가 받는 파격 보상",
+        "source": "뉴시스",
+        "pubDate": "2026-12-13",
+        "pubTime": "09:07 KST",
+        "publishedAt": "2026-12-13T09:07:00+09:00",
+        "summary": [
+          "10일(현지시간) 포춘에 따르면 엔비디아는 전날 미국 증권거래위원회(SEC)에 제출한 공시를 통해 크레스 CFO에 대한 특별 보상 계획을 공개했다",
+          "임시 CEO 재임에 따른 주식 보상액만 따져도 하루 약 182만달러(약 24억원), 시간당 약 7만6000달러(약 1억원)에 달한다",
+          "지난 13년간 엔비디아 CFO를 맡아온 크레스의 2026회계연도 총보수는 1430만달러(약 190억원)였다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261211_0003905796",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
