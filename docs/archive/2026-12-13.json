@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 01:40 KST",
+  "generated_at": "2026-12-13 18:18 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -100,6 +100,25 @@
     "ecm": [
       {
         "top": true,
+        "headline": "해킹 사고로 국내외 IPO 철회·연기… 기업 자금조달 변수 된 사이버보...",
+        "source": "조선비즈",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-13T06:02:00+09:00",
+        "summary": [
+          "해킹 사고로 인해 국내외 기업들이 IPO 일정을 연기하거나 상장 계획을 철회하는 사례가 발생함.",
+          "이나인페이의 25억원 탈취 피해로 IPO가 내년 1월로 연기된 구체적 상황과 일본 WHI홀딩스가 상장을 철회했다는 사실이 확인됨.",
+          "이러한 사이버보안 문제는 기업의 자금조달 환경에 영향을 미치며, 향후 보안 강화 대책이 주요 관전 쟁점이 될 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/13/OXFVKVX4HFG5ZGMMAF5S562UBM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[IPO챗] 연말 IPO 한파 속 내주 제논 등 4개사 공모주 청약",
         "source": "연합뉴스",
         "pubDate": "2026-12-12",
@@ -119,13 +138,72 @@
       }
     ],
     "corp": [],
-    "ma": [],
-    "re": [],
+    "ma": [
+      {
+        "top": true,
+        "headline": "의무공개매수제 손질 속도 내는데…금융입법은 제동",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:13 KST",
+        "publishedAt": "2026-12-13T06:13:00+09:00",
+        "summary": [
+          "의무공개매수제 손질을 위한 개정안이 신속히 추진되고 있음.",
+          "더불어민주당 권칠승 정책위의장은 현 개정안이 일반주주의 매각 기회를 제한하고 100% 안이 M&A 시장 위축 우려를 낳는다고 지적함.",
+          "금융입법은 이러한 우려 때문에 개정안 통과에 제동을 걸면서 관련 논의가 지연되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261212044400002?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "저신용자 대출한다더니 부동산PF 손 댄 대부업체…포용금융 '흔들'",
+        "source": "머니투데이",
+        "pubDate": "2026-12-13",
+        "pubTime": "07:00 KST",
+        "publishedAt": "2026-12-13T07:00:00+09:00",
+        "summary": [
+          "대부업체들이 원래 계획한 저신용자 대출 대신 부동산프로젝트파이낸싱(PF) 분야에 진출하는 현상이 확인됨.",
+          "은행과 저축은행에 적용되는 투자자산의 위험도별 건전성 규제가 부동산PF에 대해서는 별도로 마련되어 있지 않으며, 담보 관리 체계에도 허점 존재.",
+          "이러한 상황이 포용금융 정책의 신뢰성 및 안정성에 부정적 영향을 미치고 있으며, 고위험·고수익 사업의 제한 부재가 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/finance/2026/12/13/2026121115552457261",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "infra": [],
     "hana": [],
     "peer": [
       {
         "top": true,
+        "headline": "증시 한파로 증권사 연말 실적도 '먹구름', 내년 실적 가를 승부처는 '기...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-13T06:02:00+09:00",
+        "summary": [
+          "증권사들은 내년 위탁매매 수익 감소 예상 속에 기업금융(IB) 역량이 실적을 좌우하는 승부처로 부상할 전망임.",
+          "최근 과징금이 4분기 장부에 반영되어 증권사 분기 순이익에 상당한 부담을 줄 것으로 확인됨.",
+          "증시 한파로 인해 증권사 연말 실적에 먹구름이 드리우며, 내년 실적 개선 여부가 IB 성과에 달린 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454317",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
         "source": "연합뉴스",
         "pubDate": "2026-12-12",
@@ -147,6 +225,25 @@
     "sto": [
       {
         "top": true,
+        "headline": "발행만으론 부족하다…은행권, 스테이블코인 매매·중개업 인가에 관심",
+        "source": "뉴스1",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-13T06:00:00+09:00",
+        "summary": [
+          "은행권이 원화 스테이블코인 발행 주도권 확보를 넘어서 직접 유통을 위한 디지털자산업 인가에 관심을 보임.",
+          "정부가 디지털자산업을 기능별로 세분화하는 방안을 제시하여 은행의 스테이블코인 매매 및 중개업 인가 가능성이 높아짐.",
+          "은행 자체 채널에서 스테이블코인 매매와 중개가 가능해질 경우 디지털자산 유통 구조에서 은행의 역할 강화가 예상됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-finance/6381245",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "“2028년 디지털자산기본법 시행 전 토큰화 인프라 갖춰야” [크립토360...",
         "source": "헤럴드경제",
         "pubDate": "2026-12-12",
@@ -228,6 +325,44 @@
     "other": [
       {
         "top": true,
+        "headline": "[마이애미 G20 D-1] 트럼프式 다자외교…미중 무역휴전 연장할까",
+        "source": "뉴시스",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:30 KST",
+        "publishedAt": "2026-12-13T06:30:00+09:00",
+        "summary": [
+          "트럼프 대통령은 미중 무역휴전 연장을 위해 G20에서 관세 인하와 희토류 수출통제 유예 협상을 진행하는 다자외교 방식을 채택함.",
+          "미 국무부는 10일 발표한 성명에서 트럼프 대통령이 경제성장 촉진과 미국 국민 번영을 위해 무역휴전 합의에 이르렀다고 밝힘.",
+          "이번 무역휴전 연장 협상은 지난 9월 시작된 휴전 연장 여부가 관전 쟁점으로, 관세 인하와 핵심광물 수출통제 유예가 맞교환 조건임이 확인됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261211_0003905642",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "트럼프 호화 리조트 모이는 G20 정상…미중 무역휴전 연장 주목",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-13",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-13T06:00:00+09:00",
+        "summary": [
+          "G20 정상들이 트럼프 대통령의 호화 리조트에 모여 국제 무역 현안을 논의하는 핵심 사건 발생.",
+          "미국 무역대표부(USTR)는 무역법 301조에 따라 중국에 추가 관세 부과를 검토 중이며, 중·미 무역휴전 연장에 주목하고 있음.",
+          "이번 회담은 양국의 긴장이 고조된 상황에서 휴전 연장 가능성과 중국의 희토류 보복 준비가 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261212010200071?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "\"젠슨 황·트럼프 친분에 美 상무부, 엔비디아 칩 中 밀수조사 지연\"",
         "source": "뉴시스",
         "pubDate": "2026-12-12",
