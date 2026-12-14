@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 00:43 KST",
+  "generated_at": "2026-12-14 18:42 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -147,6 +147,44 @@
     "corp": [
       {
         "top": true,
+        "headline": "[Invest]투자등급 '턱걸이' 토스, 외화채 시장에서 성장성 입증할까",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-14",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-14T07:02:00+09:00",
+        "summary": [
+          "토스가 국내 사업 기반을 다진 후 외화채 시장에서 자금 조달에 나서며 성장성 입증 기회를 모색 중임.",
+          "외화채 시장 진출은 해외 투자자들을 대상으로 토스의 신용도와 성장성을 검증받는 중요한 계기가 됨.",
+          "채권시장 관계자는 토스가 투자적격등급을 확보한 점을 긍정적으로 평가하며 향후 자금 조달 환경에 미칠 영향을 주목하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380043.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨]UBS 한국 DCM 이끈 장병운 대표, 16년 만에 퇴사",
+        "source": "더벨",
+        "pubDate": "2026-12-14",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-14T07:02:00+09:00",
+        "summary": [
+          "UBS 한국 DCM을 이끌던 장병운 대표가 16년 만에 퇴사하는 변화가 발생함.",
+          "장병운 대표는 외국계 IB DCM 인력이 자리를 옮기던 시기에 외부 영입 없이 UBS 한국 DCM 헤드를 맡아왔다.",
+          "장 대표 재임 기간 UBS는 한국물 주관 실적을 꾸준히 쌓으며 더벨 리그테이블에서 성과를 기록함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101523370800102946",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "오픈AI, 내년 상반기 상장 추진…매출 부진 속 자금 조달 시급",
         "source": "매일경제",
         "pubDate": "2026-12-13",
@@ -247,7 +285,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "peer": [],
+    "peer": [
+      {
+        "top": true,
+        "headline": "[Invest]IMA·발행어음 '분리' 주문했지만…\"서류상 근거만 남기면 돼\" 실...",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-14",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-14T07:02:00+09:00",
+        "summary": [
+          "일부 증권사는 IMA와 발행어음 운용 조직을 자기매매 부문 또는 고유재산 투자 부문 아래에 두고 있어 분리 운영이 미흡함.",
+          "서류상 근거만 남기면 되는 느슨한 차단 기준이 적용되면서 사후 제재 리스크가 발생할 우려가 존재함.",
+          "이러한 조직 운영 및 차단 기준으로 인해 투자 자산 관리 및 발행어음 운용 부문의 분리 강화 필요성 등이 관전 쟁점으로 부상하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/13/2026121380045.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "sto": [
       {
         "top": true,
@@ -265,6 +323,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.mk.co.kr/article/12233008",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "“스테이블코인 발행보다 중요한 건 쓰임새”…문페이가 한국서 주목한...",
+        "source": "동아일보",
+        "pubDate": "2026-12-13",
+        "pubTime": "12:01 KST",
+        "publishedAt": "2026-12-13T12:01:00+09:00",
+        "summary": [
+          "최한결 문페이 전략총괄이사는 지난 4일 동아닷컴과의 인터뷰에서 원화 스테이블코인을 직접 발행하기보다 발행사를 돕는 기술·인프라 파트너로 나서겠다고 밝혔다",
+          "정부가 지난달 24일 공개한 디지털자산기본법 정부안은 도입 초기 은행들이 합산 지분 과반을 보유한 컨소시엄에 원화 스테이블코인 발행을 허용하도록 했다",
+          "발행 대신 인프라…발행 지원부터 유통·결제까지 최 이사는 한국에서 직접 원화 스테이블코인 발행업 인가를 받는 것을 우선 목표로 삼지 않는다고 했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.donga.com/news/Economy/article/all/20261211/135169641/2",
         "edition": "0730",
         "editionLabel": "07:30"
       },
@@ -346,6 +423,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.khan.co.kr/article/202612131739001",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"반도체 대신 완성품 공급\"…젠슨황이 내놓은 中 밀반출 방지책",
+        "source": "뉴시스",
+        "pubDate": "2026-12-13",
+        "pubTime": "10:11 KST",
+        "publishedAt": "2026-12-13T10:11:00+09:00",
+        "summary": [
+          "엔비디아는 미국 외 지역 네오클라우드 고객을 대상으로 GPU 가동 현황 추적 소프트웨어인 '플릿 인텔리전스' 사용 의무화를 도입함.",
+          "황 젠슨 엔비디아 CEO는 반도체 대신 완성품 공급으로 중국 내 기술 밀반출을 방지하는 방안을 제시한 배경으로 이 추적 소프트웨어 도입을 설명함.",
+          "이 조치는 중국 내 불법 반도체 유출을 통제하고 미국 기술 보호를 강화하는 관전 쟁점으로 부각되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261211_0003905364",
         "edition": "0730",
         "editionLabel": "07:30"
       },
