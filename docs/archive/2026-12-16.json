@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 01:02 KST",
+  "generated_at": "2026-12-16 01:11 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -327,6 +327,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.newsis.com/view/NISX20261215_0003909548",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[단독]리츠 민원 3.5배로 늘었는데…금감원, 10년간 검사는 한번[각자도...",
+        "source": "아시아경제",
+        "pubDate": "2026-12-15",
+        "pubTime": "09:03 KST",
+        "publishedAt": "2026-12-15T09:03:00+09:00",
+        "summary": [
+          "최근 10년간 금감원이 리츠에 대한 검사를 단 한 차례만 실시한 것으로 확인됨.",
+          "리츠의 현지 대출 만기, 담보인정비율(LTV), 현금유보(캐시트랩), 환헤지 정산 부담 등 주요 리츠 관련 사항이 점검되지 않는 상황.",
+          "금감원이 리츠에 대한 감독권이 없고 리츠 관련 업무 및 재산 상황을 정기적으로 보고받지 않아 민원이 3.5배로 증가하는 영향과 감독 공백 문제의 관전 쟁점"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026121508410838219",
         "edition": "0730",
         "editionLabel": "07:30"
       }
