@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 00:47 KST",
+  "generated_at": "2026-12-16 00:49 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -14,6 +14,7 @@
       "type": "금융시장 보고서",
       "related_article_urls": [
         "https://www.edaily.co.kr/News/Read?newsId=01869606645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.fnnews.com/news/202612151815482270",
         "https://www.newsis.com/view/NISX20261215_0003909197"
       ]
     },
@@ -26,6 +27,7 @@
       "type": "국제경제이슈",
       "related_article_urls": [
         "https://www.edaily.co.kr/News/Read?newsId=03808086645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.fnnews.com/news/202612151815482270",
         "https://www.mt.co.kr/stock/2026/12/15/2026121515452540800",
         "https://www.newsis.com/view/NISX20261215_0003909401",
         "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101617340720103883"
@@ -174,6 +176,25 @@
     "corp": [
       {
         "top": true,
+        "headline": "AI로 국내외 채권시장 위험신호 알린다",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-15",
+        "pubTime": "18:16 KST",
+        "publishedAt": "2026-12-15T18:16:00+09:00",
+        "summary": [
+          "한미 국채 10년물 금리와 원·달러 환율 등 주요 시장지표를 AI로 분석하여 국내외 채권시장 위험신호를 알리는 서비스 개발 진행.",
+          "AA-등급 회사채 및 카드채 3년물의 신용스프레드와 관심종목 관련 뉴스 제공을 포함한 다양한 데이터와 정보를 활용함.",
+          "투자자들이 채권시장 위험요인을 신속히 파악할 수 있어 시장 대응력 강화 및 효율적인 자산 관리 가능성이 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612151815482270",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "SK바이오팜, PRS 부담 확대…1.25조 역풍",
         "source": "딜사이트경제TV",
         "pubDate": "2026-12-15",
@@ -549,6 +570,25 @@
     "productive": [
       {
         "top": true,
+        "headline": "올릭스, 450억 투자유치…로레알 벤처펀드 추가 참여",
+        "source": "뉴시스",
+        "pubDate": "2026-12-15",
+        "pubTime": "17:56 KST",
+        "publishedAt": "2026-12-15T17:56:00+09:00",
+        "summary": [
+          "올릭스가 450억 원 규모의 투자유치를 성사시키며 로레알 벤처펀드가 추가로 참여하는 변화를 기록함.",
+          "로레알 벤처펀드는 뷰티 브랜드와 바이오테크 및 기술 기업에 투자하는 조직이며, 와이스는 지난해 8월부터 올릭스의 주요 해외 투자사로 협력 중임.",
+          "이번 투자 유치가 올릭스의 주요 해외 투자자인 와이스의 추가 참여와 로레알 벤처펀드의 관심 확대 측면에서 중요한 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261215_0003910287",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[더벨][Peer Match Up | 인핸스 vs 인포시즈] 모험자본 몰린 온톨로지, '...",
         "source": "더벨",
         "pubDate": "2026-12-15",
