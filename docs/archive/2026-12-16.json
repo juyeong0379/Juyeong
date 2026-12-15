@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 04:19 KST",
+  "generated_at": "2026-12-16 06:19 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -589,6 +589,25 @@
     "productive": [
       {
         "top": true,
+        "headline": "대형 저축銀, 주식 보유 한도 두배 늘린다…생산적 금융 활성화",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-16",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-16T06:02:00+09:00",
+        "summary": [
+          "대형 저축銀, 주식 보유 한도 두배 늘린다…생산적 금융 활성화",
+          "건전성 규제 완화해 소상공인 자금 공급 여력도 확대 생산적 금융 활성화를 위해 금융당국이 자산 5조원 이상",
+          "저축은행에 대해 주식 투자 여력을 두배로 늘린다. 금융위원회는 16일 이 같은 내용의 상호저축은행법"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449758",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "올릭스, 450억 투자유치…로레알 벤처펀드 추가 참여",
         "source": "뉴시스",
         "pubDate": "2026-12-15",
