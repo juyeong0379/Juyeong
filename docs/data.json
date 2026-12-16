@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 06:19 KST",
+  "generated_at": "2026-12-16 18:37 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -648,6 +648,25 @@
     "growthfund": [
       {
         "top": true,
+        "headline": "[더벨]'국민성장펀드 유치' 원익로보, IMM 정해민 이사회 합류",
+        "source": "더벨",
+        "pubDate": "2026-12-16",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-16T07:02:00+09:00",
+        "summary": [
+          "원익로보틱스가 국민성장펀드와 IMM크레딧앤솔루션 등 민간 투자자로부터 총 3500억원을 조달함.",
+          "외부 투자자 측 인사인 IMM 정해민이 원익로보틱스 이사회에 합류함.",
+          "이사회 의사결정 과정에서 외부 인사의 참여가 투명성 제고에 긍정적 영향을 미칠 것으로 전망됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612151527032080104831",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "정책자금 쏟아진 한 해…국민성장펀드發 투자 지형 재편",
         "source": "이데일리",
         "pubDate": "2026-12-15",
