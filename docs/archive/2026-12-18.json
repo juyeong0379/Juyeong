@@ -1,0 +1,750 @@
+{
+  "generated_at": "2026-12-18 06:35 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "임팩트투자 생태계 현황과 과제",
+      "source": "자본시장연구원",
+      "date": "2026-10-26",
+      "url": "https://www.kcmi.re.kr/report/report_view?report_no=2341",
+      "type": "조사보고서",
+      "related_article_urls": [
+        "https://view.asiae.co.kr/article/2026121716553783829"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "진원생명과학, 상장폐지 결정 통지받아…22일부터 정리매매",
+        "source": "한국경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "11:06 KST",
+        "publishedAt": "2026-12-17T11:06:31+09:00",
+        "summary": [
+          "코스피 상장사 진원생명과학 이 지난 16일 상장폐지 결정을 통지받았다",
+          "17일 금융감독원 전자공시시스템에 따르면 진원생명과학은 전날 한국거래소 유가증권시장 상장공시위원회로부터 상장폐지 결정을 통지받았다고 이날 공시했다",
+          "정리매매는 오는 22일부터 내년 1월 4일까지 7거래일간 이뤄진다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121759216",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[Invest]알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공...",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-17",
+        "pubTime": "10:04 KST",
+        "publishedAt": "2026-12-17T10:04:00+09:00",
+        "summary": [
+          "알리페이, 또 카카오페이 EB 발행…골드만삭스의 블록딜 사전공",
+          "카카오페이 2대주주 알리페이가 교환사채(EB)를 활용해 사실상 블록딜(시간외 대량매매)에 나섰다",
+          "사전공시제를 통해 30일의 유예기간을 두는 형식을 취했지만, 주식대차 거래를 끼워 넣어 공시 시점에 이미 매각가를"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/17/2026121780034.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "오픈AI, 2월말 IPO 서류 공개 논의…\"'마통' 확대는 차질\"",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-17",
+        "pubTime": "08:41 KST",
+        "publishedAt": "2026-12-17T08:41:00+09:00",
+        "summary": [
+          "오픈AI, 2월말 IPO 서류 공개 논의…\"'마통' 확대는 차질",
+          "앤트로픽 주가는 16일 131.40달러에 마감해 공모가(83달러)보다 58.3% 높다",
+          "오픈AI 상장은 6월 상장한 스페이스X를 포함해 1년이 안 되는 기간 세 번째 기업가치 1조달러 이상 IPO가 된다. 다만 이번 상장은 오픈AI 사업"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261217030300009?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "오픈AI, 자금조달 난항속 개미 투심잡기…전담직 별도 채용",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-18",
+        "pubTime": "03:52 KST",
+        "publishedAt": "2026-12-18T03:52:00+09:00",
+        "summary": [
+          "오픈AI가 자금조달 난항 속에서 개인 투자자 투심 확보 전략에 집중하며 전담직을 별도 채용하고 있음.",
+          "챗GPT 브랜드 파워를 활용해 대중적 인지도를 기반으로 개인 투자자들의 수요를 적극적으로 유치하는 자금조달 방식을 채택함.",
+          "이번 채용은 오픈AI의 자금조달 전략 변화와 개인 투자자 참여 확대 방안에 대한 구체적 움직임으로 관전 포인트가 됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261218005200091?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[마켓인]대신증권, 새해 회사채 시장 찾는다…최대 4000억 조달",
+        "source": "이데일리",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:27 KST",
+        "publishedAt": "2026-12-17T15:27:00+09:00",
+        "summary": [
+          "[이데일리 마켓in 김연서 기자] 대신증권(003540)(AA-)이 연초 공모 회사채 시장을 찾아 최대 4000억원 규모의 자금 조달에 나선다",
+          "(사진=대신증권) 17일 투자은행(IB) 업계에 따르면 대신증권은 내달 19일 최대 4000억원 규모의 회사채를 발행할 예정이다",
+          "한국기업평가와 한국신용평가, NICE신용평가는 대신증권의 무보증사채 신용등급을 ‘AA-’로 평가하고 ‘안정적’ 등급 전망을 부여했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03509606645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[마켓인]신한證 “여전채 투자 매력 저하…내년 1분기 회사채 주목”",
+        "source": "이데일리",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:09 KST",
+        "publishedAt": "2026-12-17T15:09:00+09:00",
+        "summary": [
+          "신한證 “여전채 투자 매력 저하…내년 1분기 회사채 주목",
+          "보고서에 따르면 3년물 기준 ‘AA-’급 여전채 금리는 동일 등급 회사채 금리를 1.3bp(1bp=0.01%포인트) 밑돌고",
+          "있다. 통상 동일 신용등급에서는 회사채 금리가 여전채보다 낮지만 시장금리 하락과 풍부한 유동성을 배경으로"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03427606645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "[자본시장 신흥권력 대전환위②]세 번째 과제는 '적대적 M&A' 활성화?...미...",
+        "source": "아주경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:42 KST",
+        "publishedAt": "2026-12-17T17:42:00+09:00",
+        "summary": [
+          "투자 업계 관측에 따르면 자본시장 신흥권력 대전환의 세 번째 개혁과제는 적대적 M&A 활성화 방안이 될 가능성이 높음.",
+          "기존 정책은 배당 확대와 자사주 소각 등 기업의 자발적인 밸류업 유도에 초점을 맞추었음.",
+          "적대적 M&A 활성화는 경영 성과가 부진한 기업에 대한 경영권 확보 방안으로 주목받고 있어 향후 시장 변화를 관전하는 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261217142700373",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "닥터엘시아 매각 무산…K뷰티·미용의료 M&A '줄다리기'",
+        "source": "한국경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "16:59 KST",
+        "publishedAt": "2026-12-17T16:59:00+09:00",
+        "summary": [
+          "닥터엘시아 매각이 무산되어 K뷰티 및 미용의료 분야의 M&A 시장에서 줄다리기 현상 발생을 확인.",
+          "올해 M&A 시장에서 퓨리토서울, 쿤달, 라비앙, 닥터자르트, 토리든 등 K뷰티 기업들이 매물로 거론되고 있음.",
+          "닥터엘시아 매각 무산으로 인해 다른 화장품 기업들의 매각 성사 여부에 시장 관심이 집중되는 상황 파악."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612176899r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[카카오모빌리티 M&A] 오너 사법리스크 챙기다가…카카오 알짜 모빌리티...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-17",
+        "pubTime": "09:02 KST",
+        "publishedAt": "2026-12-17T09:02:00+09:00",
+        "summary": [
+          "오너 사법리스크 챙기다가…카카오 알짜 모빌리티",
+          "김 창업자가 SM엔터테인먼트 시세조종 혐의로 수사와 재판을 받는 동안 카카오모빌리티의 기업공개(IPO)는 무산됐고",
+          "경영권 매각도 실패했다. 마지막 대안으로 추진한 미국 상장마저 카카오 이사회가 반대했다. 그 사이"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174760",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "휘청이는 리츠…‘반쪽 분리과세’에 큰손 복귀도 요원",
+        "source": "서울경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:56 KST",
+        "publishedAt": "2026-12-17T17:56:00+09:00",
+        "summary": [
+          "휘청이는 리츠…‘반쪽 분리과세’에 큰손 복귀도 요원",
+          "기존에 없던 국외 부동산 비중 30% 이하 제한이 새로 붙어 미래에셋글로벌리츠·신한글로벌액티브리츠",
+          "내년 차환 비중과 전용 계좌 가입 요건을 따져야 한다”며 “리츠·고배당 상장지수펀드(ETF)의 분리과세"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20128131?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "부동산 PF 수치 개선 착시…? 내년 저축은행 더 어려워질 이유",
+        "source": "머니투데이",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:39 KST",
+        "publishedAt": "2026-12-17T17:39:00+09:00",
+        "summary": [
+          "저축은행 부동산 프로젝트파이낸싱(PF) 연체율은 3.6%로 낮게 나타났으나 토지담보대출 연체율은 35.2%에 달해 10배 차이가 발생함을 금융위원회가 발표함.",
+          "일부 저축은행 경영공시에 따르면 PF 연체율은 낮으나 부동산·건설업 관련 연체 상황은 심각하다는 현실이 나타났음.",
+          "내년 저축은행의 부동산 관련 연체 문제 심화가 예상되며, 이는 금융시장과 저축은행 경영 안정성에 중요한 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/finance/2026/12/18/2026121614291647618",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "엇갈리는 정상화 해법…제이알리츠, 임시주총 앞두고 전운[각자도생 제...",
+        "source": "아시아경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "07:43 KST",
+        "publishedAt": "2026-12-17T07:43:00+09:00",
+        "summary": [
+          "엇갈리는 정상화 해법…제이알리츠, 임시주총 앞두고 전운[각자도생 제",
+          "제이알글로벌리츠(제이알리츠)가 사채권자집회에서 채무조정안을 가결한 데 이어 잔여 환헤지 계약을 조기 종료했다",
+          "회사는 자율구조조정지원(ARS) 절차를 마무리하고 경영 정상화에 나선다는 계획이지만"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026121618520731990",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "현대차 'AI 인프라' 구축…산은, 1.8조원 금융 주선",
+        "source": "한국경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:37 KST",
+        "publishedAt": "2026-12-17T17:37:00+09:00",
+        "summary": [
+          "현대차그룹이 AI 컴퓨팅 인프라 구축 사업을 추진하며 산업은행이 금융 주선과 금융 약정을 체결함.",
+          "산업은행은 국민성장펀드와 협업해 1조7633억원 규모의 신디케이트론 금융주선을 완료함.",
+          "이번 금융주선으로 현대차의 AI 인프라 구축 사업이 본격화될 전망이며, 향후 사업 성과가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121771741",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "기후장관, 순창 햇빛소득마을 찾아 태양광 계통연계 애로 청취",
+        "source": "뉴시스",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:00 KST",
+        "publishedAt": "2026-12-17T17:00:00+09:00",
+        "summary": [
+          "김성환 기후에너지환경부 장관이 전북 순창군 햇빛소득마을인 유촌마을과 지산마을을 방문해 태양광 발전사업 추진 과정의 주민 애로사항을 청취하는 현장 간담회를 개최함.",
+          "유촌마을은 66세대 중 주민 82.7% 동의로 999㎾ 규모의 태양광 발전사업을, 지산마을은 34세대 주민 62명 전원 동의로 998㎾ 규모 사업을 추진하며 사업비의 85%를 정부 정책융자로 조달함.",
+          "두 마을은 전력계통 연계 문제를 해결하기 위해 배전망에 에너지저장장치(ESS)를 설치하는 커뮤니티솔라 사업을 활용하는 방안과 계통 연결방안 논의가 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261217_0003912834",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "스틱인베스트먼트, AI 데이터센터 인프라 기업 이온에 700억 투자",
+        "source": "뉴시스",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:12 KST",
+        "publishedAt": "2026-12-17T15:12:09+09:00",
+        "summary": [
+          "스틱인베스트먼트가 데이터센터 전력·냉각 솔루션 전문기업 이온에 700억원을 투자하는 계약을 체결함.",
+          "이번 투자는 1조원 규모로 결성한 케이스케일업 펀드의 첫 투자로 이온의 신주 인수와 기존 주주 지분 일부 매입을 포함함.",
+          "이온은 초대형 AI 데이터센터 전력·냉각 인프라에 참여하며, 스틱인베스트먼트는 기업가치 제고와 IPO 추진을 지원할 예정임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261217_0003913481",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나은행 자회사 'GLN인터내셔널' 베트남·몽골 사업자와 연계, 방한 외...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:32 KST",
+        "publishedAt": "2026-12-17T17:32:00+09:00",
+        "summary": [
+          "하나은행 자회사 'GLN인터내셔널' 베트남·몽골 사업자와 연계, 방한 외",
+          "하나은행의 자회사 GLN인터내셔널이 베트남과 몽골 관광객도 국내 가맹점에서 자국 휴대전화 앱으로 결제할 수 있도록 서비스를 확대했다",
+          "GLN인터내셔널은 베트남과 몽골의 은행·간편결제 사업자 6곳과 연계한"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454776",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[은행 Talk Talk] 하나금융그룹, 'ESG 더블임팩트 매칭펀드 데모데이' 개...",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:12 KST",
+        "publishedAt": "2026-12-17T15:12:00+09:00",
+        "summary": [
+          "하나금융그룹이 서울 마포구 SVC Seoul에서 '2026 하나 ESG 더블임팩트 매칭펀드' 데모데이를 개최함을 확인.",
+          "이번 데모데이는 펀드의 사업 성과 공유 및 후속 투자 유치 지원을 목적으로 진행됨을 확인.",
+          "펀드 데모데이는 ESG 관련 투자 확대와 후속 투자 활성화라는 관전 쟁점을 제시함을 확인."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/180183",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나금융 계열사, 청라 이전 완료… 갈등 종지부",
+        "source": "조선비즈",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:03 KST",
+        "publishedAt": "2026-12-17T15:03:00+09:00",
+        "summary": [
+          "15:02 조선비즈 구글 검색 먼저 보기 인천 청라 사옥 이전 문제로 벌어진 하나금융지주(086790) 계열사 노동조합(노조) 연대와 사측 간 갈등이 종지부를 찍었다",
+          "17일 금융권에 따르면 하나금융 계열사는 지난달 말 모두 청라 사옥으로 이전했다",
+          "서울 을지로에 있던 본사 인원 대부분이 청라로 이전한 하나카드는 직원들 주거 지원 사내 대출 한도가 2억원에서 3억원으로 늘어났다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/finance/2026/12/17/I5CE3ZESRFBJPMTKH73BGV2SHI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "'10억 이상 부자' 모시던 증권사… 문턱 낮춰 고객 확대",
+        "source": "조선일보",
+        "pubDate": "2026-12-18",
+        "pubTime": "06:30 KST",
+        "publishedAt": "2026-12-18T06:30:00+09:00",
+        "summary": [
+          "10억 이상 부자' 모시던 증권사… 문턱 낮춰 고객 확대",
+          "3줄 요약 증권사 WM 문턱 10억원에서 3억~5억원으로 하향 가족 단위 자산관리 등 신규 고객층 확보 경쟁 3분기 WM 수수료 수익 25% 증가,",
+          "새 성장동력으로 부상 증권사들이 고액자산가 중심으로 운영하던 자산관리(WM)"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003611",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][Market Watch] BDC 활성화 열쇠, 증권사 참여 허용",
+        "source": "더벨",
+        "pubDate": "2026-12-17",
+        "pubTime": "10:42 KST",
+        "publishedAt": "2026-12-17T10:42:00+09:00",
+        "summary": [
+          "국회 생산적 금융 정책 세미나에서 BDC 활성화의 주요 과제로 증권사의 참여 허용이 논의됨.",
+          "자본시장연구원이 증권사의 운용 참여 허용 및 대출 투자 한도 확대를 제안한 사실.",
+          "증권사 참여 허용 여부가 BDC 활성화의 열쇠로 기능할 가능성과 관련 정책 방향이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141831372480107634",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨]KB증권, 강진두 단독대표 첫 조직개편 키워드 '대부제'",
+        "source": "더벨",
+        "pubDate": "2026-12-17",
+        "pubTime": "08:32 KST",
+        "publishedAt": "2026-12-17T08:32:00+09:00",
+        "summary": [
+          "KB증권이 강진두 단독대표 체제 출범 이후 대부제(대등책임 공동대표) 키워드 아래 첫 조직개편을 단행함.",
+          "종합금융본부가 발행어음과 퇴직연금 상품북 헤지자산을 운용하며, IMA 사업 준비에 따른 조직개편 가능성이 존재함.",
+          "2028년 초 인가를 목표로 올해 자본확충을 완료한 점이 향후 조직 변화와 사업 확장 영향 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141545014720106612",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "\"토큰증권 가격발견 우려…유동성공급자·시장조성자 허용해야\"",
+        "source": "이데일리",
+        "pubDate": "2026-12-17",
+        "pubTime": "14:54 KST",
+        "publishedAt": "2026-12-17T14:54:00+09:00",
+        "summary": [
+          "토큰증권(STO) 제도가 정비되어 다행이지만 유동성과 관련된 부분은 시장 수요에 맞춰 신속한 대응이 필요함.",
+          "현재 증권사는 기존 증권상품의 거래 주선과 매매만 주도하는 상황임.",
+          "유동성 공급자와 시장조성자 허용 여부가 토큰증권 가격 발견에 중요한 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03365286645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "시행 눈앞인데 자금조달 막힌 토큰증권…금융위 \"자본시장법 개정 급선...",
+        "source": "이데일리",
+        "pubDate": "2026-12-17",
+        "pubTime": "12:20 KST",
+        "publishedAt": "2026-12-17T12:20:00+09:00",
+        "summary": [
+          "내년 2월 토큰증권(STO) 제도 시행을 앞두고 자금조달에 어려움을 겪는 스타트업 문제 발생.",
+          "비상장주식 토큰화는 구주 유동화 중심으로 추진되고 있어 신규 자금조달을 위한 신주 발행형 STO 허용 필요성이 제기되고 있음.",
+          "금융위원회는 이를 해결하기 위해 자본시장법 개정 작업에 급선무로 착수하는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02843766645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "소프트뱅크 투자 블록체인 개발사, 美 토큰화 주식 비공개 거래 지원",
+        "source": "조선일보",
+        "pubDate": "2026-12-17",
+        "pubTime": "09:26 KST",
+        "publishedAt": "2026-12-17T09:26:00+09:00",
+        "summary": [
+          "소프트뱅크가 투자한 블록체인 개발사 프로버블이 미국에서 토큰화 주식의 비공개 거래를 지원하기 시작함.",
+          "프로버블은 2019년 설립 이후 소프트뱅크 비전펀드2, a16z, 코인베이스 벤처스 등에서 2억달러 이상 투자를 유치했으며, 실드는 USDCx와 글로벌달러 등 스테이블코인의 비공개 거래도 지원해왔다.",
+          "미국 내 토큰화 주식 비공개 거래 지원 확대는 디지털 자산 시장의 생태계 발전과 증권형 토큰 거래 활성화 여부가 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003583",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "에너지공단, 6000억원 규모 ‘RE100 생산적 금융 펀드’신규 조성",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "19:51 KST",
+        "publishedAt": "2026-12-17T19:51:00+09:00",
+        "summary": [
+          "한국에너지공단이 국내 재생에너지 산업 경쟁력 강화를 위해 6000억원 규모의 ‘RE100 생산적 금융 펀드’를 신규 조성함.",
+          "‘RE100 생산적 금융 펀드’는 우리 기업의 RE100 이행 지원 목표로 정책 펀드 형태로 설립된 대규모 자금임.",
+          "이번 펀드 조성이 국내 기업들의 재생에너지 전환 촉진과 친환경 경영 활성화를 견인할 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10973262?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "전북 찾은 이소영 장관 \"애그테크 사각지대 점검·국민연금 벤처투자 확...",
+        "source": "아시아경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "17:00 KST",
+        "publishedAt": "2026-12-17T17:00:00+09:00",
+        "summary": [
+          "이소영 장관이 전북 지역을 방문하여 애그테크 사각지대 점검과 국민연금의 벤처투자 확대 방안을 모색함.",
+          "전주 소재 국민연금공단의 벤처투자 비중이 약 0.18%에 불과한 낮은 수준임을 지적함.",
+          "지역 투자사에 부여하는 2점의 가점이 부족하다면 할당이나 우선권 부여를 검토하기로 한 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026121716553783829",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "기업은행, 6천억 규모 'RE100 생산적 금융펀드' 가동 개시",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:20 KST",
+        "publishedAt": "2026-12-17T15:20:00+09:00",
+        "summary": [
+          "기업은행은 한국에너지공단과 6000억원 규모의 RE100 생산적금융펀드를 조성하고 이달부터 본격 가동에 나섰음.",
+          "총 6000억원 규모 펀드 중 기업은행이 2500억원을 출자해 신재생 에너지 분야 투자에 주력함.",
+          "펀드 조성을 통한 신재생 에너지 투자 확대가 RE100 이행 지원 및 친환경 금융 활성화 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612171453215917",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "스틱인베, '이온'에 700억 투자…국민성장펀드 스케일업 GP 첫 행보",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:50 KST",
+        "publishedAt": "2026-12-17T15:50:00+09:00",
+        "summary": [
+          "스틱인베, '이온'에 700억 투자…국민성장펀드 스케일업 GP 첫 행보",
+          "17일 업계에 따르면 스틱인베스트먼트는 지난 11월 말 결성한 1조원 규모 '케이스케일업 펀드'의 첫 투자처로 이온을 선택했다",
+          "케이스케일업는 스틱인베가 국민성장펀드 스케일업 부문 위탁운용사(GP)로 선정된 후"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450148",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+        "source": "매일경제",
+        "pubDate": "2026-12-17",
+        "pubTime": "15:09 KST",
+        "publishedAt": "2026-12-17T15:09:00+09:00",
+        "summary": [
+          "스틱인베스트먼트가 국민성장펀드 스케일업 분야에서 결성 보름 만에 이온을 첫 투자처로 낙점함.",
+          "이온은 전력·냉각 관련 기업으로, 지난 7월 신한투자증권과 대표주관 계약을 체결했음.",
+          "이 투자 결정은 국민성장펀드 스케일업 분야의 첫 투자 성공 사례로, 내년 하반기 IPO 추진의 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12236676",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[국민성장펀드 리뷰] 모태펀드·성장금융 GP엔 LP 부족…VC 양극화 심화",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-17",
+        "pubTime": "09:48 KST",
+        "publishedAt": "2026-12-17T09:48:00+09:00",
+        "summary": [
+          "국민성장펀드 간접투자 분야 자펀드 GP로 선정된 운용사들이 펀드 결성 과정에서 유례없는 LP 수요를 경험한 것으로 나타남.",
+          "올해 벤처캐피탈 업계에서 모태펀드와 성장금융 GP에게 LP가 부족한 반면, 국민성장펀드 GP들은 높은 LP 수요를 경험하며 VC 양극화가 심화됨.",
+          "벤처투자 시장에서 일부 운용사는 펀드 결성에 어려움을 겪는 반면, 국민성장펀드 GP들은 높은 LP 관심으로 자금 조달 양극화 문제를 드러내는 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450045",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+        "source": "뉴시스",
+        "pubDate": "2026-12-18",
+        "pubTime": "06:22 KST",
+        "publishedAt": "2026-12-18T06:22:01+09:00",
+        "summary": [
+          "미국 뉴욕증시가 엔비디아와 AMD 등 반도체주의 급등에 힘입어 이틀 연속 상승 마감함.",
+          "뉴욕증권거래소의 다우존스30산업평균지수는 2.21% 상승한 4만8974.59에, 나스닥종합지수는 4.14% 급등한 2만4420.18에 거래를 종료함.",
+          "엔비디아 주가는 11.8%, AMD 주가는 11.6% 오르며 반도체주 상승을 주도하고, 기술주 전반의 투자심리 개선에 영향을 미침."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914160",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이란 유조선 공격 심화에 국제유가 3.7%↑",
+        "source": "뉴시스",
+        "pubDate": "2026-12-18",
+        "pubTime": "05:04 KST",
+        "publishedAt": "2026-12-18T05:04:00+09:00",
+        "summary": [
+          "이란이 중동 해역에서 유조선 공격 수위를 높이면서 국제유가 상승을 촉발함.",
+          "17일 뉴욕상업거래소에서 미국 서부텍사스산원유(WTI) 선물이 배럴당 81.22달러로 전장 대비 3.7% 상승함.",
+          "이번 유조선 공격 심화에 따른 국제유가 상승은 중동 지역 불안정성 고조를 시사함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914146",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "호르무즈 해협 내 한국인 선원 16명…1명 줄어",
+        "source": "뉴시스",
+        "pubDate": "2026-12-17",
+        "pubTime": "11:26 KST",
+        "publishedAt": "2026-12-17T11:26:34+09:00",
+        "summary": [
+          "호르무즈 해협 내에 체류 중인 한국인 선원 수가 1명 줄어 16명으로 집계된 변화.",
+          "전날 오후 6시 기준으로 우리 선박에는 5명, 외국 선박에는 11명의 한국인 선원이 승선하고 있다.",
+          "한국인 선원이 감소한 원인은 해협 내측에 있던 외국 선박 1척이 해협을 빠져나감에 따른 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261217_0003913020",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
