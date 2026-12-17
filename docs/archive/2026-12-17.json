@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 06:36 KST",
+  "generated_at": "2026-12-17 10:55 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -616,7 +616,46 @@
         "editionLabel": "07:30"
       }
     ],
-    "growthfund": [],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "[똘똘한 연말정산①] 대학생 자녀 알바해도 등록금 공제…국민성장펀드...",
+        "source": "뉴시스",
+        "pubDate": "2026-12-17",
+        "pubTime": "07:00 KST",
+        "publishedAt": "2026-12-17T07:00:00+09:00",
+        "summary": [
+          "대학생 자녀 알바해도 등록금 공제…국민성장펀드",
+          "국민성장펀드(국민참여형 국민성장집합투자증권저축)는 2030년 12월31일까지 전용계좌에 가입하고",
+          "3년 이상 투자하는 경우 최대 1800만원까지 소득공제 대상이 된다. 공제액은 ▲3000만원 이하(투자금액의 40"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261216_0003912082",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드 넘어 '코스닥펀드'…K딥테크 불씨를 키워라",
+        "source": "한국경제",
+        "pubDate": "2026-12-16",
+        "pubTime": "15:39 KST",
+        "publishedAt": "2026-12-16T15:39:00+09:00",
+        "summary": [
+          "국민성장펀드가 첨단전략산업 육성 목적으로 5년간 200조원 규모로 조성되어 벤처투자 시장의 양적 성장을 견인함.",
+          "올해 벤처투자 시장이 국민성장펀드의 영향 아래 크게 확대되며 코스닥펀드와 K딥테크 분야에 대한 투자가 주목받고 있음.",
+          "국민성장펀드의 성공 사례를 바탕으로 코스닥펀드를 통한 K딥테크 산업 지원 확대가 벤처투자 시장 활성화의 관전 쟁점으로 부상함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121627801",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "other": [
       {
         "top": true,
