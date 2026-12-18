@@ -1,0 +1,700 @@
+{
+  "generated_at": "2026-12-19 06:41 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "[다비오 IPO] 다비오, 상장 첫날 공모가 3배 돌파…대신증권 평가차익",
+        "source": "딜사이트",
+        "pubDate": "2026-12-18",
+        "pubTime": "15:16 KST",
+        "publishedAt": "2026-12-18T15:16:00+09:00",
+        "summary": [
+          "다비오가 코스닥 상장 첫날 공모가의 3배를 돌파하는 등 성공적인 IPO를 기록함.",
+          "박주흠 다비오 대표는 IPO 기자간담회에서 데이터 인텔리전스 시장에서 분석 자동화의 중요성을 강조하였다.",
+          "대신증권은 다비오 상장으로 인한 평가차익이 발생하여 긍정적인 시장 반응을 확인하였다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174957",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "대동, 563억 유상증자 철회하고 회생 신청",
+        "source": "딜사이트",
+        "pubDate": "2026-12-18",
+        "pubTime": "14:14 KST",
+        "publishedAt": "2026-12-18T14:14:00+09:00",
+        "summary": [
+          "대동은 563억 원 규모의 유상증자 철회신고서를 금융감독원에 제출하며 회생 절차를 신청함을 발표함.",
+          "금융감독원의 정정 요구에 따라 증권신고서를 보완 중 유상증자 철회를 결정하였으며, 최대주주 및 경영환경 변화 가능성에 주목함.",
+          "유상증자 철회는 투자자 보호 차원에서 신주 청약 진행 부적절 판단에 기반하며 향후 경영 안정성과 회생 경과가 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174951",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[피스피스스튜디오 IPO] 공모가 82% 추락…7세 딸은 이태원 63억 주택매...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:46 KST",
+        "publishedAt": "2026-12-18T08:46:00+09:00",
+        "summary": [
+          "공모가 82% 추락…7세 딸은 이태원 63억 주택매",
+          "피스피스스튜디오가 미래에셋증권과 NH투자증권을 상장 주관사로 선정한 것은 2024년 7월이다",
+          "당시 대표 브랜드인 마르디 메크르디의 인기에 힘입어 기업가치 1조원 수준까지 거론됐다. 그러나 실제 상장 당시 공모가"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174862",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "이억원 “AI라는 거대한 괴물…금융보안·자금조달이 새 숙제”",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:59 KST",
+        "publishedAt": "2026-12-18T17:59:00+09:00",
+        "summary": [
+          "이억원 금융위원장이 내년 금융권 핵심 과제로 인공지능(AI)에 따른 보안 위협과 자금조달 문제를 제기함.",
+          "금융회사의 투자 여력이 위험가중자산(RWA) 규제 완화로 증가하며 벤처 및 혁신기업에 대한 자금 공급이 확대된 상황임.",
+          "AI 관련 금융보안 강화와 자금조달 지원이 금융권의 주요 과제로 떠오르는 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026121817580479865",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "LIG D&A, 5000억원 규모 신종자본증권 발행 \"재무구조 개선\"",
+        "source": "뉴스1",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:20 KST",
+        "publishedAt": "2026-12-18T17:20:00+09:00",
+        "summary": [
+          "LIG D&A, 5000억원 규모 신종자본증권 발행 \"재무구조 개선",
+          "발행금리는 오는 22일 민간 채권평가사 4곳이 산정한 LIG D&A의 5년 만기 회사채 평균 평가금리에 가산금리 1.2%포인트(p)를 더해 결정한다",
+          "조기상환이 가능한 시점은 발행일로부터 5년이 지난 2031년 12월 28일이다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/industry/general-industry/6392007",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "iM證 “미래대응기금, 국내 채권시장에 70조원 매수 여력…연초부터 수...",
+        "source": "조선비즈",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:56 KST",
+        "publishedAt": "2026-12-18T08:56:00+09:00",
+        "summary": [
+          "iM證 “미래대응기금, 국내 채권시장에 70조원 매수 여력…연초부터 수",
+          "채권 매수 수요가 늘어나면 채권 가격은 상승하고 금리는 하락한다. 기업 입장에서는 회사채 발행을 통한 자금조달 부담을 덜 수 있는 셈이다",
+          "다만 김 연구원은 “70조원 내외의 잠재적 국내 채권 투자 여력을 2027년"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/P3OW3TSF4BH2LMU6YGQ3CYGKBU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "SK네트웍스, 1280억 들여 물류기업 인수…\"반도체·배터리 물류 강화\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:47 KST",
+        "publishedAt": "2026-12-18T17:47:05+09:00",
+        "summary": [
+          "SK네트웍스가 글로벌 물류기업 FSK L&S 지분 100%를 약 1280억원에 인수하기로 결정함.",
+          "FSK L&S는 지난해 매출 2552억원, 영업이익 85억원을 기록했으며 올해 3분기 누적 영업이익 109억원으로 지난해 실적을 뛰어넘음.",
+          "이번 인수를 통해 SK네트웍스는 반도체·배터리 물류 역량과 AI 기반 물류 업무 자동화 및 공급망 관리 기술을 강화할 계획임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003915597",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "F&F, '3.8조' 테일러메이드 경영권 인수 포기",
+        "source": "한국경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:38 KST",
+        "publishedAt": "2026-12-18T17:38:00+09:00",
+        "summary": [
+          "국내 패션 상장사 F&F가 글로벌 골프용품 업체 테일러메이드의 경영권 인수를 포기함.",
+          "F&F는 테일러메이드 지분을 약 3조8000억원에 매각하는 주식매매계약(SPA)을 체결했으며, 우선매수권을 행사할 수 있었음.",
+          "경영권 인수 포기로 F&F는 투자금 회수에 집중하게 됐으며, 향후 시장 반응과 투자 전략 변화가 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121895301",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[단독] 요거트아이스크림 프랜차이즈 '요거트월드' M&A 시장 매물로",
+        "source": "한국경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "10:17 KST",
+        "publishedAt": "2026-12-18T10:17:00+09:00",
+        "summary": [
+          "요거트아이스크림 프랜차이즈 '요거트월드'가 M&A 시장 매물로 나왔다.",
+          "요아정은 2024년 8월 삼화식품과 재무적 투자자 컨소시엄에 400억원에 전량 지분 인수되었다.",
+          "요아정 FI들이 1000억원대 몸값으로 재매각을 추진 중인 점이 요거트아이스크림 업계 재편 관전 쟁점이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612164929r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "'부동산시장 아직 불안' 판단에 정부는 토허구역 연장 카드",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-18",
+        "pubTime": "15:32 KST",
+        "publishedAt": "2026-12-18T15:32:02+09:00",
+        "summary": [
+          "정부는 작년 10·15 대책으로 지정한 서울 전역과 경기 12개 지역의 토지거래허가구역을 연장하기로 결정함.",
+          "토지거래허가구역 지정은 부동산시장의 불안 심리를 고려한 조치로, 작년부터 해당 지역들이 포함됨.",
+          "토허구역 연장은 부동산 시장 안정화 노력이 지속될 것이라는 정부의 입장과 시장 반응이 주목되는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261218122000003",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
+        "source": "매일경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:15 KST",
+        "publishedAt": "2026-12-18T17:15:00+09:00",
+        "summary": [
+          "현대차그룹이 새만금 AI 데이터센터 구축에 총사업비 10조원을 투입해 GPU 5만장 규모의 초대형 데이터센터를 건립한다.",
+          "이 데이터센터는 정책금융과 해외 자본의 투자 확대로 대규모 자금 조달이 가능해진 배경에서 추진 중이다.",
+          "현대차그룹의 초대형 AI 데이터센터 구축은 로봇과 자율주행 기술 분야에서 맹훈련을 진행해 경쟁력 강화가 기대되는 관전 포인트다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12237944",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "당진 100㎿급 AI 데이터센터 착공…2028년까지 300㎿로 확대",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-18",
+        "pubTime": "15:33 KST",
+        "publishedAt": "2026-12-18T15:33:36+09:00",
+        "summary": [
+          "정윤덕 기자 (당진=연합뉴스) 정윤덕 기자 = 충남 당진시 첫 인공지능(AI) 데이터센터 구축 공사가 18일 시작됐다",
+          "송산2일반산업단지에서 첫 삽을 뜬 AI 데이터센터는 100㎿급 1개 동으로, 당진시와 투자기업들은 2028년까지 3개 동 총 300㎿급 데이터센터 캠퍼스를 조성할 계획이다",
+          "전체 캠퍼스 조성에 투입될 사업비는 3조3천150억원에 이른다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261218124000063",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "현대차그룹, 새만금 AI 데이터센터 '5.8조→10조' 대폭 확대…\"피지컬 AI 거점 육성\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-18",
+        "pubTime": "10:35 KST",
+        "publishedAt": "2026-12-18T10:35:00+09:00",
+        "summary": [
+          "현대차그룹이 새만금 AI 데이터센터 사업비를 기존 5조8000억원에서 약 10조원으로 대폭 확대하기로 결정함.",
+          "이번 투자액 10조원은 데이터센터 건립, 전기 및 냉각 기반시설 조성, 연산 인프라 구축에 필요한 종합 사업비임.",
+          "현대차그룹이 정부 및 지방자치단체와 협력하며 정책금융기관과 글로벌 빅테크 기업과의 협력 논의를 통해 AI 데이터센터 경쟁력 강화를 추진 중임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914471",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나은행, 현대차·기아와 해외 진출 협력사에 4000억 금융지원",
+        "source": "뉴시스",
+        "pubDate": "2026-12-18",
+        "pubTime": "10:55 KST",
+        "publishedAt": "2026-12-18T10:55:46+09:00",
+        "summary": [
+          "하나은행이 현대차·기아, 한국무역보험공사와 '자동차 산업 해외 동반진출 금융지원 업무협약'을 맺고 해외 진출 협력사에 4000억원 규모 금융지원 실시를 결정함.",
+          "협약에 따라 하나은행과 현대차·기아가 각각 100억원씩 무보에 출연하여 무보는 최대 4000억원 협약보험 공급 및 총 40억원 보험료 지원금을 조성함.",
+          "지원 대상은 현대차·기아가 추천하는 협력업체의 해외 현지법인이며 무보 100% 부보 해외사업금융보험 담보 대출 및 최대 3년 보험료 지원과 대출금리 우대 혜택 제공임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003914721",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나증권, 삼성E&A 목표가↑…수주 전망 추가 반영",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:39 KST",
+        "publishedAt": "2026-12-18T08:39:35+09:00",
+        "summary": [
+          "하나증권이 삼성전자 반도체 공장 증설 등 그룹 계열사 사업의 추가 수주 전망을 반영해 삼성E&A의 목표가를 상향 조정함.",
+          "삼성E&A의 목표가 상향은 하나증권의 투자 전략에 따른 것으로, 구체적인 수주 확대 기대가 근거임.",
+          "이번 목표가 조정은 삼성E&A의 수주 가시성이 높아진 점이 투자심리에 미치는 영향과 향후 사업 확장 여부가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261218030600008",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "“국민·신한 분발하세요”…말자할매가 하나은행 칭찬한 사연은? [김윤...",
+        "source": "이코노미스트",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:00 KST",
+        "publishedAt": "2026-12-18T08:00:00+09:00",
+        "summary": [
+          "국민은행, 신한은행, 농협 분발하세요.” 지난 7일 방송된 KBS2 예능 프로그램 ‘말자쇼’에서 개그우먼 김영희가 던진 한마디다",
+          "예비 부부는 “예식홀도 무료로 할 수 있는 곳에서 했고, 하나은행 고객이고 조건에 맞게 신청하면 한 달에 두 커플씩 무료로, 0원으로 대관할 수 있다”고 설명했다",
+          "이에 김영희는 하나은행을 칭찬하며 다른 시중은행들의 분발을 촉구했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://economist.co.kr/article/view/ecn202612140040",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "KB증권, '스마트앱어워드 2026' 아이어워즈 특별대상 수상",
+        "source": "뉴스1",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:42 KST",
+        "publishedAt": "2026-12-18T17:42:00+09:00",
+        "summary": [
+          "KB증권은 '스마트앱어워드 2026' 아이어워즈에서 특별대상을 수상하는 플랫폼 혁신 역량의 변화를 보임.",
+          "한국소비자원이 지난해 8월 발표한 증권사 앱 소비자 만족도 조사에서 KB증권은 종합만족도 1위를 차지했으며, 9월 출시한 '깨비오' 앱은 누적 접속 건수 130만 회를 기록했다.",
+          "특별대상 수상과 높은 소비자 만족도는 KB증권의 디지털 플랫폼 경쟁력 강화와 시장 내 위상 제고에 영향을 미칠 것으로 평가된다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-stock/6391177",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "중소형주 리포트 의무화 앞둔 증권사…인력은 그대로, 부담은 가중",
+        "source": "뉴스핌",
+        "pubDate": "2026-12-18",
+        "pubTime": "15:24 KST",
+        "publishedAt": "2026-12-18T15:24:00+09:00",
+        "summary": [
+          "중소형주 리포트 발간 의무화를 앞두고 증권사들이 기존 인력을 재배치하며 대응하고 있음.",
+          "중소형주 보고서 비중을 맞추기 위해 일부 증권사는 대형주 보고서 발간 계획을 조정하고 있음.",
+          "증권사 인력은 변동 없이 유지되는 가운데 보고서 의무화로 업무 부담이 증가하는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newspim.com/news/view/20261218000841",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[Invest]김병주 기소 권고에 반색하는 증권업계…홈플러스 전단채 공방...",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-18",
+        "pubTime": "13:48 KST",
+        "publishedAt": "2026-12-18T13:48:00+09:00",
+        "summary": [
+          "김병주 기소 권고에 반색하는 증권업계…홈플러스 전단채 공방",
+          "김병주 MBK파트너스 회장을 재판에 넘기라는 권고가 나오면서 홈플러스를 사기 혐의로 고소한 증권사들이",
+          "기관경고 이상의 제재는 증권선물위원회와 금융위원회까지 거쳐야 한다.투자자들의 관심은 선지급에 쏠려"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880107.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "토큰증권 시대 48일 앞으로…블루어드, 금융투자업계와 미래 전략 논의",
+        "source": "아주경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "20:10 KST",
+        "publishedAt": "2026-12-18T20:10:00+09:00",
+        "summary": [
+          "토큰증권(STO) 제도화가 내년 2월 48일 앞으로 다가와 금융투자업계의 미래 전략 논의가 활발히 진행되고 있음.",
+          "금가분리 완화 기대와 증권사의 가상자산 사업 확대 가능성이 증권업계 내 주요 관심사로 부각되고 있음.",
+          "조각투자 시장 위축에도 불구하고 K콘텐츠 토큰증권화가 새로운 투자처로 주목받고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261218195425772",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "금융 블록체인 인젝티브, 기관급 토큰화 펀드 3종 추가",
+        "source": "매일경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "14:13 KST",
+        "publishedAt": "2026-12-18T14:13:00+09:00",
+        "summary": [
+          "금융 블록체인 인젝티브가 기관급 토큰화 펀드 3종(HINC, STAC, SCOPE)을 추가함.",
+          "세 펀드는 AAA 등급 대출채권담보부증권(CLO)과 사모 채권에 투자하는 상품임.",
+          "해당 펀드는 기관 투자자들을 대상으로 인젝티브 생태계 내 탈중앙화 환경에서 운영됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12237715",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "'연 20%→0.46%' 보상 줄자…트럼프家 스테이블코인 시총 61% 증발",
+        "source": "뉴스1",
+        "pubDate": "2026-12-18",
+        "pubTime": "11:41 KST",
+        "publishedAt": "2026-12-18T11:41:00+09:00",
+        "summary": [
+          "도널드 트럼프 미국 대통령 일가와 연계된 스테이블코인 USD1의 시가총액이 올해 고점 대비 61% 증발한 사건.",
+          "USD1의 예치 수익률이 한때 연 20%에서 0.46% 수준으로 급락하여 투자자 보상 감소가 나타남.",
+          "스테이블코인 시가총액 급감과 수익률 하락이 초기 투자자 관심과 시장 성장 둔화에 영향을 미친 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/blockchain-fintech/6391443",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "내년 정책금융 261조원…성장 온기 확산에 8.6조원 증액",
+        "source": "서울경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "14:57 KST",
+        "publishedAt": "2026-12-18T14:57:00+09:00",
+        "summary": [
+          "금융 당국이 내년 정책금융 공급 목표를 올해보다 8조 6000억 원 증액한 260조 5000억 원으로 확정했다.",
+          "정책금융은 첨단전략산업 육성에 44조 7000억 원, 미래유망산업 25조 8000억 원, 기존 산업 사업 재편에 32조 원이 배정되었다.",
+          "정책금융 증액은 성장 온기 확산을 위한 금융 지원 강화와 산업 경쟁력 제고가 주요 관전 쟁점으로 작용한다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20128493?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "내년 정책금융 260조 푼다…반도체·AI 등에 44조 배정",
+        "source": "경향신문",
+        "pubDate": "2026-12-18",
+        "pubTime": "13:56 KST",
+        "publishedAt": "2026-12-18T13:56:00+09:00",
+        "summary": [
+          "정부가 내년에 공급할 정책금융 규모를 올해보다 3.4% 증가한 260조5000억원으로 확정한 변화.",
+          "첨단전략산업 육성에 44조7000억원을 배정하며 반도체, 디스플레이, 이차전지 등이 주요 대상임.",
+          "정책금융 확대가 해당 산업들의 성장 촉진과 경제 활성화에 미칠 영향이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.khan.co.kr/article/202612181356001",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "내년 정책금융 260조5000억원 공급… AI 지원 20.9% 늘려 9조5900억원",
+        "source": "조선일보",
+        "pubDate": "2026-12-18",
+        "pubTime": "10:44 KST",
+        "publishedAt": "2026-12-18T10:44:00+09:00",
+        "summary": [
+          "내년에 정책금융 공급 규모가 260조5000억원으로 확정되어 전년 대비 AI 지원이 20.9% 증가한 9조5900억원을 지원할 계획임.",
+          "기관별 공급 계획은 산업은행과 기업은행이 각각 82조원, 신용보증기금 67조3000억원, 기술보증기금 29조2000억원으로 세부 배분됨.",
+          "이번 정책금융 계획은 첨단전략산업 육성과 미래 유망산업 지원에 초점을 맞추며 기존 산업 구조 개편에도 중요한 영향을 미칠 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.chosun.com/economy/economy_general/2026/12/18/OQMVUWDS3BHL5N6Z42RGWWCX3E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "“내년 정책금융 260조원 푼다”…AI·경영난 기업에 집중 지원",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:12 KST",
+        "publishedAt": "2026-12-18T17:12:00+09:00",
+        "summary": [
+          "내년 정부는 정책금융 총 260조원 규모를 조성해 대폭 공급 계획을 수립함.",
+          "이 가운데 국민성장펀드를 통해 연 40조원 규모의 별도 지원이 실행되며, 비수도권 정책금융 공급 목표는 106조8500억원으로 올해보다 약 6조9000억원 확대됨.",
+          "중점 대상은 인공지능 산업과 경영난을 겪는 기업으로, 지역균형 발전과 혁신성장을 촉진하는 것이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026121817110952592",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "내년 정책금융 목표 3.4% 늘려 261조…중소·중견 기업 집중 지원",
+        "source": "한겨레",
+        "pubDate": "2026-12-18",
+        "pubTime": "15:10 KST",
+        "publishedAt": "2026-12-18T15:10:00+09:00",
+        "summary": [
+          "내년 정책금융 목표 3.4% 늘려 261조…중소·중견 기업 집중 지원",
+          "국민성장펀드와 지원 분야가 겹친다는 점이 반영됐다. 지방 공급 비중도 높인다",
+          "정책금융 가운데 지방에 공급하는 목표 비중을 올해 41.7%에서 내년 43%로 올리고, 목표액도 106조8천500억원으로 늘린다. 올해는 11월"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hani.co.kr/arti/economy/finance/1292648.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "내년 정책금융 260.5조 푼다…5대 중점분야에 160조 집중",
+        "source": "딜사이트",
+        "pubDate": "2026-12-18",
+        "pubTime": "10:54 KST",
+        "publishedAt": "2026-12-18T10:54:00+09:00",
+        "summary": [
+          "내년 정책금융 260.5조 푼다…5대 중점분야에 160조 집중",
+          "신 부위원장은 \"국민성장펀드와 기존 정책금융기관이 상호 보완적으로 자금을 공급해 지원의 효과가 산업생태계 전반으로 확산되도록 하겠다\"고",
+          "말했다. 지방에 대한 정책금융 공급도 확대한다. 내년도"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174935",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
+        "source": "한국경제",
+        "pubDate": "2026-12-18",
+        "pubTime": "17:54 KST",
+        "publishedAt": "2026-12-18T17:54:00+09:00",
+        "summary": [
+          "빅테크 기업들은 엔비디아 GPU 가격 부담을 줄이기 위해 자체 가성비 AI 칩 개발에 집중하고 있음.",
+          "엔비디아 GPU가 AI 인프라에서 차지하는 비중은 감소하더라도 그로 인해 창출되는 전체 부가가치 확보가 전략적 목표임.",
+          "미국 정부의 규제는 엔비디아에 우려 요인으로 작용하며, 현금 창출력 강화를 통한 재도약 가능성도 점쳐짐."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026121895561",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "미중 무역휴전 연장 가닥…트럼프 \"올바른 합의 있어야\" 단서",
+        "source": "뉴스1",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:39 KST",
+        "publishedAt": "2026-12-18T08:39:00+09:00",
+        "summary": [
+          "미중 무역휴전 연장 가닥…트럼프 \"올바른 합의 있어야\" 단서",
+          "무역휴전 연장에 긍정적인 입장을 보이면서도 중국의 희토류 공급 확대 등 주요 쟁점에서는 미국이 원하는",
+          "황링 중국 상무부 대변인은 17일 정례브리핑에서 미중 간 관세 휴전 합의가 연장됐느냐는 질문에 \"양국 경제"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/world/usa-canada/6391045",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "대신증권 \"국제유가, 비축유 방출 종료 등에 내년 반등 가능성\"",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-18",
+        "pubTime": "08:33 KST",
+        "publishedAt": "2026-12-18T08:33:03+09:00",
+        "summary": [
+          "대신증권 \"국제유가, 비축유 방출 종료 등에 내년 반등 가능성",
+          "(서울=연합뉴스) 곽윤아 기자 = 대신증권[003540]은 18일 국제유가",
+          "에 대해 주요 7개국(G7)의 전략비축유 방출 연장 등 후속 조치가 없"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261218029100008",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
