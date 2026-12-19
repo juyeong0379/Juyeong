@@ -1,0 +1,336 @@
+{
+  "generated_at": "2026-12-20 06:30 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-19",
+        "pubTime": "09:00 KST",
+        "publishedAt": "2026-12-19T09:00:00+09:00",
+        "summary": [
+          "다음 주(21~24일) 코스닥 시장에 인터엑스 포함 4개사가 신규 상장할 예정임.",
+          "기업용 생성형 AI 솔루션 기업 제논은 24일 코스닥 상장을 계획하나, IPO 시장 상황에 따른 일정 변동 가능성이 존재함.",
+          "제논은 공모가 희망 범위를 밑돈 반면, 엠디에스코리아는 공모가 최상단에서 공모가를 확정한 사실이 확인됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261216153100008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+        "source": "머니투데이",
+        "pubDate": "2026-12-19",
+        "pubTime": "08:20 KST",
+        "publishedAt": "2026-12-19T08:20:00+09:00",
+        "summary": [
+          "요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+          "IPO(기업공개)가 안 되고, 기관투자자의 엑시트(투자금 회수)가 안 되고, 그러니 투자할 돈이 없고, 임상",
+          "비상장 바이오텍(바이오기술기업)의 가장 큰 자금조달 수단인 IPO도 투자 수요 악화에 사실상 가로막혔다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/thebio/2026/12/19/2026121810083149059",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "[농슬라 신화 몰락] 8427억 단기 차입금·사모채 리스크에 '딜 성사' 난항",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-19",
+        "pubTime": "08:02 KST",
+        "publishedAt": "2026-12-19T08:02:00+09:00",
+        "summary": [
+          "농슬라의 딜 성사가 대규모 단기 차입금과 사모채 리스크로 인해 난항을 겪고 있음.",
+          "올해 3분기 기준 대동의 미상환 사모채 규모는 2280억원이며, 일반 회사채 1700억원과 전자단기사채 280억원이 포함됨.",
+          "사모채 보유는 매물의 매력도를 저하시켜 상환과 차환 부담을 증대시키는 주요 요인으로 작용하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/180130",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "[2026결산/보험] 새 주인 찾고 해외 영토 넓히고…M&A로 다시 짜는 보험...",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-19",
+        "pubTime": "12:00 KST",
+        "publishedAt": "2026-12-19T12:00:00+09:00",
+        "summary": [
+          "새 주인 찾고 해외 영토 넓히고…M&A로 다시 짜는 보험",
+          "보험사 매각이 순탄치만은 않았다. 한국투자금융과 산업은행은 KDB생명 매각을 놓고 협상을 벌였으나",
+          "국내 개인보험 시장에 주력해온 대형 손해보험사들이 해외 기업보험과 특종보험 시장으로 사업 영역을 넓히고"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026121410065920072",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [
+      {
+        "top": true,
+        "headline": "[AI 대격변 2026] 미·중 AI 추격전 가열…인프라 투자 '올인'",
+        "source": "조선일보",
+        "pubDate": "2026-12-20",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-20T06:00:00+09:00",
+        "summary": [
+          "미·중 AI 추격전 가열…인프라 투자 '올인",
+          "설비투자 780조원 국내외 AI 데이터센터 구축 경쟁…전력 확보·수익성이 관건 인공지능(AI)이 질문에",
+          "윤성국 나이스신용평가 수석연구원은 지난 15일 발간한 'AI 인프라 금융의 구조와 신용평가' 보고서에서"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003496",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [],
+    "peer": [
+      {
+        "top": true,
+        "headline": "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-20",
+        "pubTime": "06:25 KST",
+        "publishedAt": "2026-12-20T06:25:00+09:00",
+        "summary": [
+          "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
+          "절반은 코스닥·비상장기업 대상…금투협회, 비율·시행일 명문화 내년 1월부터 증권사들의 중소형 종목에 대한 리서치 보고서가 쏟아진다",
+          "대형 증권사들이 현재 대형주 일색인 리포트 '쏠림'을 완화해 4건 중 1건은"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261219045000008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "美, 주식↔토큰주식 실시간 전환 허용…불리시 내년초부터 24시간 바뀌...",
+        "source": "이데일리",
+        "pubDate": "2026-12-19",
+        "pubTime": "11:46 KST",
+        "publishedAt": "2026-12-19T11:46:00+09:00",
+        "summary": [
+          "미국 SEC가 주식과 토큰주식 간 실시간 전환을 허용하는 가이드라인을 제시함.",
+          "기존 주주의 권리 변경 금지와 토큰이 증권사 계좌의 주식과 동일 증권임을 조건으로 함.",
+          "토큰화 주식 보유자가 주주명부에 정식 등재되는 점이 내년 초부터 24시간 거래 변화를 예고함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01987686645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
+        "source": "이데일리",
+        "pubDate": "2026-12-19",
+        "pubTime": "10:57 KST",
+        "publishedAt": "2026-12-19T10:57:00+09:00",
+        "summary": [
+          "미국 증권거래위원회(SEC)가 21년간 유지된 '최우선호가 보호(트레이드스루 규칙)'를 공식적으로 폐지함.",
+          "트레이드스루 규칙 폐지는 증권거래소와 ATS(대체거래시스템), 증권 중개업체 등에 적용됐으며, 이날 블룸버그통신이 보도했다.",
+          "규칙 폐지로 ATS를 통한 토큰화주식 거래가 활성화될 것으로 기대됨으로써 새로운 거래 형태의 도입 가능성이 높아짐."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01912246645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "[2026결산/금융] 이자장사 넘어 성장금융으로…금융지주, 체질개선 시험...",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-19",
+        "pubTime": "17:00 KST",
+        "publishedAt": "2026-12-19T17:00:00+09:00",
+        "summary": [
+          "국내 금융권이 이자수익에서 벗어나 첨단산업 및 혁신기업에 대한 자금 공급을 확대하는 성장금융으로 체질개선에 나섰음을 확인.",
+          "올해 금융사들은 부동산 담보대출 중심 구조에서 벗어나 생산적 금융을 최대 화두로 삼아 사업구조를 재편하고 있음.",
+          "금융지주 간 경쟁 심화가 예상되며, 첨단산업 투자 확대가 금융산업의 새로운 성장 동력으로 주목되는 상황임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026121409344367757",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "호르무즈해협서 유조선 2척, 기뢰 충돌해 화재 목발…IRGC",
+        "source": "뉴시스",
+        "pubDate": "2026-12-19",
+        "pubTime": "20:44 KST",
+        "publishedAt": "2026-12-19T20:44:47+09:00",
+        "summary": [
+          "호르무즈 해협에서 19일 오전 허가받지 않은 항로를 지나던 유조선 2척이 기뢰와 충돌해 폭발 및 화재 발생이 이란 이슬람혁명수비대(IRGC)에 의해 확인됨",
+          "유조선 중 1척은 오만 알가남 섬 북쪽, 다른 1척은 호르무즈 해협 동쪽 해역에서 각각 폭발해 두 선박 모두 폭발 후 방치된 상태임",
+          "IRGC 해군은 무허가 항로 통과 선박에 대해 심각한 위험을 경고하며, 이란이 호르무즈 해협 해상 교통을 면밀히 감시·통제하고 있음을 강조함"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261219_0003916080",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이란, 호르무즈 해협 너머로 공격 범위 확대…원유 물동량 증가세 꺾일 위험",
+        "source": "뉴시스",
+        "pubDate": "2026-12-19",
+        "pubTime": "18:38 KST",
+        "publishedAt": "2026-12-19T18:38:11+09:00",
+        "summary": [
+          "이란이 호르무즈 해협을 넘어 드론과 미사일 공격의 범위를 오만 및 UAE 푸자이라 항구 인근 해역까지 확대함.",
+          "10월 미 해군 보호하에 호르무즈 해협을 통한 원유 유출량은 전쟁 전 수준의 약 85%였지만, 이달 첫째 주에는 약 60%인 하루 860만 배럴로 감소함.",
+          "이란 공격 범위 확대에 따른 선박 운영자의 운송 번거로움 증가와 원유 물동량 증가세 꺾일 위험이 대두됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261219_0003916039",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "엔비디아 스캔들, ‘무역팀 탓’ 돌린 러트닉…베선트 반발에 트럼프 진화",
+        "source": "이데일리",
+        "pubDate": "2026-12-19",
+        "pubTime": "17:10 KST",
+        "publishedAt": "2026-12-19T17:10:47+09:00",
+        "summary": [
+          "엔비디아 반도체의 중국 유출 관련 문제로 트럼프 행정부 내 경제 각료들 간 갈등이 대통령 별장까지 번졌다.",
+          "스콧 베선트 재무장관이 하워드 러트닉 상무장관의 의회 증언 내용을 비판하며 갈등이 심화된 상황이다.",
+          "러트닉 장관은 책임을 무역팀으로 돌렸고, 트럼프 대통령은 이 문제에 대해 중재하며 상황을 진화했다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02210726645680160",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
