@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 06:30 KST",
+  "generated_at": "2026-12-20 09:00 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -88,6 +88,25 @@
     "ecm": [
       {
         "top": true,
+        "headline": "[더벨][하우스 분석 | 유진투자증권] IPO 주관 '역대 최다'…강소 하우스...",
+        "source": "더벨",
+        "pubDate": "2026-12-20",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-20T07:02:00+09:00",
+        "summary": [
+          "유진투자증권이 올해 IPO 주관 건수에서 역대 최다를 기록하는 성과를 냄을 확인함.",
+          "공모주 시장 침체에도 불구하고 기술 기업 중심으로 주관 실적을 쌓아온 점이 근거임.",
+          "전문인력 확충과 IPO 조직 투자 확대가 이번 주관 실적 증가에 기여한 것으로 평가됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171519261200102864",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[IPO챗] 내주 인터엑스 등 4개사 코스닥 입성",
         "source": "연합뉴스",
         "pubDate": "2026-12-19",
@@ -128,6 +147,25 @@
     "corp": [
       {
         "top": true,
+        "headline": "[이주의 상장ETF] 데이터센터·코스닥·은행채·회사채·나스닥·메모리...",
+        "source": "조선일보",
+        "pubDate": "2026-12-20",
+        "pubTime": "06:20 KST",
+        "publishedAt": "2026-12-20T06:20:00+09:00",
+        "summary": [
+          "이주의 상장 ETF는 데이터센터, 코스닥, 은행채, 회사채, 나스닥, 메모리 등 다양한 섹터에 집중됨을 확인함.",
+          "흥국자산운용의 'HK 28-12 회사채(AA-이상)액티브'는 2028년 11월부터 2029년까지의 투자기간을 갖는 회사채 상품임.",
+          "한화자산운용이 운용하는 'PLUS 미국나스닥100' ETF는 미국 나스닥 상장 대형 비금융 기업에 투자함으로써 해외 시장 노출을 제공함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003771",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[농슬라 신화 몰락] 8427억 단기 차입금·사모채 리스크에 '딜 성사' 난항",
         "source": "딜사이트경제TV",
         "pubDate": "2026-12-19",
@@ -149,6 +187,25 @@
     "ma": [
       {
         "top": true,
+        "headline": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경...",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-20",
+        "pubTime": "07:30 KST",
+        "publishedAt": "2026-12-20T07:30:00+09:00",
+        "summary": [
+          "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경",
+          "미국 반도체 기업 마벨도 공격적인 인수합병(M&A)을 통해 광반도체 사업을 키우고 있다",
+          "올해 2월 광인터커넥트 기술 기업 셀레스티얼AI 인수를 마무리한 데 이어 4월에는 스위스 광변조기 기술 기업 폴라리톤을"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10974477?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[2026결산/보험] 새 주인 찾고 해외 영토 넓히고…M&A로 다시 짜는 보험...",
         "source": "디지털데일리",
         "pubDate": "2026-12-19",
