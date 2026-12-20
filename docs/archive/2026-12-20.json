@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 09:11 KST",
+  "generated_at": "2026-12-20 09:57 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -224,7 +224,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "re": [],
+    "re": [
+      {
+        "top": true,
+        "headline": "물류센터 입고 없이도 도착보장…G마켓, 빠른 배송 저변 넓힌다",
+        "source": "뉴시스",
+        "pubDate": "2026-12-20",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2026-12-20T06:00:00+09:00",
+        "summary": [
+          "G마켓이 입점 판매자의 기존 물류시설을 활용해 상품 수거부터 배송 관리, 고객 응대까지 대신하는 'G마켓배송' 서비스를 출시함.",
+          "판매자는 별도의 물류센터 입고 없이 출고 준비만 완료하면 제휴 택배사가 상품을 수거하고 G마켓이 약속한 날짜에 배송을 관리하는 구조임.",
+          "이 서비스 도입으로 판매자의 물류 업무 부담을 줄이고 도착보장 서비스 참여를 유도하며 빠른 배송 가능한 상품군 확대와 판매 활성화가 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261218_0003915629",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "infra": [
       {
         "top": true,
@@ -242,6 +262,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003496",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "네오클라우드 위기가 AI 붕괴?…\"빅테크엔 데이터센터 저가 인수 기회\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-19",
+        "pubTime": "23:00 KST",
+        "publishedAt": "2026-12-19T23:00:00+09:00",
+        "summary": [
+          "고금리와 자금 조달 부담으로 AI 데이터센터를 운영하는 네오클라우드 기업들이 위기에 직면할 가능성이 제기됨.",
+          "네오클라우드는 부채가 높고 자생력이 부족해 본점이 자금을 지원하며 운영하는 구조이며, 고금리 환경에서 자금 조달이 어려워짐.",
+          "네이비우스와 코어위브는 상대적으로 안정적인 반면, 일부 네오클라우드 기업은 무너질 우려가 존재함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261215_0003908898",
         "edition": "0730",
         "editionLabel": "07:30"
       }
