@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 10:51 KST",
+  "generated_at": "2026-12-20 13:40 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -281,6 +281,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.newsis.com/view/NISX20261215_0003908898",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+        "source": "매일경제",
+        "pubDate": "2026-12-19",
+        "pubTime": "17:56 KST",
+        "publishedAt": "2026-12-19T17:56:00+09:00",
+        "summary": [
+          "현대차그룹이 새만금 AI 데이터센터 사업에 총사업비 10조원을 투자하며 피지컬AI 분야에 역대급 자본을 투입하고 있음",
+          "투자 규모 증가는 정책금융과 해외 자본의 참여가 결합된 덕분에 가능해졌으며 GPU 5만장 수준의 대규모 학습 인프라 구축을 포함함",
+          "이번 투자로 로봇 및 자율주행차 개발에 필요한 초대형 하이퍼스케일 데이터센터와 전력 인프라가 구축될 예정이어서 미래 모빌리티 혁신 관전 포인트로 주목됨"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12238405",
         "edition": "0730",
         "editionLabel": "07:30"
       }
