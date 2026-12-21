@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 09:43 KST",
+  "generated_at": "2026-12-21 09:47 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -206,6 +206,25 @@
     "ma": [
       {
         "top": true,
+        "headline": "[In&Out] 신재욱 해외 인수금융 승부…홍콩 김재범-런던 장세웅",
+        "source": "딜사이트",
+        "pubDate": "2026-12-21",
+        "pubTime": "07:04 KST",
+        "publishedAt": "2026-12-21T07:04:00+09:00",
+        "summary": [
+          "하나증권은 2010년 IB데스크 설치 이후 해외 기업 인수합병(M&A) 및 기업금융 분야로 사업 영역을 확장하고 있다.",
+          "최근 NH투자증권은 레킷 거래에서 1억9000만 달러 규모의 인수금융을 주선하며 해외 인수금융 시장에서 성과를 내고 있다.",
+          "해외 M&A 과정에서 셀다운을 통한 자금 회수 방식이 주목되며, 향후 하나증권의 해외 인수금융 전략이 관전 포인트로 부각되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/174905",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "[Invest]“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체...",
         "source": "인베스트조선",
         "pubDate": "2026-12-21",
@@ -220,6 +239,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880202.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "대동, 회생 신청 열흘 만에 첫 심문…M&A 구체화로 자율구조조정 안착 ...",
+        "source": "뉴시스",
+        "pubDate": "2026-12-20",
+        "pubTime": "14:08 KST",
+        "publishedAt": "2026-12-20T14:08:00+09:00",
+        "summary": [
+          "대동이 회생 신청 열흘 만에 첫 심문을 받으며 자율구조조정 지원 절차가 본격화됨.",
+          "서울회생법원 회생3부가 20일 대동의 경영권 매각 포함 M&A와 신규 자금 조달 방안 구체화 여부를 심리중임.",
+          "대동의 M&A 구체화가 자율구조조정 안착과 재무구조 개선에 미칠 영향이 업계와 법조계의 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261220_0003916357",
         "edition": "0730",
         "editionLabel": "07:30"
       }
