@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 06:34 KST",
+  "generated_at": "2026-12-24 10:50 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -29,7 +29,8 @@
       "related_article_urls": [
         "https://news.einfomax.co.kr/news/articleView.html?idxno=4451040",
         "https://view.asiae.co.kr/article/2026122214395243022",
-        "https://www.fnnews.com/news/202612230801182504"
+        "https://www.fnnews.com/news/202612230801182504",
+        "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211633385000104848"
       ]
     }
   ],
@@ -352,6 +353,25 @@
     "infra": [
       {
         "top": true,
+        "headline": "[더벨][2027 GS 프리뷰] 허태수의 넥스트 스텝 'AI 인프라' 향해 전력질...",
+        "source": "더벨",
+        "pubDate": "2026-12-24",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-24T07:02:00+09:00",
+        "summary": [
+          "GS는 AI 인프라 구축을 위한 데이터센터 프로젝트 파이낸싱(PF) 진행 중으로 연말에서 내년 초 첫 계약을 목표로 협상 중임을 확인.",
+          "데이터센터 PF는 신용도 높은 고객과의 장기 임대계약을 전제로 하며, GS는 국내외 잠재 고객사와 협상을 벌이고 있으나 아직 계약 체결 소식은 없음.",
+          "GS의 데이터센터 사업은 이전 사업에서의 규모를 고려할 때 향후 AI 인프라 시장에서의 경쟁력 확보와 신규 수주 여부가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211633385000104848",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "법무법인 로앤에이, 올해 가평·대전 데이터센터 개발사업 자문…총 190...",
         "source": "파이낸셜뉴스",
         "pubDate": "2026-12-23",
