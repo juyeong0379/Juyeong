@@ -1,14 +1,14 @@
 {
-  "attempted_at": "2026-12-25 14:38 KST",
+  "attempted_at": "2026-12-25 17:42 KST",
   "state": "published",
-  "run_url": "https://github.com/juyeong0379/Juyeong/actions/runs/51733212629",
+  "run_url": "https://github.com/juyeong0379/Juyeong/actions/runs/51756978839",
   "steps": {
     "GENERATE": "success",
     "VALIDATE": "success",
     "PUBLISH": "success",
     "PAGES": "success"
   },
-  "data_generated_at": "2026-12-25 14:38 KST",
+  "data_generated_at": "2026-12-25 17:42 KST",
   "article_counts": {
     "ecm": 3,
     "corp": 3,
