@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-12-26 06:36 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "한 달만에 달라진 새내기株… 12월 상장 6곳 모두 공모가 ‘상회’",
+        "source": "조선비즈",
+        "pubDate": "2026-12-26",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-26T06:01:00+09:00",
+        "summary": [
+          "11월 상장한 새내기주 대부분이 공모가를 밑돌았던 것과 달리 12월 상장한 5곳은 모두 상장 당일 공모가를 웃돌았다",
+          "26일 한국거래소 데이터정보시스템에 따르면, 12월 신규 상장한 기업 가운데 스팩(SPAC·기업인수목적회사)을 제외한 6곳은 모두 상장 당일 종가가 공모가를 웃돌았다",
+          "23일 종가 기준 공모가 대비 상승률은 엠디에스코리아 27.8%, 데스틴파워 44.2%, 인터엑스 47.1%, 다비오 77.3%, 엔키화이트햇 486.1% 등이다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/stock_general/2026/12/26/ZZLUONJD7REJ5JC7WG7JRDY3LY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][Company Watch] '코스닥 상장사' 영국 테라뷰, 생산 시설 국내로 ...",
+        "source": "더벨",
+        "pubDate": "2026-12-25",
+        "pubTime": "11:02 KST",
+        "publishedAt": "2026-12-25T11:02:00+09:00",
+        "summary": [
+          "[Company Watch] '코스닥 상장사' 영국 테라뷰, 생산 시설 국내로",
+          "코스닥 상장 당시 삼성증권을 주관사로 선정했던 배경도 이와 같다. 이 밖에 다양한 규모의 국내 반도체 관련 기업들이 테라뷰의 기술을 주목하고",
+          "있다는 것이 사측의 설명이다. 글로벌 반도체 업계에서 한국의 위상이"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221505315240101715",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [],
+    "ma": [
+      {
+        "top": true,
+        "headline": "SK스퀘어, 사업 재편 가속…‘6000억’에 티맵 경영권 매각",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "17:20 KST",
+        "publishedAt": "2026-12-25T17:20:00+09:00",
+        "summary": [
+          "SK스퀘어가 국내 1위 내비게이션 플랫폼 티맵모빌리티의 경영권을 약 6000억 원에 매각하며 사업 재편을 가속화함.",
+          "골드만삭스가 티맵모빌리티의 최대주주로 등극하고 SK스퀘어는 2대 주주로 남는 구조임.",
+          "이번 경영권 매각은 SK스퀘어가 인크로스, 원스토어, 코빗 등에 이어 사업 포트폴리오를 조정하는 중요한 계기가 됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10980391?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
+        "source": "서울경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "11:01 KST",
+        "publishedAt": "2026-12-25T11:01:00+09:00",
+        "summary": [
+          "K뷰티 스킨케어 브랜드 이즈앤트리가 경영권 매물로 나오면서 5곳 내외의 원매자가 몰린 M&A 시장의 활성화가 확인됨",
+          "이즈앤트리는 지난해 매출 731억 원, 영업이익 121억 원을 기록하며 무차입 경영을 유지해온 알짜 기업임",
+          "화장품 업계의 M&A 열풍과 함께 K뷰티 수출이 150억 달러를 돌파할 전망이라는 시장 배경이 드러남"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20131038?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [
+      {
+        "top": true,
+        "headline": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-26",
+        "pubTime": "04:36 KST",
+        "publishedAt": "2026-12-26T04:36:00+09:00",
+        "summary": [
+          "손정의가 추진하는 5000억달러 규모 AI 데이터센터 구축 프로젝트가 자금 조달 난관에 직면함.",
+          "SB에너지가 데이터센터 구축에 약 1760억달러(약 235조원)를 필요로 하며, 지난 분기 금융 비용은 1년 전보다 두 배 이상 증가함.",
+          "주가가 6월 최고점 대비 절반 수준으로 하락한 가운데, 자회사의 상장 계획이 보류되어 시장의 불확실성이 커짐."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026122604352397078",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
+        "source": "비즈워치",
+        "pubDate": "2026-12-25",
+        "pubTime": "15:00 KST",
+        "publishedAt": "2026-12-25T15:00:00+09:00",
+        "summary": [
+          "현대차그룹이 AI 인프라 투자를 확대하며 AI 데이터센터 사업을 추진하고 있음.",
+          "AI 데이터센터 전체 사업비가 국민성장펀드의 금융 지원과 글로벌 투자 유치로 당초 5조8000억원에서 10조원으로 증가함.",
+          "현대차의 AI 데이터센터 사업 확대는 새 먹거리 확보를 위한 전략적 변화로 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [],
+    "peer": [
+      {
+        "top": true,
+        "headline": "\"내년 코스피 고점은 8000선\"…대형 증권사 8곳 전망치 보니",
+        "source": "한국경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "10:23 KST",
+        "publishedAt": "2026-12-25T10:23:00+09:00",
+        "summary": [
+          "국내 대형 증권사 8곳이 내년 코스피의 고점을 8000선으로 전망함.",
+          "AI 인프라와 반도체 산업의 영향으로 증권사들이 코스피 목표치를 산정함.",
+          "금융투자업계와 연합인포맥스에 따르면 10대 대형 증권사 중에서 8곳의 전망치를 확인 가능함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://magazine.hankyung.com/business/article/202612251947b",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+        "source": "매일경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "09:47 KST",
+        "publishedAt": "2026-12-25T09:47:00+09:00",
+        "summary": [
+          "외국계 증권사의 내년 코스피 전망에 변화가 감지되며 일부는 여전히 1만선 돌파 가능성을 열어두고 있음",
+          "호주계 맥쿼리증권이 2027년 한국 증시 전망 보고서에서 내년 코스피 예상 등락 범위를 5000에서 1만으로 제시함",
+          "반도체 기업들의 이익 변동 등이 내년 코스피 지수 변동에 주요 변수로 작용할 가능성이 있음"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12242729",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "증권사들 올해 '코스피 전망치' 완전히 벗어나…성적표 '낙제점'",
+        "source": "매일경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "09:40 KST",
+        "publishedAt": "2026-12-25T09:40:00+09:00",
+        "summary": [
+          "국내 주요 증권사들이 2027년 코스피 전망치를 4,300∼9,000 범위로 제시했으나 실제 지수와 큰 차이를 보이며 낙제 평가를 받음.",
+          "증권사별로 내년 코스피 하단 전망치는 4,300~5,100, 상단 전망치는 7,500~9,000으로 크게 편차가 존재함.",
+          "증권사들의 작년 코스피 전망도 실제 지수와 괴리가 있었고, 올해 역시 비슷한 추세가 반복되는 점이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238239",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "카카오페이, 동대문시장 결제 디지털화…스테이블코인 활용도 검토",
+        "source": "아주경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "08:06 KST",
+        "publishedAt": "2026-12-25T08:06:00+09:00",
+        "summary": [
+          "카카오페이, 동대문시장 결제 디지털화…스테이블코인 활용도 검토",
+          "기존 현금·계좌이체 중심의 거래를 간편결제로 전환하고 스테이블코인을 활용한 결제·정산 방안도 모색한다",
+          "카카오페이는 동대문종합시장 운영사인 동승과 결제 디지털 전환 및 스테이블코인 기반 협력을 위한"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261224150721386",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등",
+        "source": "뉴시스",
+        "pubDate": "2026-12-25",
+        "pubTime": "18:09 KST",
+        "publishedAt": "2026-12-25T18:09:18+09:00",
+        "summary": [
+          "미중 양국이 무역전쟁 휴전 기한을 6개월 연장하기로 합의하며 위안화 환율이 1달러당 6.67위안대로 큰 폭 상승함.",
+          "중국 위안화 환율은 4월 이후 8개월 만에 최대 상승폭을 기록하며 인민은행은 25일 기준치를 1달러=6.7004위안으로 0.0036위안 절상 고시함.",
+          "무역 갈등 완화 기대와 중국 당국의 위안화 강세 억제 완화로 투자자들의 위안화 매수세가 증가하며 환율 변동성이 확대되는 점이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261225_0003924090",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이란군 \"호르무즈 해협서 유조선 3척 기뢰 충돌 화재 발생\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-25",
+        "pubTime": "16:43 KST",
+        "publishedAt": "2026-12-25T16:43:13+09:00",
+        "summary": [
+          "이란군 해군은 호르무즈 해협에서 유조선 3척이 기뢰와 충돌해 화재가 발생했다고 25일 발표하였다.",
+          "이들 유조선은 규정을 무시하고 위치 정보를 숨긴 채 호르무즈 해협을 통과하려다 해상 기뢰에 부딪힌 점이 밝혀졌다.",
+          "이란군은 호르무즈 해협의 안전 확보와 함께 유조선 선주들에게 금지 구역 무단 진입 경고를 재차 강조하였다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261225_0003924056",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것”",
+        "source": "서울경제",
+        "pubDate": "2026-12-25",
+        "pubTime": "16:18 KST",
+        "publishedAt": "2026-12-25T16:18:00+09:00",
+        "summary": [
+          "도널드 트럼프 미국 대통령이 중국의 미국산 인공지능(AI) 반도체 접근을 제한하는 법안에 서명하겠다는 의사를 밝혔다",
+          "미국과 중국이 무역 휴전을 6개월 연장하기로 합의한 지 하루 만에 트럼프 대통령이 대중국 기술 규제를 강화하기로 한 것이다",
+          "수출 규제가 미국 반도체 기업에도 타격을 주는 것은 물론 중국의 보복을 불러올 수 있다는 이유에서다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20131086?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
