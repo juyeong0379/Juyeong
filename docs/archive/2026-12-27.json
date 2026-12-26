@@ -1,0 +1,316 @@
+{
+  "generated_at": "2026-12-27 06:33 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "제논, 코스닥 상장…AI 플랫폼 공급 확대·수익성 강화",
+        "source": "블로터",
+        "pubDate": "2026-12-26",
+        "pubTime": "16:00 KST",
+        "publishedAt": "2026-12-26T16:00:00+09:00",
+        "summary": [
+          "제논이 코스닥 상장으로 기업공개(IPO)를 완료함을 발표하였음",
+          "고석태 제논 대표는 IPO를 통한 내실 경영과 투명 소통으로 주주가치 제고를 강조함",
+          "상장을 발판삼아 AI 플랫폼 공급 확대 및 수익성 강화에 주력할 계획임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682408",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "오버행 우려에 루닛·엠비디 ‘희비’…24% 급락 vs 공모가 회복 [바이오...",
+        "source": "이데일리",
+        "pubDate": "2026-12-26",
+        "pubTime": "08:22 KST",
+        "publishedAt": "2026-12-26T08:22:00+09:00",
+        "summary": [
+          "국내 제약·바이오주에서 루닛이 잠재적 매도 물량(오버행) 우려로 주가가 24% 급락한 변화가 발생함.",
+          "엠비디는 주요 재무적투자자의 지분 매도와 대규모 보호예수 해제에도 맞춤형 항암제 감수성 검사 사업의 수익성 개선에 주목받음.",
+          "이와 같은 주가 변동은 투자자들의 오버행 우려와 사업 성과 간 대비를 중심으로 향후 시장 반응이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01180806645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [],
+    "ma": [],
+    "re": [],
+    "infra": [
+      {
+        "top": true,
+        "headline": "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
+        "source": "뉴시스",
+        "pubDate": "2026-12-27",
+        "pubTime": "00:00 KST",
+        "publishedAt": "2026-12-27T00:00:00+09:00",
+        "summary": [
+          "AI 호황 2027년에도 이어질까…데이터센터 투자는 수익성 검증대",
+          "있다\"며 \"빅테크와 데이터센터 사업자들이 대규모 차입과 장기 계약을 통해 투자를 확대하는 과정에서 금융 비용이 커지면 시장 전반의 부담으로 이어질 수 있다\"고",
+          "설명했다. 특히 그래픽처리장치(GPU)를 담보로 한 대출"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261224_0003923027",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "김용석 하나캐피탈 대표, 부실 정리 성과로 연임…리테일 포트폴리오 재...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-26",
+        "pubTime": "21:02 KST",
+        "publishedAt": "2026-12-26T21:02:00+09:00",
+        "summary": [
+          "하나금융지주 그룹임원후보추천위원회는 김용석 현 하나캐피탈 대표이사를 대표이사 사장 후보로 추천하며 연임을 결정함.",
+          "김용석 대표는 여신금융업권의 어려운 영업환경 속에서도 부실 정리 성과를 거둔 점이 평가됨.",
+          "리테일 포트폴리오 재구성 등의 경영 전략이 향후 하나캐피탈의 경쟁력 강화에 중요한 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026122620143649118a55064dd1_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "“그룹장 8명 중 7명이 겸직”…강진두號 KB증권, IB·WM 새판 짰다",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-26",
+        "pubTime": "17:00 KST",
+        "publishedAt": "2026-12-26T17:00:00+09:00",
+        "summary": [
+          "그룹장 8명 중 7명이 겸직”…강진두號 KB증권, IB·WM 새판 짰다",
+          "이홍구 대표가 이달 말 물러나면 강진두 대표가 전사 경영을 총괄하고 주요 임원들은 증권사 내부",
+          "KB금융 경영실적 자료에 따르면 올해 3분기 누적 KB증권의 IB부문 총영업이익은 2210억원으로 전년 동기 대비 41.1"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026122608345878732",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [],
+    "productive": [
+      {
+        "top": true,
+        "headline": "정부, 2조원 규모 중기퇴직연기금 벤처투자 허용 추진",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-27",
+        "pubTime": "06:31 KST",
+        "publishedAt": "2026-12-27T06:31:00+09:00",
+        "summary": [
+          "정부가 중소기업퇴직연금기금 2조원 규모의 벤처투자 참여 허용을 추진하는 정책 변화를 발표함.",
+          "중소기업퇴직연금기금이 모태펀드를 통해 벤처투자에 참여하는 제도 개선 방안을 마련한 배경은 민간출자 비중의 정체 현상임.",
+          "연기금과 금융권의 벤처투자 유인책 강화를 통해 벤처투자 재원의 다변화 및 활성화가 기대되는 점이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261224159000030?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"VC 90% 강남에 있는데\"…한국벤처투자, 대전行에 인력 이탈 우려",
+        "source": "뉴스1",
+        "pubDate": "2026-12-27",
+        "pubTime": "06:30 KST",
+        "publishedAt": "2026-12-27T06:30:00+09:00",
+        "summary": [
+          "VC 90% 강남에 있는데\"…한국벤처투자, 대전行에 인력 이탈 우려",
+          "모태펀드 운용기관인 한국벤처투자(KVIC)의 대전 이전이 확정되면서 벤처투자업계 안팎의 우려가 커지고",
+          "있다. 서울 강남 테헤란로 중심의 벤처 생태계와 멀어지는 데다 연초부터 이어진 인력 이탈이 계속되고 업무"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/industry/sb-founded/6398186",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
+        "source": "전자신문",
+        "pubDate": "2026-12-26",
+        "pubTime": "12:01 KST",
+        "publishedAt": "2026-12-26T12:01:00+09:00",
+        "summary": [
+          "산은, 생산적 금융 440조로 키운다…첨단산업에 9개월간 24.6조",
+          "한국산업은행이 자체 생산적 금융 프로그램을 250조원에서 440조원으로 확대한다",
+          "부동산 등에 쏠린 자금을 인공지능(AI)·반도체 등 첨단산업과 지역 기업으로 돌리기 위해서다. 기업 재무분석과 대출상품"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261223000117",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "미래에셋·브레인 국민성장펀드 자펀드, 넥스플렉스 CB 300억 투자 검토",
+        "source": "조선비즈",
+        "pubDate": "2026-12-27",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-27T06:01:00+09:00",
+        "summary": [
+          "미래에셋벤처투자와 브레인자산운용이 운용하는 국민성장펀드 자펀드가 연성동박적층판(FCCL) 제조업체 넥스플렉스 인수 거래 참여를 검토한다",
+          "24일 투자은행(IB) 업계에 따르면 미래에셋브레인국민성장 제1호 사모투자합자회사는 비이피고진의 담보부 CB에 300억원을 출자하는 방안을 들여다보고 있다",
+          "미래에셋브레인국민성장 제1호 사모투자합자회사는 미래에셋벤처투자와 브레인자산운용이 공동 운용하며 국민성장펀드 출자사업을 통해 결성된 자펀드다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/market_trend/2026/12/27/J7QR2IDV35CQRIS76WPQCSNK4Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "[주간증시전망] ‘연말 효과’ 기대 낮아져… 배당락·美 FOMC 의사록 촉...",
+        "source": "조선비즈",
+        "pubDate": "2026-12-27",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-27T06:01:00+09:00",
+        "summary": [
+          "연말 증시에서 배당락과 미국 FOMC 의사록 공개로 인한 변동성이 기대됨.",
+          "오는 30일 공개될 미국 FOMC 의사록에는 빅스텝 인상 논의 및 연준 위원의 물가 상방 위험 평가가 포함될 예정임.",
+          "빅스텝 인상 가능성 및 물가 위험에 대한 의사록 내용이 연말 증시 방향에 중요한 변수가 될 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/stock_general/2026/12/27/QHE2UFZY4NEJLKC2NOLEZXT6GA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+        "source": "한국경제",
+        "pubDate": "2026-12-26",
+        "pubTime": "14:39 KST",
+        "publishedAt": "2026-12-26T14:39:00+09:00",
+        "summary": [
+          "AI 투자 과열과 엔비디아 CEO 젠슨 황의 스캔들로 엔비디아 위상이 약화되는 상황이 발생함.",
+          "코어위브는 엔비디아 GPU를 대량 구매해 AI 클라우드 서비스를 제공하며 엔비디아 의존도가 높음.",
+          "엔비디아의 도전적 상황 속에서 다음 AI 관련 승자 선점이 주요 투자 및 시장 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612262983i",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
