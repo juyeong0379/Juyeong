@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 10:04 KST",
+  "generated_at": "2026-12-27 10:31 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -225,6 +225,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.ddaily.co.kr/page/view/2026122608345878732",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[레버리지 방정식] [키움증권] 갈길 먼 투자처 다변화…자금회수 '지연...",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-26",
+        "pubTime": "10:02 KST",
+        "publishedAt": "2026-12-26T10:02:00+09:00",
+        "summary": [
+          "키움증권은 발행어음 사업 진출로 투자 여력을 확대하며 투자처 다변화를 추진하고 있다.",
+          "현재 반도체, 인공지능, 바이오 등 신성장 분야뿐 아니라 해외 실물 부동산, 인프라, 벤처기업에 자금을 투입하고 있다.",
+          "과거 투자 건에서 자금 회수가 지연되고 있어 투자 다변화 과정의 리스크 관리가 관건이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/179908",
         "edition": "0730",
         "editionLabel": "07:30"
       }
