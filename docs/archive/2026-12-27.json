@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 11:30 KST",
+  "generated_at": "2026-12-27 14:24 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -164,6 +164,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.yna.co.kr/view/AKR20261224157500062",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "“일감 늘리겠다”는 건설사 CEO 0명…AI 데이터센터보다 재건축에 기대...",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-27",
+        "pubTime": "07:01 KST",
+        "publishedAt": "2026-12-27T07:01:00+09:00",
+        "summary": [
+          "건설사 CEO 중 인공지능(AI) 데이터센터 수요 확대보다 재건축을 통한 일감 증가에 기대하는 CEO는 없는 것으로 나타남.",
+          "공공 주도 주택·인프라 투자 확대를 기대하는 CEO는 전체의 22.7%인 5명이며, 리스크 관리에 따른 비용 최소화는 4.5%인 1명에 불과함.",
+          "AI 산업 성장과 데이터센터 및 전력 인프라 확충 수요가 새로운 수익원 확보 가능성을 높이고, 공공 주도의 인프라 투자가 건설사 경영 전략의 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10980069?ref=naver",
         "edition": "0730",
         "editionLabel": "07:30"
       },
