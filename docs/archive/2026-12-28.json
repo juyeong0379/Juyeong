@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 11:47 KST",
+  "generated_at": "2026-12-28 14:53 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -418,6 +418,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.news1.kr/finance/blockchain-fintech/6397983",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "금융위 디지털자산법이 답하지 못한 것…“책임질 주체 빠졌다”[기고]",
+        "source": "이데일리",
+        "pubDate": "2026-12-27",
+        "pubTime": "12:03 KST",
+        "publishedAt": "2026-12-27T12:03:00+09:00",
+        "summary": [
+          "금융위 디지털자산법은 증권이 아닌 토큰의 분류 기준과 온체인 결제에 대해 명확한 답변을 제공하지 못함을 지적함",
+          "9월에 개최된 실물자산 토큰 세미나는 기존 토큰증권 논의를 실물자산 토큰 전체로 확장하는 목적을 가졌음",
+          "디지털자산법 제정안에는 적용 법률의 구분이 존재하지만 여전히 책임질 주체가 누락되어 관련 공백이 발생하고 있음"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01492406645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
         "edition": "0730",
         "editionLabel": "07:30"
       }
