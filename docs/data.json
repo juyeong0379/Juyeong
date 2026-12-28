@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 10:45 KST",
+  "generated_at": "2026-12-28 11:09 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -180,6 +180,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.ajunews.com/view/20261227130420622",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "무림페이퍼 강등 여파…144억 유동화증권도 추락 [fn마켓워치]",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-27",
+        "pubTime": "14:46 KST",
+        "publishedAt": "2026-12-27T14:46:00+09:00",
+        "summary": [
+          "무림페이퍼의 신용등급 하락이 144억 원 규모 카드대금채권 기초 유동화증권 가치 하락을 유발함.",
+          "해당 유동화증권은 롯데카드가 무림페이퍼로부터 회수한 카드 이용대금을 SPC가 지급 재원으로 사용해 상환하는 구조로 발행됨.",
+          "무림페이퍼 신용등급 변화가 유동화증권 투자 안정성에 미치는 영향과 SPC 구조 내 지급 연체 위험성이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612271327302937",
         "edition": "0730",
         "editionLabel": "07:30"
       }
