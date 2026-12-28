@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 06:30 KST",
+  "generated_at": "2026-12-28 10:40 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -201,6 +201,25 @@
         "insight": "",
         "reporter": "",
         "url": "https://biz.chosun.com/stock/market_trend/2026/12/28/BJEHDKWVMFGKLMLVA7XU5NJBO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "兆단위 M&A 이끈 삼일, 금융·회계자문 1위…김앤장 법률 독주 [시그널]",
+        "source": "서울경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "05:53 KST",
+        "publishedAt": "2026-12-28T05:53:00+09:00",
+        "summary": [
+          "삼일PwC가 1조 3000억 원 규모의 롯데렌탈 매각 등 兆단위 M&A 거래에서 금융·회계자문 1위를 차지함.",
+          "포스코인터내셔널의 인도네시아 팜 기업 삼포에르나아그로와 퓨트로닉 M&A 거래 모두에서 금융·회계자문을 수행한 사실.",
+          "M&A 시장에서 김앤장이 법률자문 분야에서 독주하는 가운데, 금융·회계자문 분야에서는 삼일PwC가 선도적 역할을 확보하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20131402?ref=naver",
         "edition": "0730",
         "editionLabel": "07:30"
       },
