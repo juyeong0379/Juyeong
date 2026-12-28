@@ -1,0 +1,719 @@
+{
+  "generated_at": "2026-12-29 06:39 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "지난달 기업 유상증자 2.7兆…올들어 최대",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-29",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-29T06:02:00+09:00",
+        "summary": [
+          "지난달 기업 유상증자 2.7兆…올들어 최대",
+          "기업공개(IPO) 규모는 절반 가까이 줄어든 반면 유상증자 규모는 두 배 넘게 늘었다. 유상증자는 3건",
+          "IPO는 10건으로 전달 대비 4건 줄었다. 금액도 2천782억원으로 전달 대비 2천684억원(49.1%) 감소했다. 10건"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451575",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "얼어붙은 IPO 시장…2027년은 다르다?",
+        "source": "매일경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "21:01 KST",
+        "publishedAt": "2026-12-28T21:01:00+09:00",
+        "summary": [
+          "2026년까지 코스피에 새로 상장한 기업은 케이뱅크 한 곳에 불과해 IPO 시장이 최악의 한 해를 기록함.",
+          "IPO 시장 통계 집계 이래 가장 적은 공모 기업 수를 보이며 기업공개 시장이 얼어붙은 상황임.",
+          "2027년에는 이 같은 침체를 극복할 수 있을지 시장의 변화와 대어 출현 여부가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mk.co.kr/article/12242355",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "페르소나AI, 기술성평가 'A·A' 획득···2027년 코스닥 상장 추진",
+        "source": "전자신문",
+        "pubDate": "2026-12-28",
+        "pubTime": "09:59 KST",
+        "publishedAt": "2026-12-28T09:59:00+09:00",
+        "summary": [
+          "페르소나AI가 미래에셋증권을 상장 주관사로 선정하고 2027년 연내 코스닥 상장을 추진하는 변화가 발생함.",
+          "자체 개발한 AI 에이전트 운영 플랫폼 'GEN STATION'이 기술성 평가에서 각각 'A' 등급을 획득한 구체적 사실.",
+          "기술성 평가 결과를 바탕으로 페르소나AI의 코스닥 상장 추진과 시장 내 기술 경쟁력 검증이라는 관전 쟁점이 확인됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261228000088",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "11월 기업 직접금융 조달 32조…유증 늘고 회사채 줄고",
+        "source": "한국경제",
+        "pubDate": "2026-12-29",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-29T06:01:00+09:00",
+        "summary": [
+          "11월 국내 기업의 직접금융 조달액은 총 32조1595억원으로 전월 대비 4.0% 감소하였다.",
+          "주식 공개 발행액은 증가하였으나, 회사채 발행액은 감소하는 변화가 관찰되었다.",
+          "금융감독원이 발표한 자료를 바탕으로 기업의 직접금융 조달 실적 변화가 확인되었다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026122861316",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "녹색금융 넘어 전환금융…고탄소산업 자금조달 길 열린다",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-28",
+        "pubTime": "17:14 KST",
+        "publishedAt": "2026-12-28T17:14:00+09:00",
+        "summary": [
+          "일본유센과 일본항공, JFE홀딩스 등 주요 기업들이 전환채권 발행에 나서 고탄소산업 자금조달에 새로운 길이 열림.",
+          "정부가 정책과 자금 지원을 통해 녹색금융을 넘어 전환금융 시장을 활성화시키며 민간 참여를 촉진함.",
+          "유럽연합은 정보 공개와 공통 기준 마련에 집중했고, 2020년 녹색분류체계가 구축된 배경에서 관련 금융시장 발전이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026122817124793619bdb80fab5_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "LIG D&A, 5000억 신종자본증권 발행…1조 자금 확충 시동",
+        "source": "한국경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "13:59 KST",
+        "publishedAt": "2026-12-28T13:59:00+09:00",
+        "summary": [
+          "LIG D&A가 5000억 원 규모의 신종자본증권을 발행하며 1조 원 자금 확충을 위한 본격적인 시동을 걸음.",
+          "후순위채권임에도 사채이자율은 5.36%로 5년간 적용되도록 책정됐으며, 신종자본증권은 자본으로 인정받아 재무구조 개선에 활용됨.",
+          "신종자본증권의 만기가 길어 LIG D&A의 장기 자금 조달 및 재무 안정성 강화에 중요한 역할을 할 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://magazine.hankyung.com/business/article/202612285700b",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "법원 출석한 김준식 대동 회장 \"ARS 기간 내 M&A 성사가 목표\"",
+        "source": "머니투데이",
+        "pubDate": "2026-12-29",
+        "pubTime": "05:00 KST",
+        "publishedAt": "2026-12-29T05:00:00+09:00",
+        "summary": [
+          "김준식 대동 회장이 법원에 출석해 ARS 기간 내 M&A 성사를 목표로 신속한 추진 방침을 밝혔다.",
+          "운영자금 확보와 부품 조달을 위한 협력사 협의, 비핵심 자산 매각 및 비용 절감 등의 구체적 계획이 포함되었다.",
+          "법원이 회생절차 개시 결정을 일정 기간 보류하는 ARS 제도를 활용해 경영 정상화를 모색 중인 점이 관전 쟁점이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/living/2026/12/29/2026122816581512482",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[단독] 재매각 추진하는 11번가…SK플래닛에 간편결제 넘긴다",
+        "source": "한국경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "18:07 KST",
+        "publishedAt": "2026-12-28T18:07:00+09:00",
+        "summary": [
+          "SK 그룹이 11번가 재매각을 앞두고 지난해 기프티콘에 이어 가입자 1970만 명의 간편결제 서비스 ‘11페이(11pay)’까지 분리하는 방안을 추진한다",
+          "SK플래닛은 지난해 11월 11번가 지분 100%를 4746억원에 인수했다",
+          "매각 대상 사업을 단순화하고 간편결제 사업에 따르는 전자금융업 관련 규제 부담을 덜려는 것으로 파악된다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026122865101",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[2027 대전망] 제약·바이오 다시볼 때…금리·임상·M&A '3박자'",
+        "source": "딜사이트경제TV",
+        "pubDate": "2026-12-28",
+        "pubTime": "13:02 KST",
+        "publishedAt": "2026-12-28T13:02:00+09:00",
+        "summary": [
+          "제약·바이오 산업은 글로벌 대형 제약사의 인수합병 확대, 시장금리 하락 가능성, 국내 기업 임상 성과가 주요 반등 요인임을 시사함.",
+          "시장금리 하락과 국내 제약사의 임상 성과 및 이익 개선이 제약·바이오 업종의 성장을 견인하는 구체적 배경으로 확인됨.",
+          "인공지능(AI) 중심의 투자 포트폴리오 다변화 대안으로 제약·바이오 산업 투자가 관전 쟁점임이 드러남."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/180427",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "iM뱅크, 고금리 PF사업장 차환대출",
+        "source": "서울경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "18:02 KST",
+        "publishedAt": "2026-12-28T18:02:00+09:00",
+        "summary": [
+          "iM뱅크가 ‘특례 프로젝트금융보증 리파이낸싱(RF)형’ 첫 사업장에 금융 지원을 시작한 사건.",
+          "이 상품은 정부의 8·13 부동산 종합대책 후속 조치로 출시되어 고금리 프로젝트파이낸싱 대출 사업장의 차환대출을 지원함.",
+          "iM뱅크의 금융 지원은 고금리 PF 사업장의 부담 완화와 금융시장 안정에 기여하는 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20131797?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "HL리츠운용, 서울 시내 알짜 오피스 센터플레이스 매각 추진",
+        "source": "조선비즈",
+        "pubDate": "2026-12-28",
+        "pubTime": "17:21 KST",
+        "publishedAt": "2026-12-28T17:21:00+09:00",
+        "summary": [
+          "HL리츠운용이 서울 시내 알짜 오피스 빌딩인 센터플레이스의 매각을 추진하는 변화가 발생함.",
+          "고금리 장기화로 오피스 투자시장의 조달 비용 부담이 커진 상황에서 임대 안정성을 갖춘 자산을 처분해 투자금을 회수한다는 구체적 배경이 있음.",
+          "이번 매각 추진은 HL리츠운용이 조달 비용 부담 완화와 투자회수를 위한 전략적 대응으로 평가됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.chosun.com/stock/2026/12/28/ZUX3PTQBG5E7PETBL345MRBY64/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "신한글로벌액티브리츠, 광화문 케이트윈 타워에 150억 투자 [시그널]",
+        "source": "서울경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "16:51 KST",
+        "publishedAt": "2026-12-28T16:51:00+09:00",
+        "summary": [
+          "신한글로벌액티브리츠(481850) (부동산투자회사·REITs)가 서울 광화문에 위치한 프라임 오피스 케이트윈타워에 150억 원을 투자한다",
+          "28일 투자은행(IB) 업계에 따르면 신한글로벌액티브리츠는 자리츠인 신한글로벌제1호리츠를 통해 케이트윈타워 우선주에 150억 원을 투자했다",
+          "KB증권이 총액 인수했으며 우선주 일부를 신한글로벌액티브리츠가 인수하는 구조다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20131648?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대",
+        "source": "블로터",
+        "pubDate": "2026-12-28",
+        "pubTime": "17:44 KST",
+        "publishedAt": "2026-12-28T17:44:00+09:00",
+        "summary": [
+          "엔비디아의 신용등급 강등은 한국 AI 인프라 기업의 자금조달에 시험대가 됨을 시사함.",
+          "엔비디아는 AI 기업 직접 투자와 데이터센터 임차료, GPU 시스템 지급보증을 제공하고 있음.",
+          "금융시장은 AI 인프라 투자 위험 평가 강화에 따라 대규모 GPU 활용과 관련한 자본 조달에 영향을 받을 가능성이 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682566",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "장성 데이터센터 5191억원 규모 증설…지역활성화 투자 프로젝트 선정",
+        "source": "뉴시스",
+        "pubDate": "2026-12-28",
+        "pubTime": "10:44 KST",
+        "publishedAt": "2026-12-28T10:44:12+09:00",
+        "summary": [
+          "전남광주 장성에 5191억원 규모 AI 데이터센터 증설 사업이 지역활성화 투자 펀드의 13호 프로젝트로 선정됨.",
+          "증설 사업은 30MW 수전용량(IT 부하 22.5MW) 규모로 광주연구개발특구 첨단3지구에서 추진되며, 기존 1단계 사업과 연계해 총 9150억원, 56MW용량 데이터센터 완성을 목표로 함.",
+          "지역활성화 투자 펀드를 통한 마중물 투자로 후속 사업이 이어진 첫 사례며, AI 연산에 최적화된 건축과 액체냉각 방식 도입이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925552",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "장성에 5191억원 규모 AI 데이터센터 증설…지역활성화펀드 13호 선정",
+        "source": "뉴스1",
+        "pubDate": "2026-12-28",
+        "pubTime": "10:00 KST",
+        "publishedAt": "2026-12-28T10:00:00+09:00",
+        "summary": [
+          "전남 광주 장성에 5191억 원 규모의 인공지능(AI) 데이터센터 증설 사업이 추진됨.",
+          "이 사업은 지역활성화 투자 펀드 13호에 선정되어 투자 지원을 받음.",
+          "AI 데이터센터 증설로 지역 내 AI 핵심 인프라 확충과 산업의 AI 전환 가속화가 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/economy/trend/6399862",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나금융지주 2026년 생산적금융 36조7천억 공급, 함영주 \"함께 성장하는...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-28",
+        "pubTime": "18:08 KST",
+        "publishedAt": "2026-12-28T18:08:00+09:00",
+        "summary": [
+          "하나금융지주가 2026년 생산적금융 공급 목표를 애초 계획의 2배 규모로 달성함을 발표함.",
+          "28일 하나금융지주는 2026년 생산적금융 추진 현황과 중장기 계획을 담은 '생산적 금융 팩트북 2026'을 발간함.",
+          "생산적금융 36조7천억 원 공급을 통해 하나금융지주의 지속 가능한 성장과 함께 성장하는 금융 환경 조성에 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455457",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나금융, 생산적금융 36조7000억 공급...목표 206% 달성",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-28",
+        "pubTime": "15:00 KST",
+        "publishedAt": "2026-12-28T15:00:00+09:00",
+        "summary": [
+          "하나금융그룹이 올해 생산적금융 공급액 36조7000억원을 기록하며 연간 목표의 206%를 달성함.",
+          "생산적 금융 팩트북 2026 발간을 통해 올해 목표치 달성 현황을 공식적으로 공개함.",
+          "목표 초과 달성으로 생산적금융 분야에서의 그룹 성장과 향후 금융서비스 확대가 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612281137259075",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나금융, 생산적 금융 36조7000억원 공급…목표치 두 배 넘어",
+        "source": "디지털데일리",
+        "pubDate": "2026-12-28",
+        "pubTime": "14:34 KST",
+        "publishedAt": "2026-12-28T14:34:00+09:00",
+        "summary": [
+          "하나금융그룹이 올해 생산적 금융 공급액 목표치를 두 배 이상 초과 달성할 전망임.",
+          "첨단산업과 성장 유망기업에 대한 대출 확대와 투자금융 강화를 배경으로 생산적 금융 36조7000억원을 공급함.",
+          "목표 초과 공급으로 하나금융그룹의 생산적 금융 역량 강화 및 성장 유망 분야 지원 확대가 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ddaily.co.kr/page/view/2026122813524472724",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배...",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-29",
+        "pubTime": "05:00 KST",
+        "publishedAt": "2026-12-29T05:00:00+09:00",
+        "summary": [
+          "40대 직장인 A씨가 신용거래융자 청산 후 증권사 앱을 한 번도 열지 않은 투자 실패 사례 발생.",
+          "신용거래융자는 투자자가 증권사에서 빌린 돈으로 주식을 구매하고 아직 갚지 않은 잔고를 의미한다.",
+          "퇴직금 2억 원 손실이 발생한 투자 경험과 앱 사용 중단 이후 투자 심리 및 행동 변화가 관전 쟁점으로 부각됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612271840196713",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "임기 석 달 남은 장병호 한화증권 대표, 종투사 숙제·실적 부진 부담",
+        "source": "블로터",
+        "pubDate": "2026-12-28",
+        "pubTime": "13:29 KST",
+        "publishedAt": "2026-12-28T13:29:00+09:00",
+        "summary": [
+          "장병호 한화증권 대표의 임기가 석 달 남은 상황에서 종합금융투자사업자(종투사) 지정을 준비하는 과제가 존재함을 확인.",
+          "한화증권은 올해 3분기까지 연결 순이익이 전년 대비 34.4% 감소했으며, 기업금융과 트레이딩 부문의 영업이익 감소가 이익 부진에 영향을 미침.",
+          "종투사 지정은 자기자본 3조원 이상 충족 요건에 따른 것으로, 기업 대출 확대 가능성 및 실적 회복 여부가 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682497",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "NHN KCP, 토큰화 자산 검증 기술 확보",
+        "source": "전자신문",
+        "pubDate": "2026-12-28",
+        "pubTime": "14:09 KST",
+        "publishedAt": "2026-12-28T14:09:00+09:00",
+        "summary": [
+          "NHN KCP가 토큰증권(STO) 및 실물연계자산(RWA) 분야에서 기술 적용을 확대하는 검증 기술을 확보함.",
+          "토큰화 자산 검증 기술은 부동산과 미술품 등 실물 자산에 대한 권리 토큰화에 활용 가능함.",
+          "토큰증권 제도 시행을 앞두고 NHN KCP의 기술은 RWA 분야 적용 확대 여부가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261228000273",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "NHN KCP, STO 제도 시행을 앞두고 블록체인 기술 선보여",
+        "source": "뉴시스",
+        "pubDate": "2026-12-28",
+        "pubTime": "14:02 KST",
+        "publishedAt": "2026-12-28T14:02:00+09:00",
+        "summary": [
+          "NHN KCP는 STO 제도 시행을 앞두고 토큰증권의 발행자와 소유자를 확인하는 블록체인 기술을 선보임.",
+          "이 기술은 디지털 자산의 권리 확인을 가능하게 하며, 부동산과 미술품을 포함한 실물연계자산(RWA) 분야에도 적용됨.",
+          "STO 제도와 실물연계자산 토큰화를 지원하는 블록체인 기술 도입이 디지털 금융 시장 확대의 관건으로 평가됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925908",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "비트코인 다음은 AI·토큰화…2027년 크립토 시장의 새 변수",
+        "source": "한국경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "13:49 KST",
+        "publishedAt": "2026-12-28T13:49:00+09:00",
+        "summary": [
+          "2027년까지 크립토 시장에서 비트코인 다음으로 AI와 토큰화가 새 변수로 떠오를 전망.",
+          "토큰화 주식은 기존 증권시장 대체를 목표로 하나 거래 종목 및 물량 제한, 발행사 이의 제기, 주주 권리 보장 문제 등 해결 과제를 안고 있음.",
+          "디지털엑스는 이러한 제약 사항들을 고려할 때 내년에도 관련 시장 성장에 영향을 미칠 요인으로 작용할 것이라 평가함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://magazine.hankyung.com/business/article/202612285602b",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "[더벨]한국성장금융 연기금투자풀 펀드, 숏리스트 압축",
+        "source": "더벨",
+        "pubDate": "2026-12-28",
+        "pubTime": "16:28 KST",
+        "publishedAt": "2026-12-28T16:28:00+09:00",
+        "summary": [
+          "한국성장금융 연기금투자풀 펀드가 숏리스트를 압축하며 세 가지 요건 충족 운용사를 선정하고 있음.",
+          "운용사는 약정총액의 60% 이상을 요건별로 투자해야 하며, 창업 7년 이내 벤처기업과 이노비즈·메인비즈 기업 등이 포함됨.",
+          "상장기업 메자닌은 유가증권시장 소속으로 확인되어 연기금투자풀 펀드의 투자 요건에 중요한 역할을 함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231523560400102481",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "생산적 금융 333조 공급? 잔액 고작 100조 늘었다…'뻥튀기' 논란도",
+        "source": "비즈워치",
+        "pubDate": "2026-12-28",
+        "pubTime": "08:20 KST",
+        "publishedAt": "2026-12-28T08:20:00+09:00",
+        "summary": [
+          "생산적 금융 333조 공급? 잔액 고작 100조 늘었다…'뻥튀기' 논란도",
+          "9조 '단순 합산' 금융당국에 따르면 KB·신한·하나·우리·NH 등 5대 금융지주를 비롯해 지방금융지주와 산업은행",
+          "기업은행·수출입은행 등 정책금융기관이 올해 9월까지 공급한 생산적 금융은 총 332조9000억원이다. 특히"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.bizwatch.co.kr/article/finance/2026/12/24/0008",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "KB금융, 내년 생산적금융 17조2000억원 공급…첨단산업 투자 확대",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-28",
+        "pubTime": "08:03 KST",
+        "publishedAt": "2026-12-28T08:03:00+09:00",
+        "summary": [
+          "KB금융은 내년 생산적금융 공급 목표를 17조2000억원으로 설정하고 첨단산업에 대한 투자를 확대할 계획임을 발표함.",
+          "내년부터 기존 기업대출과 생산적금융 실적을 통합 평가하여 성과평가 체계를 개편하며, 생산적금융 대상 업종 평가 가중치를 확대할 예정임.",
+          "이 같은 평가 체계 개편과 투자 확대는 정책금융기관과 협력 강화 및 첨단산업 중심의 금융 지원 효과 증대에 초점이 맞춰져 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10981100?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "국민성장펀드, 첫해 34조7000억원 지원 결정…해외창업기업 첫 투자",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-29",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-29T06:01:00+09:00",
+        "summary": [
+          "국민성장펀드, 첫해 34조7000억원 지원 결정…해외창업기업 첫 투자",
+          "연간 목표 30조원 초과 달성…개별사업 47건 승인 중소·중견기업에 직접투자 금액 77% 집중 美 본사 둔 AI",
+          "기업 망고부스트에 간접투자 [헤럴드경제=박혜림 기자] 국민성장펀드가 출범 첫해인 올해 총 34조7000억원"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10982132?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "삼성전자부터 서울대 랩 출신 스타트업까지…35조 국민성장펀드 어디로...",
+        "source": "파이낸셜뉴스",
+        "pubDate": "2026-12-29",
+        "pubTime": "06:01 KST",
+        "publishedAt": "2026-12-29T06:01:00+09:00",
+        "summary": [
+          "삼성전자부터 서울대 랩 출신 스타트업까지…35조 국민성장펀드 어디로",
+          "국민성장펀드가 출범 첫해 반도체·인공지능(AI)·이차전지 등 첨단전략산업에 약 35조원의 자금 지원을 결정했다",
+          "당초 연간 목표액을 5조원 가량 웃도는 규모다. 대기업의 대규모 설비투자부터 서울대 연구실에서"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fnnews.com/news/202612281813116332",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "국민성장펀드·코스닥 개편·모두의창업…벤처업계 꼽은 10대 뉴스",
+        "source": "머니투데이",
+        "pubDate": "2026-12-28",
+        "pubTime": "20:00 KST",
+        "publishedAt": "2026-12-28T20:00:00+09:00",
+        "summary": [
+          "벤처기업협회가 2026년 벤처업계 10대 뉴스를 선정·발표하면서 국민성장펀드 출범, 코스닥 개편 논란, 모두의 창업 추진 등을 포함했다.",
+          "2026년 벤처업계는 역대 최대 벤처투자 규모와 벤처천억기업 1000개 돌파라는 구체적 성과를 기록하였다.",
+          "국민성장펀드 및 코스닥 개편이 벤처투자 환경에 미치는 영향과 모두의 창업 추진의 실효성이 관전 쟁점으로 부각되었다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/future/2026/12/29/2026122811104429775",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "원익IPS, 美의 대중국 반도체 규제 변수…'오너 2세' 이규민 부사장 경영능력 시험대",
+        "source": "뉴시스",
+        "pubDate": "2026-12-28",
+        "pubTime": "14:22 KST",
+        "publishedAt": "2026-12-28T14:22:28+09:00",
+        "summary": [
+          "원익IPS는 미국의 대중국 반도체 수출통제 강화로 인한 통상 리스크가 성장세에 변수로 작용하는 상황에서 이규민 부사장을 중심으로 경영 능력 시험대에 올랐다.",
+          "올해 1~3분기 연결 기준 매출 7192억원으로 전년 동기 대비 13.3% 증가했고, 영업이익은 958억원으로 69.2%, 당기순이익은 1153억원으로 125.1% 늘어 견조한 실적 회복세를 보였다.",
+          "미 의회의 대중국 반도체 수출통제 강화 법안 성립과 발효가 예상되는 가운데, 원익IPS의 핵심 해외 매출처인 중국 시장에서 장비 공급 차질 가능성이 커 경영 리스크 관리를 경영 과제로 부상했다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925887",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "싱가포르, 엔비디아 칩 中 우회 수출 의혹 메가스피드 기소",
+        "source": "뉴시스",
+        "pubDate": "2026-12-28",
+        "pubTime": "13:56 KST",
+        "publishedAt": "2026-12-28T13:56:46+09:00",
+        "summary": [
+          "싱가포르 당국이 엔비디아 첨단 반도체를 중국으로 우회 수출한 의혹을 받는 메가스피드를 자금세탁 방지법 위반 혐의로 처음 기소함.",
+          "메가스피드는 2024년 현지 기술기업 아페리아 인터내셔널과 공모해 엔비디아 반도체가 탑재된 서버 576대, 총 1억6200만 달러 규모를 불법 이전한 혐의를 받고 있음.",
+          "유죄 판결 시 최대 100만 싱가포르달러 또는 범죄수익의 두 배의 벌금 부과 가능하며 재판은 메가스피드 측 요청으로 8주간 연기됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261228_0003925829",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "트럼프, 반도체 규제법 서명 거부…삼전닉스 안도, 장비업체 긴장",
+        "source": "딜사이트",
+        "pubDate": "2026-12-28",
+        "pubTime": "11:52 KST",
+        "publishedAt": "2026-12-28T11:52:00+09:00",
+        "summary": [
+          "도널드 트럼프 전 미국 대통령이 반도체 규제법 서명을 거부하며 해당 법안 추진에 제동을 걸음.",
+          "트럼프는 지난 23일 월스트리트저널과 인터뷰에서 해당 법안이 미국 반도체 기업 주가 하락과 대규모 무역전쟁 유발 우려를 표명함.",
+          "삼성전자와 SK하이닉스는 트럼프 결정에 안도하는 분위기지만 반도체 장비업체는 긴장하는 상황이 지속됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/175387",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
