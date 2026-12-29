@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 06:39 KST",
+  "generated_at": "2026-12-29 12:58 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -442,6 +442,25 @@
     "peer": [
       {
         "top": true,
+        "headline": "새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-29",
+        "pubTime": "07:00 KST",
+        "publishedAt": "2026-12-29T07:00:00+09:00",
+        "summary": [
+          "새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박",
+          "금융투자협회의 규정 개정으로 증권사 계열 운용사 등을 통해 물량을 소화하던 이른",
+          "바 '캡티브 영업'에 한층 까다로운 내부통제 기준이 적용되는 점은 변수로 꼽힌다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261228146100008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배...",
         "source": "파이낸셜뉴스",
         "pubDate": "2026-12-29",
