@@ -1,0 +1,712 @@
+{
+  "generated_at": "2026-12-31 06:38 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "테마형 ETF 확산과 과제",
+      "source": "자본시장연구원",
+      "date": "2026-11-02",
+      "url": "https://www.kcmi.re.kr/publications/pub_detail_view?cno=6875&syear=2026&zcd=002001016&zno=1944",
+      "type": "자본시장포커스",
+      "related_article_urls": [
+        "https://www.hankyung.com/article/202612300231O"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "대형 딜이 가른 ECM 성적표…IPO '삼성증권' 유상증자 '한투증권' 1위 [2...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-31T06:02:00+09:00",
+        "summary": [
+          "올해 IPO 시장에서는 대어급 기업의 상장이 줄어드는 변화가 나타남.",
+          "삼성증권은 공모금액 1000억원 이상 대형 IPO 부문에서 성과를 냈으며, 한국투자증권은 중소형 기업 중심으로 가장 많은 IPO를 주관함.",
+          "한국투자증권은 유상증자 주관실적에서 1위를 차지하여 ECM 시장에서 두각을 나타낸 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026123020233557130f4390e77d_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "더블유게임즈, 밸류업 속도…배당 두 배로 늘리고 중복상장 해소",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-30",
+        "pubTime": "11:10 KST",
+        "publishedAt": "2026-12-30T11:10:00+09:00",
+        "summary": [
+          "더블유게임즈, 밸류업 속도…배당 두 배로 늘리고 중복상장 해소",
+          "올해 결산배당 규모를 전년의 두 배 가까이 늘리고 미국 나스닥에 상장된 DDI의 잔여지분을 인수해 모",
+          "자회사 중복상장에 따른 기업가치 할인 요인을 해소한다는 구상이다. 특히 DDI 완전자회사화를 통해"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=20261230110549317492587736_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "조 단위 증자·IPO 밀렸는데…한투, 중소형 딜로 ECM 왕좌 탈환 [리그테...",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "08:59 KST",
+        "publishedAt": "2026-12-30T08:59:00+09:00",
+        "summary": [
+          "한국투자증권이 NH투자증권을 제치고 3년 만에 주식발행시장(ECM) 1위 자리를 탈환함.",
+          "규모 1000억원 미만의 유상증자·기업공개(IPO) 91건 중에서 한국투자증권이 18건을 대표 주관한 사실.",
+          "중소형 딜 중심의 활동으로 ECM 시장에서 왕좌를 되찾은 점이 주요 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612297771r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "회사채 시장 찬바람 맞은 DCM…KB증권 1위 수성, 키움증권 커버리지 강화...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-31T06:02:00+09:00",
+        "summary": [
+          "2027년 DCM(기업어음 및 회사채) 시장은 고금리 여파로 기업의 회사채 발행 부담이 증가해 실적 전망이 녹록지 않음.",
+          "NICE신용평가 2026년 12월 리포트에 따르면 내년 회사채 시장은 고금리 부담으로 올해 대비 반등할 것으로 기대되나, 전반적인 도전은 지속될 전망임.",
+          "KB증권은 2027년 회사채 시장에서 1위 지위를 유지하고 있으며, 키움증권은 커버리지 강화 전략을 통해 시장 대응력을 높이고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612310017586514179ad43907_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\"",
+        "source": "연합뉴스",
+        "pubDate": "2026-12-30",
+        "pubTime": "10:14 KST",
+        "publishedAt": "2026-12-30T10:14:00+09:00",
+        "summary": [
+          "AI 설비투자로 인한 자금 수요가 현금흐름을 추월하는 현상이 예측되고 있음",
+          "신용 스프레드가 상승하면서 회사채보다 데이터센터 투자 등에 대한 크레딧 시장 조달 수요가 확대되는 추세임",
+          "자금 조달의 확대가 데이터센터 중심의 투자 증가와 연관되어 크레딧 시장환경 변화를 야기하는 관전 쟁점임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261230058300008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "새해 채권 시장에 ’129조 기금' 온다… 만기 짧은 AA급 회사채 주목",
+        "source": "조선일보",
+        "pubDate": "2026-12-30",
+        "pubTime": "09:01 KST",
+        "publishedAt": "2026-12-30T09:01:00+09:00",
+        "summary": [
+          "새해 채권 시장에 ’129조 기금' 온다… 만기 짧은 AA급 회사채 주목",
+          "◇AA급 회사채·여전채가 최대 수혜 전문가들은 국채보다 금리가 높은 AA급 이상 회사채와 여전채(카드·캐피털사가 발행하는 채권) 등을 유망하게 본다",
+          "기관들이 목표 수익률을 확보하기 위해 국채보다 상대적으로"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.chosun.com/economy/money/2026/12/30/O4XQDLJS6REEVNJCWDC7Q5UQLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "[네이버-두나무 M&A] 두나무 못 품은 네이버…20조 종합금융 플랫폼 청사...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-31",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-31T06:02:00+09:00",
+        "summary": [
+          "네이버는 외부 금융회사와의 제휴를 넘어 금융 거래 플랫폼을 직접 확보하려 했으나 두나무와의 M&A에 실패하였다.",
+          "네이버파이낸셜은 지난해 9월 두나무 계열의 비상장주식 거래 플랫폼 증권플러스비상장을 인수하였다.",
+          "네이버의 종합금융 플랫폼 구축 시도는 20조 규모로, 금융 분야 경쟁력 강화와 시장 지배력 확대가 관전 쟁점이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/175605",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[네이버-두나무 M&A] '간편결제 1위' 네이버파이낸셜·'거래소 1위' 두나...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-30",
+        "pubTime": "12:06 KST",
+        "publishedAt": "2026-12-30T12:06:00+09:00",
+        "summary": [
+          "간편결제 1위' 네이버파이낸셜·'거래소 1위' 두나",
+          "중점적으로 심사했다. 공정위가 주목한 것은 양사가 확보한 대규모 이용자 기반과 데이터의 결합이다",
+          "지난해 거래금액 기준 네이버페이의 국내 온라인 간편결제 시장점유율은 약 59%로 1위다. 두나무가 운영하는 업비트"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/175577",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "한투, 인수금융 1위 ‘쾌거’…NH증권·국민은행 ‘톱3’ 올라 [리그테이...",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "08:57 KST",
+        "publishedAt": "2026-12-30T08:57:00+09:00",
+        "summary": [
+          "한투증권이 올해 인수금융 주선금액 기준 1위를 기록하는 쾌거를 달성함.",
+          "총 16개 금융회사가 참여한 인수금융 시장의 총 주선금액은 30조1342억원으로 전년 대비 20.4% 감소했음.",
+          "금리 상승에 따른 리파이낸싱 물량 감소가 인수금융 시장 규모 축소에 영향을 미침."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612298551r",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "호주, 고금리發 부동산 PF 쇼크…4.3조원 투자 국민연금도 불똥",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "17:29 KST",
+        "publishedAt": "2026-12-30T17:29:00+09:00",
+        "summary": [
+          "호주, 고금리發 부동산 PF 쇼크…4.3조원 투자 국민연금도 불똥",
+          "호주 부동산 시장이 40여 년 만에 최대 낙폭을 기록하면서 금융시장까지 흔들리고 있다",
+          "부동산 프로젝트파이낸싱(PF)에 투자한 사모대출 펀드에서 ‘펀드런’(대규모 환매 요청)이 잇따르고 있다. 국민연금이 주요"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026123018231",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "제이알글로벌리츠 정상화 갈수록 난항, 벨기에 빌딩 투자금 회수 어려워...",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-30",
+        "pubTime": "15:30 KST",
+        "publishedAt": "2026-12-30T15:30:00+09:00",
+        "summary": [
+          "제이알글로벌리츠는 벨기에 소재 부동산의 임대차계약 연장 및 리파이낸싱 추진에도 불구하고 정상화에 난항을 겪고 있음",
+          "이달 29일 자회사 의견거절 사실을 공시하며 재무적 불확실성 해소와 경영정상화를 위해 만전을 기하고 있다고 밝혔음",
+          "제이알글로벌리츠의 재무적 불확실성 및 경영 정상화 여부가 투자금 회수 가능성에 중요한 영향을 미치는 관전 쟁점임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455583",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "동탄 유통3부지에 물류센터 대신 아파트 공급 추진",
+        "source": "뉴시스",
+        "pubDate": "2026-12-30",
+        "pubTime": "08:27 KST",
+        "publishedAt": "2026-12-30T08:27:00+09:00",
+        "summary": [
+          "동탄 유통3부지에 초대형 물류센터 대신 아파트 공급 추진 결정이 이루어지고 있음.",
+          "유통3부지는 2019년 경기주택도시공사가 민간사업자에게 매각한 유통업무설비용지이며, 2024년 11월 물류센터 건립 계획이 알려졌음.",
+          "물류센터 건립 계획에 따른 교통난과 어린이 안전 우려로 지역 주민의 반발이 있었으며, 이에 공급 계획 변경이 진행 중인 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261229_0003928436",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "“기계설비 업종, 데이터센터 활성화 위한 로드맵 마련, 내년초 발표”",
+        "source": "이데일리",
+        "pubDate": "2026-12-30",
+        "pubTime": "17:42 KST",
+        "publishedAt": "2026-12-30T17:42:00+09:00",
+        "summary": [
+          "기계설비 업종이 데이터센터 활성화를 위한 로드맵을 내년 초에 발표할 계획임",
+          "국내 대기업들은 자체 데이터센터 수요를 기반으로 관련 사업을 추진 중임",
+          "해외 데이터센터 건설시장 진출을 위해 사업자의 프로젝트 파이낸싱 등 자금 조달 역량 확보가 필요함"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=04887206645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "신한은행, 잠실 스포츠·MICE 사업에 5조원 금융주선…국내 민자사업 역...",
+        "source": "헤럴드경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "17:17 KST",
+        "publishedAt": "2026-12-30T17:17:00+09:00",
+        "summary": [
+          "신한은행이 서울 국제교류복합지구 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 4조9806억원 규모의 프로젝트금융 약정을 주선하는 핵심 역할을 수행함.",
+          "국내 민간투자사업 중 역대 최대 규모의 금융약정을 체결하여 금융시장에서 주목받고 있음.",
+          "이번 금융주선은 잠실 스포츠·MICE 사업의 원활한 추진과 도시 복합개발 활성화에 중요한 영향을 미칠 것으로 관측됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://biz.heraldcorp.com/article/10984534?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "대우건설, 6500억 규모 북천안 AI 데이터센터 수주",
+        "source": "뉴시스",
+        "pubDate": "2026-12-30",
+        "pubTime": "14:58 KST",
+        "publishedAt": "2026-12-30T14:58:46+09:00",
+        "summary": [
+          "대우건설이 6500억원 규모의 북천안 AI 데이터센터 신축공사 계약을 시리우스금성PFV와 체결함.",
+          "공사 기간은 23개월로 2028년 11월의 준공을 목표로 하며, 데이터센터는 충남 천안시 서북구 직산읍 군서리 일원 약 3만1000평 부지에 조성됨.",
+          "대우건설은 1단계 공사와 주요 설비 구축을 맡으며, 데이터센터 사업팀 신설 등 관련 사업 확대를 추진 중인 점이 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261230_0003929614",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성",
+        "source": "중앙일보",
+        "pubDate": "2026-12-30",
+        "pubTime": "20:53 KST",
+        "publishedAt": "2026-12-30T20:53:00+09:00",
+        "summary": [
+          "하나은행 인도네시아 현지법인에서 14억 원 규모의 비정상 자금이체 금융사고가 발생함.",
+          "이번 사고는 인니지점 뱅킹시스템을 통한 비정상 자금이체와 관련된 금융사고임이 공시를 통해 확인됨.",
+          "금융권에서는 하나은행 인도네시아법인의 금융사고에 대해 해킹 가능성 등 원인 조사에 주목하고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.joongang.co.kr/article/25492167",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나은행 인니법인서 14억원 비정상 자금이체 정황…해킹 여부 조사",
+        "source": "아주경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "19:38 KST",
+        "publishedAt": "2026-12-30T19:38:00+09:00",
+        "summary": [
+          "하나은행 인도네시아 법인에서 14억원 규모의 비정상 자금 이체 정황이 포착되어 해킹 여부를 조사 중임.",
+          "비대면 뱅킹 시스템에서 외부의 비정상 접근 흔적이 발견되어 거래가 정지되고 접근 차단 등 긴급 조치가 시행됨.",
+          "현재까지 금전적 피해는 없는 상태이며, 추가 피해 방지 및 원인 규명이 주요 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261230193422428",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나금융, KSSB 보고서 2년 연속 발간…AI 거버넌스 신규 공시",
+        "source": "뉴스1",
+        "pubDate": "2026-12-30",
+        "pubTime": "10:46 KST",
+        "publishedAt": "2026-12-30T10:46:00+09:00",
+        "summary": [
+          "하나금융, KSSB 보고서 2년 연속 발간…AI 거버넌스 신규 공시",
+          "하나금융그룹은 30일 지속가능성 공시 의무화에 선제적으로 대응하기 위해 '2025 지속가능성 관련 KSSB 보고서'와 '2025 TNFD 보고서'를 발간했다고",
+          "밝혔다. 인공지능(AI) 거버넌스도 신규 공시 주제로 채택됐다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-finance/6402805",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "코스피 9000피 시대 열고 '급락'…발행어음·IMA 확대 등 성장과 진통의...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-31T06:02:00+09:00",
+        "summary": [
+          "2026년 증권업계는 코스피가 9000포인트를 돌파하는 등 증시 호황과 급격한 조정을 함께 경험함으로써 성장과 진통을 겪음.",
+          "국내 증권사 61곳의 2026년 전체 당기순이익은 사상 최대인 5조1914억원에 달했으나 3분기 당기순이익은 2조619억원으로 전분기 대비 감소함.",
+          "발행어음과 IMA(투자자문계좌) 확대 등이 증권업계 성장 과정에서 중요한 배경으로 작용하며 향후 증시 변동성 관리가 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026123020093856540f4390e77d_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "증권사 각자대표 전성시대…DB증권, 창립 후 첫 투톱 체제로",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "15:33 KST",
+        "publishedAt": "2026-12-30T15:33:00+09:00",
+        "summary": [
+          "올 들어 신영증권과 NH투자증권, 하나증권, 신한투자증권에 이어 DB증권도 각자대표 체제 도입에 나섰다",
+          "올 들어 단독대표에서 각자대표 체제로 전환했거나, 전환을 추진하는 증권사는 DB증권을 포함해 다섯 곳에 달한다",
+          "과거 증권사의 각자대표 체제는 인수합병(M&A) 이후 두 조직을 통합하거나, 오너 경영인과 전문경영인 간 역할을 분담하기 위해 도입되는 경우가 많았다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612301342i",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "씽크풀, 키움증권 '영웅문S#' AI 투자 챗봇 개편…주식·금융상품 통합...",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "11:01 KST",
+        "publishedAt": "2026-12-30T11:01:00+09:00",
+        "summary": [
+          "씽크풀이 키움증권의 '영웅문S#' AI 투자 챗봇을 개편해 주식과 금융상품 정보를 통합 제공함.",
+          "이달 17일부터 달러 관련 금융상품 문의 시 달러 채권형 펀드, ETF, 미국 국채, 달러 RP를 상품군별로 분류해 보여주며 발행어음 상품도 추가할 예정임.",
+          "개편된 챗봇은 투자자의 주요 질문에 보다 상세하고 체계적인 금융상품 정보를 제공하는 점이 핵심 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612300231O",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "유럽 주식시장 올해 상승세…Stoxx 600 12%, FTSE 100 11% ↑",
+        "source": "뉴시스",
+        "pubDate": "2026-12-30",
+        "pubTime": "20:17 KST",
+        "publishedAt": "2026-12-30T20:17:31+09:00",
+        "summary": [
+          "유럽 주식시장은 연초대비 Stoxx 600 지수가 12%, FTSE 100 지수가 11% 상승하며 30일에도 연속 상승세를 유지하고 있음.",
+          "Stoxx 600 지수는 17개국 주요 주식으로 구성되어 전체 유동 시가총액의 90%를 포괄하며 올해 9일 연속 상승세를 지속함.",
+          "유럽 증시는 11월에 세운 최고점을 향해 다시 도전하는 중이며, FTSE 100 지수는 이달 초 최고점 11,025포인트에 근접해 상승세의 지속 여부가 주목됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261230_0003930236",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[더벨][WM 풍향계] 한화증권, '토큰화MMF' 전담 TFT 꾸렸다",
+        "source": "더벨",
+        "pubDate": "2026-12-30",
+        "pubTime": "11:02 KST",
+        "publishedAt": "2026-12-30T11:02:00+09:00",
+        "summary": [
+          "[WM 풍향계] 한화증권, '토큰화MMF' 전담 TFT 꾸렸다",
+          "내년 2월 토큰증권 제도 시행에 맞춰 기관투자자 전용 상품을 내놓겠다는 방침이다",
+          "28일 금융투자업계에 따르면 한화증권은 최근 ‘기관전용 토큰화 MMF 출시 TFT’를 신설했다. TFT는 디지털 부문 직속으로 배치됐다"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612281500065960106216",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "바이셀스탠다드, CES 2027 참가…AI 접목 토큰화 모델 공개",
+        "source": "아시아경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "09:28 KST",
+        "publishedAt": "2026-12-30T09:28:00+09:00",
+        "summary": [
+          "바이셀스탠다드, CES 2027 참가…AI 접목 토큰화 모델 공개",
+          "토큰증권(STO) 플랫폼 '피스(PIECE)' 운영사 바이셀스탠다드가 미국 라스베이거스에서 열리는 'CES 2027'에",
+          "참가해 인공지능(AI) 기반의 해외용 서비스 시제품을 처음 선보인다. 바이셀스탠다드는 내년 1월6~9일(현지시간)"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://view.asiae.co.kr/article/2026123009283730687",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "생산적금융 간판 달고 연금신탁에 승진자 배치···정진완의 '투트랙' ...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "06:02 KST",
+        "publishedAt": "2026-12-31T06:02:00+09:00",
+        "summary": [
+          "하나증권은 기업금융 특화 영업점에 생산적금융 간판을 달고 지점장들을 집중 배치했다.",
+          "본부 부장 승진자의 절반을 연금신탁그룹에 발령하여 전략적 인력 운용을 실행했다.",
+          "기업금융 부문에서는 신규 거래기업 유치와 외환 영업 강화를 목표로 하는 투트랙 전략을 추진 중이다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612301813417841b4a7c6999c_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "캔디옵틱스, IBK벤처투자서 시리즈A 유치..국내 생산기지 구축",
+        "source": "머니투데이",
+        "pubDate": "2026-12-30",
+        "pubTime": "19:08 KST",
+        "publishedAt": "2026-12-30T19:08:00+09:00",
+        "summary": [
+          "캔디옵틱스가 IBK벤처투자로부터 시리즈A 투자를 성공적으로 유치함으로써 자금 확보에 성공함.",
+          "투자금은 R&D 역량 강화와 국내 생산기지 구축, 양산 기술 고도화에 활용될 예정임.",
+          "이번 투자를 통해 캔디옵틱스는 광학 솔루션 분야에서 기술 경쟁력 향상과 국내 제조 기반 강화라는 두 가지 관전 포인트가 부각됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/industry/2026/12/30/2026123016432698012",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "4대 금융, 1년간 '생산적 금융' 119조 공급",
+        "source": "한국경제",
+        "pubDate": "2026-12-30",
+        "pubTime": "17:32 KST",
+        "publishedAt": "2026-12-30T17:32:00+09:00",
+        "summary": [
+          "4대 금융, 1년간 '생산적 금융' 119조 공급",
+          "국내 4대 금융지주의 생산적 금융 공급 규모가 첫해부터 119조원에 이른 것으로 나타났다",
+          "2030년까지 공급하기로 한 자금의 3분의 1에 달한다. 가계대출 규제에 막힌 은행이 기업대출을 적극 늘린 데다 금융지주들도"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026123018291",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "‘예비 유니콘’ 망고부스트, 국민성장펀드 첫 외국계 투자처로…강남...",
+        "source": "이코노미스트",
+        "pubDate": "2026-12-30",
+        "pubTime": "10:40 KST",
+        "publishedAt": "2026-12-30T10:40:00+09:00",
+        "summary": [
+          "‘예비 유니콘’ 망고부스트, 국민성장펀드 첫 외국계 투자처로…강남",
+          "풀스택 인공지능(AI) 인프라 기업 망고부스트코리아(이하 망고부스트)가 국민성장펀드의 외국계 첫 투자",
+          "행사에 참여하는 등 글로벌 접점을 넓히고 있다. 국내에서는 차세대 네트워크와 현장형 AI 실증을"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://economist.co.kr/article/view/ecn202612300013",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "05:06 KST",
+        "publishedAt": "2026-12-31T05:06:00+09:00",
+        "summary": [
+          "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도",
+          "2027년 기준금리 추가 인상을 지지했으며, 일각에서는 0.25%포인트가 아닌 0.5%포인트 인상 필요성도 언급된 것으로 나타났다",
+          "30일(현지 시간) 공개된 12월 연방공개시장위원회(FOMC) 의사록에 따르면, 연준은 지난 8"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930356",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요...",
+        "source": "한국경제",
+        "pubDate": "2026-12-31",
+        "pubTime": "00:38 KST",
+        "publishedAt": "2026-12-31T00:38:00+09:00",
+        "summary": [
+          "엔비디아 최고경영자 젠슨 황이 경영 일선에 복귀한 가운데, 엔비디아의 AI 독점이 흔들리는 상황이 포착됨.",
+          "시장조사업체 욜그룹에 따르면 할라페뇨가 엔비디아 블랙웰급 GPU와 비교한 추론 효율성 측면에서 경쟁력을 갖추고 있음.",
+          "고객들이 엔비디아를 대신해 구글과 AMD로 눈을 돌리는 현상은 향후 AI 시장 경쟁 구도에 영향을 미칠 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/202612312332i",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "달러·원 환율, 1334원대로 상승…美 FOMC 의사록 앞두고 강달러",
+        "source": "뉴스1",
+        "pubDate": "2026-12-30",
+        "pubTime": "09:23 KST",
+        "publishedAt": "2026-12-30T09:23:00+09:00",
+        "summary": [
+          "달러·원 환율이 미국 연방공개시장위원회(FOMC) 의사록 공개를 앞두고 1334원대로 상승하였음.",
+          "시장에서는 내년 1월에 연준이 기준금리를 0.25%포인트 인상할 가능성을 85% 반영하는 등 추가 긴축 강도에 주목하고 있음.",
+          "글로벌 금융시장은 미국의 공습 이후 쿠바의 군사적 대응 자제로 인해 미묘한 안정 국면에 들어갔으며 강달러 영향이 지속되고 있음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/market-exr/6402609",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
