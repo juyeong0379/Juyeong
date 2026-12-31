@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 06:38 KST",
+  "generated_at": "2026-12-31 10:55 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -631,6 +631,25 @@
     "growthfund": [
       {
         "top": true,
+        "headline": "[Invest]국민성장펀드 붙어도 안 팔린 LIG D&A 우선주…신한은 영구채부...",
+        "source": "인베스트조선",
+        "pubDate": "2026-12-31",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2026-12-31T07:02:00+09:00",
+        "summary": [
+          "국민성장펀드는 LIG D&A 우선주 유상증자 참여를 검토했으나 아직 결정을 내리지 않아 자금 집행이 지연되고 있음.",
+          "국민성장펀드가 출자 결정을 한 지 반년이 넘었음에도 우선주 인수는 완료되지 않은 상태임.",
+          "신한은 LIG D&A 우선주 대신 신속하게 영구채에 자금을 먼저 집행하여 투자 방향에 차별화를 보임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080114.html",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "‘예비 유니콘’ 망고부스트, 국민성장펀드 첫 외국계 투자처로…강남...",
         "source": "이코노미스트",
         "pubDate": "2026-12-30",
