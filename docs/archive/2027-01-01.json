@@ -1,0 +1,621 @@
+{
+  "generated_at": "2027-01-01 11:09 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [
+    {
+      "id": "report-1",
+      "title": "2026년 10월 금융시장 동향",
+      "source": "한국은행",
+      "date": "2026-11-11",
+      "url": "https://www.bok.or.kr/portal/bbs/P0002017/view.do?menuNo=200365&nttId=11066469",
+      "type": "금융시장 보고서",
+      "related_article_urls": [
+        "https://www.edaily.co.kr/News/Read?newsId=03453846645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.edaily.co.kr/News/Read?newsId=03758886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "https://www.hankyung.com/article/2026123139791",
+        "https://www.newsis.com/view/NISX20261231_0003931159",
+        "https://www.sedaily.com/article/20133265?ref=naver"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "中디스플레이 부품주 상장 첫날 400% 폭등…공모가 5배 넘어",
+        "source": "이데일리",
+        "pubDate": "2026-12-31",
+        "pubTime": "15:37 KST",
+        "publishedAt": "2026-12-31T15:37:00+09:00",
+        "summary": [
+          "중국 정밀 광학부품업체 신쥐훙이 베이징증권거래소 상장 첫날 공모가 대비 169% 상승한 199.97위안에 거래됨.",
+          "이번 IPO를 통해 조달한 자금은 허페이와 충칭 생산시설 확충 등에 투입될 계획임.",
+          "상장 첫날 부품주의 가격 급등은 중국 디스플레이 산업에 대한 투자자들의 높은 관심과 기대를 반영함."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03191446645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "아이텍, 900억 유상증자…\"넥스플렉스 인수 속도 높인다\"",
+        "source": "머니투데이",
+        "pubDate": "2026-12-31",
+        "pubTime": "14:53 KST",
+        "publishedAt": "2026-12-31T14:53:00+09:00",
+        "summary": [
+          "아이텍이 넥스플렉스 인수 출자금 마련과 차입금 상환을 위해 900억 원 규모의 주주배정 후 실권주 일반공모 유상증자를 추진함.",
+          "발행 예정 신주는 2843만6000주이며, 발행가는 25% 할인율이 적용된 수준임.",
+          "이번 유상증자를 통해 아이텍은 넥스플렉스 인수에 속도를 높이고 재무 건전성을 확보할 것으로 기대됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/stock/2026/12/31/2026123114454215123",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[THE COMPASS] ‘상장폐지 기로’ 이화공영, 수주잔고 78% 차지 ‘연성대...",
+        "source": "한국금융신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "14:04 KST",
+        "publishedAt": "2026-12-31T14:04:00+09:00",
+        "summary": [
+          "이화공영은 상장폐지 개선기간을 거치며 9개월간 개선 조치를 진행 중임이 확인됨.",
+          "잔여 수주잔고의 약 78%가 연성대 핵심 사업장 계약으로 구성되어 있는 점이 구체적 배경임.",
+          "한국거래소 코스닥시장위원회의 개선기간 지정은 향후 상장폐지 여부 결정에 중대한 영향을 미칠 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612311400279318a837df6494_18",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [
+      {
+        "top": true,
+        "headline": "치솟던 금리 꺾였다…판 바뀐 회사채 연초효과 [크레딧 시그널]",
+        "source": "이데일리",
+        "pubDate": "2026-12-31",
+        "pubTime": "19:07 KST",
+        "publishedAt": "2026-12-31T19:07:00+09:00",
+        "summary": [
+          "치솟던 금리 꺾였다…판 바뀐 회사채 연초효과 [크레딧 시그널]",
+          "이에 따라 AA-등급 스프레드(국고채와 회사채 간 금리 차이)는 68.6bp에서 65.1bp로 좁혀졌다",
+          "생성형 인공지능(AI)로 제작한 인포그래픽. 금리 뛰자 쪼그라든 연초효과…올해 말엔 ‘정반대’ 1년 전 이맘때는"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03758886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "산은·기업은행, 금융취약계층 지원에 118억 기부…민생지킴크레딧 재원 활용",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "13:59 KST",
+        "publishedAt": "2026-12-31T13:59:08+09:00",
+        "summary": [
+          "한국산업은행과 IBK기업은행이 금융취약계층 지원을 위해 총 118억원을 기부하는 협약식을 개최함.",
+          "산은은 39억원, 기업은행은 79억원을 각각 기부하며, 기부금 전액은 서금원의 '민생지킴크레딧' 재원으로 활용될 예정임.",
+          "민생지킴크레딧은 금융취약계층에 장기·저금리 긴급 생계자금을 지원하고 경제적 재기를 돕는 정책서민금융상품임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931159",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "ma": [
+      {
+        "top": true,
+        "headline": "프랜차이즈M&A거래소, 2026년 외식 M&A 시장 결산…신규 매물 6곳 공개",
+        "source": "머니투데이",
+        "pubDate": "2026-12-31",
+        "pubTime": "18:09 KST",
+        "publishedAt": "2026-12-31T18:09:00+09:00",
+        "summary": [
+          "프랜차이즈M&A거래소, 2026년 외식 M&A 시장 결산…신규 매물 6곳 공개",
+          "프랜차이즈 전문 자문사 프랜차이즈M&A거래소는 올해 기사와 유튜브 채널 '프랜차이즈M&A거래소,FMX'에",
+          "신규 출점을 준비하고 있으며 브랜드 전체 매각과 전략적 투자(SI) 유치를 함께 검토 중이다. E사는 커피"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.mt.co.kr/industry/2026/12/31/2026123114022927276",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하이브 '백상대상' 주관사 HLL중앙 인수 추진, 우선협상대상자로 뽑혀",
+        "source": "비즈니스포스트",
+        "pubDate": "2026-12-31",
+        "pubTime": "17:32 KST",
+        "publishedAt": "2026-12-31T17:32:00+09:00",
+        "summary": [
+          "하이브 '백상대상' 주관사 HLL중앙 인수 추진, 우선협상대상자로 뽑혀",
+          "<하이브> 매각 가격이나 인수 조건 등은 정해지지 않았다. HLL중앙은 중앙그룹의 계열사다. 엘르",
+          "다만 HLL중앙의 모회사인 콘텐트리중앙이 기업회생 절차를 밟고 있어 매각 본계약이 체결되더라도 회생법원의 허가가"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455729",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "'70조→35조→17조' M&A 22년 최저...내년 반전 카드는[마켓인]",
+        "source": "이데일리",
+        "pubDate": "2026-12-31",
+        "pubTime": "17:11 KST",
+        "publishedAt": "2026-12-31T17:11:00+09:00",
+        "summary": [
+          "70조→35조→17조' M&A 22년 최저...내년 반전 카드는[마켓인]",
+          "올해 국내 인수합병(M&A) 거래액이 고금리와 규제 부담 속에 17조원에 그치며 22년 만에 최저를 기록했다",
+          "국내 기업 대상 M&A 거래액은 잔금납입 완료를 기준으로 17조83억원으로 집계됐다. 지난해 35조9147억원에"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03453846645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [
+      {
+        "top": true,
+        "headline": "손보사 부동산PF 부실채권 비율 반년 새 1.8배…생보사의 3.5배",
+        "source": "아주경제",
+        "pubDate": "2026-12-31",
+        "pubTime": "15:32 KST",
+        "publishedAt": "2026-12-31T15:32:00+09:00",
+        "summary": [
+          "손해보험사의 부동산 프로젝트파이낸싱(PF) 대출 고정이하여신비율이 9월 말 기준 4.73%로 지난 3월 말 2.63%에서 1.8배 상승했다.",
+          "고정이하여신비율은 금융건전성 분류 중 부실채권 비율로 손보사의 수치는 생명보험사의 3.5배에 이른다.",
+          "한국은행 금융안정보고서에 따른 이 지표 상승은 손보사의 부동산PF 대출 부실 위험 증가와 금융권 내 관련 자산 건전성에 대한 우려를 반영한다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.ajunews.com/view/20261231135005709",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "infra": [
+      {
+        "top": true,
+        "headline": "[신년사]기후장관 \"역대 최대 해상풍력 착공…12차 전기본에 재생·원전...",
+        "source": "뉴시스",
+        "pubDate": "2027-01-01",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2027-01-01T06:00:00+09:00",
+        "summary": [
+          "기후에너지환경부 김성환 장관이 올해 역대 최대 규모의 GW급 해상풍력 착공 계획을 밝힘.",
+          "기후장관은 12차 전력수급기본계획에 재생에너지와 원자력 발전을 포함해 추진할 뜻을 명확히 함.",
+          "제도·금융·기술 원스톱 지원을 통해 누구나 발전사업 참여와 햇빛소득을 누릴 수 있도록 한다는 점이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931519",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "hana": [
+      {
+        "top": true,
+        "headline": "하나금융 함영주 \"Hana DNA 정착 원년…포용·디지털·혁신·초격차\"",
+        "source": "뉴스1",
+        "pubDate": "2027-01-01",
+        "pubTime": "05:15 KST",
+        "publishedAt": "2027-01-01T05:15:00+09:00",
+        "summary": [
+          "함영주 하나금융그룹 회장은 2027년을 그룹의 새로운 경영 DNA인 'Hana DNA'를 정착시키는 원년으로 선언함.",
+          "'Hana DNA'는 포용, 디지털, 혁신, 초격차의 가치를 중심으로 모든 관계사가 하나의 방향 아래 실행력을 높이는 전략임.",
+          "그룹 내 전사적 실행력 강화를 통해 'Hana DNA' 확산이 금융그룹의 지속 성장과 경쟁력 확보에 미칠 영향이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.news1.kr/finance/general-finance/6404613",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "새해 대출 숨통 트이나…하나은행, 5일부터 신용대출 1억 한도 푼다",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "10:24 KST",
+        "publishedAt": "2026-12-31T10:24:49+09:00",
+        "summary": [
+          "하나은행이 1월 5일부터 신용대출 최대 한도를 차주의 연소득 범위 내로 완화함으로써 대출 한도 정책에 변화를 도입함.",
+          "기존 1억원이었던 신용대출 한도와 5000만원으로 제한했던 마이너스통장 한도를 연소득 범위 내로 각각 확대하는 조치를 시행함.",
+          "새해 가계대출 관리 목표의 재설정을 배경으로 은행권 전반에 걸쳐 대출 문턱이 낮아져 가계대출 증가세 완화에 관건이 될 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930865",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "하나은행, 두나무 5대주주 유지…투자금 1조 어디로 가나",
+        "source": "연합인포맥스",
+        "pubDate": "2026-12-31",
+        "pubTime": "08:14 KST",
+        "publishedAt": "2026-12-31T08:14:00+09:00",
+        "summary": [
+          "(서울=연합인포맥스) 유수진 기자 = 네이버파이낸셜의 두나무 인수합병(M&A) 계획이 무산되며 하나은행은 두나무의 5대주주 지위를 계속 유지하게 됐다",
+          "사실상 합병 성사를 전제로 두나무에 태운 조단위 투자금도 장기간 묶일 거란 전망이 나온다",
+          "하나은행은 지난 6월 1조33억원을 투자해 두나무 지분 228만4천주를 인수했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452009",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "peer": [
+      {
+        "top": true,
+        "headline": "2026년 망신당한 증권사들 “새해 코스피 4000~9300 사이”",
+        "source": "중앙일보",
+        "pubDate": "2027-01-01",
+        "pubTime": "00:01 KST",
+        "publishedAt": "2027-01-01T00:01:00+09:00",
+        "summary": [
+          "2027년 코스피 향방을 놓고 증권사들의 전망이 극명하게 엇갈리고 있다",
+          "2026년 코스피가 극심한 변동성을 보이면서 증권사들의 새해 코스피 전망 범위도 크게 벌어졌다",
+          "31일 금융투자업계에 따르면 국내 주요 증권사 16곳이 제시한 올해 코스피 예상 범위의 최하단은 4000, 최상단은 9300이다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.joongang.co.kr/article/25492558",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "황성엽 금투협회장 “생산적 금융 위한 증권사 규제 개선”",
+        "source": "서울경제",
+        "pubDate": "2026-12-31",
+        "pubTime": "17:47 KST",
+        "publishedAt": "2026-12-31T17:47:00+09:00",
+        "summary": [
+          "황성엽 금융투자협회 회장이 내년 생산적 금융 활성화를 위한 증권사 규제 개선과 퇴직연금 운용체계 개편을 중점 과제로 제시했다",
+          "황 회장은 금융투자업계의 생산적 금융 역량을 강화하기 위해 증권사의 법인지급결제 허용을 건의하고 종합투자계좌(IMA)와 발행어음 제도를 고도화할 방침이다",
+          "순자본비율(NCR) 규제를 합리화하고 금융지주 계열 증권사에 적용되는 이중 규제를 해소하는 데에도 힘을 쏟기로 했다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.sedaily.com/article/20133265?ref=naver",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "\"원금 보전하고 이자까지\"…IMA·발행어음 인기몰이",
+        "source": "한국경제",
+        "pubDate": "2026-12-31",
+        "pubTime": "16:41 KST",
+        "publishedAt": "2026-12-31T16:41:00+09:00",
+        "summary": [
+          "종합투자계좌(IMA)는 증권사가 고객 돈을 기업대출, 회사채 등에 굴려 수익을 내는 상품이다",
+          "금융투자협회에 따르면 2026년 9월 말 기준 한국투자증권과 NH투자증권, 미래에셋증권이 운용하는 IMA 14개의 순자산총액은 4조3196억원이다",
+          "1호 상품의 누적 수익률은 미래에셋증권이 9.15%, 한국투자증권은 3.03%, NH투자증권은 1.63%였다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankyung.com/article/2026123139791",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "sto": [
+      {
+        "top": true,
+        "headline": "[신년사] 이동철 여신협회장 “스테이블코인·AI 에이전트 결제, 새로운...",
+        "source": "전자신문",
+        "pubDate": "2026-12-31",
+        "pubTime": "20:10 KST",
+        "publishedAt": "2026-12-31T20:10:00+09:00",
+        "summary": [
+          "이동철 여신금융협회장이 2027년 신년사에서 디지털 금융 혁신을 통한 새로운 성장 기회 창출을 강조함.",
+          "스테이블코인과 AI 에이전트 결제 등 최신 디지털 금융 기술이 여신금융협회의 미래 성장동력으로 부각됨.",
+          "여신금융협회의 핵심 과제로 미래 성장동력 확보가 지정되며, 디지털 금융 혁신의 영향과 추진 방향이 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20261231000162",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "이동철 여신협회장 \"AI·스테이블코인 시대 대비…여전업 규제 개선\"[신년사]",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "11:37 KST",
+        "publishedAt": "2026-12-31T11:37:40+09:00",
+        "summary": [
+          "여신금융협회 이동철 회장은 AI 에이전트 결제와 스테이블코인 시대에 대응해 여전업 규제 개선과 디지털 금융 혁신 추진을 강조함.",
+          "여신금융업계는 카드사의 종합금융플랫폼 도약 지원, 스테이블코인 제도화 법적 근거 마련, AI 결제 인프라 검증 및 공동 기준 마련 계획을 구체화함.",
+          "리스·할부금융업 규제 합리화와 사업영역 확대, 혁신금융서비스 발굴을 통한 사업 다각화와 수익원 확충이 올해 핵심 추진 과제로 제시됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931021",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "코스닥 체질 개선·토큰증권법 시행…새해 자본시장 정책 어디로",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "11:35 KST",
+        "publishedAt": "2026-12-31T11:35:00+09:00",
+        "summary": [
+          "코스닥 체질 개선·토큰증권법 시행…새해 자본시장 정책 어디로",
+          "내년 2월부터는 토큰증권(STO) 제도가 시행된다. 초기에는 조각투자 상품을 중심으로 시장이 형성되고,",
+          "향후 주식·채권 등으로 토큰화 대상이 확대될 전망이다. 경영권 거래 과정에서 일반주주 보호를 강화하는"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931031",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "productive": [
+      {
+        "top": true,
+        "headline": "배당세 '0원' 생산적금융 ISA 출시…증권가 1000만 고객 유치전 예고",
+        "source": "뉴스핌",
+        "pubDate": "2027-01-01",
+        "pubTime": "06:00 KST",
+        "publishedAt": "2027-01-01T06:00:00+09:00",
+        "summary": [
+          "올해 상반기 생산적금융 개인종합자산관리계좌(ISA)가 출시되어 배당소득세 부담을 경감하는 금융상품이 도입됨.",
+          "연봉 5000만원인 청년 직장인이 ISA에 2000만원을 납입해 연 5% 배당수익을 올릴 경우, 일반 주식계좌 대비 연간 약 48만원의 세금 절감 효과를 기대할 수 있음.",
+          "정부의 ISA 출시와 관련해 증권사들이 약 1000만 고객 유치 경쟁에 나설 예정이며, 배당세 절감이 투자 활성화와 고객 확보의 주요 요인으로 작용할 전망임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newspim.com/news/view/20261231000632",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "[공공기관 지방이전] 한국벤처투자 지방이전 철회 총력…광화문 집회 참...",
+        "source": "딜사이트",
+        "pubDate": "2026-12-31",
+        "pubTime": "17:32 KST",
+        "publishedAt": "2026-12-31T17:32:00+09:00",
+        "summary": [
+          "한국벤처투자 임직원들이 정부의 2차 공공기관 지방이전에 반발해 광화문에서 대규모 집회에 연대하며 철회 총력전을 벌임.",
+          "한국벤처투자는 모태펀드 운용기관으로, 벤처캐피털의 90%가 강남에 집중된 상황에서 대전 이전이 확정돼 집회와 퇴사 우려가 커지고 있음.",
+          "대전행 확정에 따른 집회 연대 및 임직원의 퇴사 우려가 확산되면서 공공기관 지방이전 정책의 영향과 향후 대응이 중요한 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/175700",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "생산적금융 ISA 신설…고배당기업 현금배당 분리과세 [새해 달라지는 것...",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "10:07 KST",
+        "publishedAt": "2026-12-31T10:07:00+09:00",
+        "summary": [
+          "생산적금융 개인종합자산관리계좌(ISA)가 신설되어 새로운 금융상품 투자 기회가 마련됨을 알림.",
+          "기업성장집합투자기구(BDC)는 자산의 60% 이상을 벤처 및 혁신기업에 투자하는 공모펀드이며, 내년부터는 해당 기구에 투자해 얻은 배당소득 1억원 한도 내에서 9% 분리과세가 적용됨.",
+          "BDC에 투자한 고배당기업의 현금배당에 대한 분리과세 도입으로 투자자들의 세제 혜택 증대와 투자 유인 강화가 예상됨."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930362",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [
+      {
+        "top": true,
+        "headline": "국민성장펀드 200조로 확대…우주항공·양자도 지원",
+        "source": "이데일리",
+        "pubDate": "2026-12-31",
+        "pubTime": "10:04 KST",
+        "publishedAt": "2026-12-31T10:04:00+09:00",
+        "summary": [
+          "국민성장펀드 200조로 확대…우주항공·양자도 지원",
+          "새해부터 첨단전략산업 육성을 위한 국민성장펀드 운용규모가 5년간 150조원에서 200조원으로 확대된다",
+          "자금 지원 대상에 우주항공과 양자산업이 추가되고, 고금리 대출로 경영난을 겪는 기업에 대한 특례보증도"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02273046645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "other": [
+      {
+        "top": true,
+        "headline": "美 반도체 규제 앞두고 드러난 中 약점…외국산 장비 의존 여전",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "14:21 KST",
+        "publishedAt": "2026-12-31T14:21:10+09:00",
+        "summary": [
+          "미국이 내년 1월 1일부터 중국에 대한 첨단 반도체 제조장비의 수출과 유지보수를 규제하는 '수출통제 현대화법'을 시행할 예정이다.",
+          "중국 반도체 업체들은 일본산 장비에 크게 의존하며, 외국산 장비 교체 비용 상승과 부족한 부품 확보를 위해 중고 장비 분해 사례도 발생하고 있다.",
+          "이번 미국과 동맹국의 규제로 중국 반도체 공장은 기술 지원 제한으로 생산 효율 저하와 공장 증설 지연이 우려되고 있다."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931181",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "현대차그룹, 엔비디아·테슬라·애플 출신 대거 영입…빅테크 인재로 '미래차 진용' 구축",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "11:41 KST",
+        "publishedAt": "2026-12-31T11:41:12+09:00",
+        "summary": [
+          "현대자동차그룹이 올해 테슬라, 엔비디아, 애플 등 글로벌 빅테크 출신 임원·리더급 인재 10여명을 대거 영입하며 미래차 전환에 속도를 냈음을 확인.",
+          "전통 완성차 전문가 중심 외부 충원에서 소프트웨어와 인공지능(AI) 인력 중심으로 기조를 전환해 첨단차플랫폼 본부장, 자율주행, AI 실무 리더, 사이버 보안 및 AI 전환 전문가 등을 배치했다.",
+          "현대차그룹이 빅테크 인재를 중심으로 SDV(소프트웨어 중심 차량) 풀스택 진용을 구축한 점과 자율주행 및 미래차 핵심 분야에 집중하는 전략적 변화가 관전 쟁점임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930950",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "中, 美 반도체 규제에 '단계적 보복' 무게…\"희토류 외에도 선택지 많아\"",
+        "source": "뉴시스",
+        "pubDate": "2026-12-31",
+        "pubTime": "10:53 KST",
+        "publishedAt": "2026-12-31T10:53:14+09:00",
+        "summary": [
+          "중국이 미국의 첨단 AI 반도체 및 반도체 제조장비 수출규제 강화에 단계적인 보복 조치를 준비 중임을 전망됨.",
+          "중국은 초기 보복으로 미국산 농산물 구매 규모 조정과 핵심광물 수출 제한 등 낮은 수위의 대응을 계획하고 있으며, 미국의 법 집행 강도에 따라 보복 수위를 조절할 예정임.",
+          "미국의 반도체 수출통제 법안이 상·하원을 만장일치로 통과했고, 중국은 법 발효 후 경고 신호 및 실질적 대응을 시사하는 등 미중 긴장감 고조가 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930757",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
