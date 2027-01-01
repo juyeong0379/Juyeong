@@ -1,0 +1,218 @@
+{
+  "generated_at": "2027-01-02 06:31 KST",
+  "last_edition": "0730",
+  "editions_completed": [
+    "0730"
+  ],
+  "reports": [],
+  "sections": [
+    {
+      "key": "ecm",
+      "no": "01",
+      "emoji": "📈",
+      "label": "ECM",
+      "desc": "IPO·유상증자·메자닌·블록딜"
+    },
+    {
+      "key": "corp",
+      "no": "02",
+      "emoji": "🏦",
+      "label": "기업금융",
+      "desc": "DCM·회사채·기업자금 조달"
+    },
+    {
+      "key": "ma",
+      "no": "03",
+      "emoji": "🤝",
+      "label": "M&A·인수금융",
+      "desc": "M&A·경영권 매각·PEF·인수금융"
+    },
+    {
+      "key": "re",
+      "no": "04",
+      "emoji": "🏢",
+      "label": "부동산",
+      "desc": "부동산PF·리츠·상업용부동산"
+    },
+    {
+      "key": "infra",
+      "no": "05",
+      "emoji": "⚡",
+      "label": "인프라",
+      "desc": "데이터센터·전력·재생에너지·민자사업"
+    },
+    {
+      "key": "hana",
+      "no": "06",
+      "emoji": "🏛️",
+      "label": "하나금융그룹",
+      "desc": "하나금융지주·하나은행·하나증권 IB"
+    },
+    {
+      "key": "peer",
+      "no": "07",
+      "emoji": "🏙️",
+      "label": "경쟁사",
+      "desc": "국내외 금융사 IB 전략·주선 경쟁"
+    },
+    {
+      "key": "sto",
+      "no": "08",
+      "emoji": "🔗",
+      "label": "STO",
+      "desc": "토큰증권·디지털증권 제도 및 인프라"
+    },
+    {
+      "key": "productive",
+      "no": "09",
+      "emoji": "🌱",
+      "label": "생산적금융",
+      "desc": "모험자본·성장산업·생산적금융 정책"
+    },
+    {
+      "key": "growthfund",
+      "no": "10",
+      "emoji": "🏦",
+      "label": "국민성장펀드",
+      "desc": "국민성장펀드 정책·조성·투자·집행·운용·출자"
+    },
+    {
+      "key": "other",
+      "no": "11",
+      "emoji": "🌍",
+      "label": "기타",
+      "desc": "글로벌 경제·산업·정책·AI 및 지정학적 핵심 이슈"
+    }
+  ],
+  "categories": {
+    "ecm": [
+      {
+        "top": true,
+        "headline": "일론 머스크 순자산 1260조원 '1위'…AI·IPO 열풍 속 부호 지형 요동",
+        "source": "한국일보",
+        "pubDate": "2027-01-01",
+        "pubTime": "15:25 KST",
+        "publishedAt": "2027-01-01T15:25:00+09:00",
+        "summary": [
+          "일론 머스크의 순자산이 1260조원으로 글로벌 부호 1위에 올랐음을 확인.",
+          "인공지능 투자 열풍과 대형 기업공개(IPO)가 글로벌 부호 지형 변화의 배경임.",
+          "앤트로픽 IPO 성공으로 공동창업자 7명이 1인당 약 290억 달러 자산을 증대시킨 것이 주요 영향임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.hankookilbo.com/news/article/A2027010115100003774?did=NA",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "코스닥 새내기주 25곳 '반토막'…공모 흥행도 무색",
+        "source": "딜사이트",
+        "pubDate": "2027-01-01",
+        "pubTime": "08:02 KST",
+        "publishedAt": "2027-01-01T08:02:00+09:00",
+        "summary": [
+          "2026년 코스닥에 상장한 새내기주 25곳이 주가가 반토막 나는 현상을 겪고 있음",
+          "한 코스닥 상장사 IR 관계자는 주가 하락에 따른 부담이 크며 내년 주가 부양을 주요 사업 목표로 삼고 있다고 설명함",
+          "2026년 상장 기업들의 공모 흥행에도 불구하고 주가 부진이 지속되어 기업의 장기 성장 전략에 영향을 주는 점이 관전 쟁점임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://dealsite.co.kr/articles/175680",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "corp": [],
+    "ma": [
+      {
+        "top": true,
+        "headline": "장현국 원 대표 “적극적 M&A로 AI·블록체인 대전환 선도”",
+        "source": "전자신문",
+        "pubDate": "2027-01-01",
+        "pubTime": "13:03 KST",
+        "publishedAt": "2027-01-01T13:03:00+09:00",
+        "summary": [
+          "장현국 원 대표가 올해 적극적인 인수합병(M&A)을 통해 AI와 블록체인 중심 사업 확장 계획을 발표함",
+          "현재 기술 발전 속도가 예상보다 빨라지고 있어 개인과 기업의 준비 상태 및 대응 역량이 중요한 배경임",
+          "M&A 전략에 따른 AI·블록체인 대전환 선도가 기업 경쟁력 확보와 시장 변화 대응의 주요 관전 쟁점임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.etnews.com/20270101000075",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "주식회사 원 장현국 대표 \"AI와 블록체인에 진심...적극적인 M&A 추진\"",
+        "source": "동아일보",
+        "pubDate": "2027-01-01",
+        "pubTime": "09:56 KST",
+        "publishedAt": "2027-01-01T09:56:00+09:00",
+        "summary": [
+          "주식회사 원(이하 원) 장현국 대표가 2027년 신년사를 통해 원스토어의 흑자 전환과 적극적인 인수합병(M&A)을 예고했다",
+          "한편 원은 지난해 6월 원스토어를 인수한 데 이어 11월 넥써쓰에서 주식회사 원으로 사명을 변경했다",
+          "같은 달 30일 장 대표는 특수관계인 지분을 포함해 16.26%의 지분율을 확보하며 원의 최대주주에 올랐다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://game.donga.com/125815/",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "re": [],
+    "infra": [],
+    "hana": [],
+    "peer": [],
+    "sto": [],
+    "productive": [
+      {
+        "top": true,
+        "headline": "[새해 달라지는 것] 생산적금융 ISA 상반기 출시…연 4.5% 민생지킴크레...",
+        "source": "동아일보",
+        "pubDate": "2027-01-01",
+        "pubTime": "08:01 KST",
+        "publishedAt": "2027-01-01T08:01:00+09:00",
+        "summary": [
+          "정부가 국내 주식·펀드 등에 투자해 얻은 이자와 배당금에 세금을 물리지 않는 ‘생산적금융 개인종합자산관리계좌(ISA)’를 올해 상반기 중 출시할 계획이다",
+          "생산적금융 ISA의 납입 한도는 연간 2000만 원, 총 2억원이다",
+          "저신용자 대출 문턱 낮아진다…연 4.5% ‘민생지킴크레딧’ 출시 긴급 자금이 필요한 저신용자를 위해 대출 문턱을 낮춘 정책서민금융 상품 ‘민생지킴크레딧’이 출시된다"
+        ],
+        "summary_mode": "source_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.donga.com/news/Economy/article/all/20270101/135301043/2",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
+    "growthfund": [],
+    "other": [
+      {
+        "top": true,
+        "headline": "'-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+        "source": "이데일리",
+        "pubDate": "2027-01-01",
+        "pubTime": "16:08 KST",
+        "publishedAt": "2027-01-01T16:08:00+09:00",
+        "summary": [
+          "-30% 엔비디아' 사방서 곡소리인데...\"더 사라\"는 이유",
+          "(사진=로이터 연합뉴스) 1일 미국 경제매체 마켓워치에 따르면 금융정보업체 팩트셋 집계 결과 엔비디아",
+          "올해 엔비디아의 주가 향방은 글로벌 AI 인프라 투자 확대에 따른 반도체 수요 지속 여부와 경쟁업체의 추격"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02214006648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ]
+  }
+}
