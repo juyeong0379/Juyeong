@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 06:31 KST",
+  "generated_at": "2027-01-02 11:12 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -125,7 +125,27 @@
         "editionLabel": "07:30"
       }
     ],
-    "corp": [],
+    "corp": [
+      {
+        "top": true,
+        "headline": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
+        "source": "연합뉴스",
+        "pubDate": "2027-01-02",
+        "pubTime": "07:01 KST",
+        "publishedAt": "2027-01-02T07:01:00+09:00",
+        "summary": [
+          "이번 주 AA급 이상 기업 4곳이 총 1조원 규모의 회사채 수요예측에 나서는 크레딧 발행이 진행됨",
+          "수요예측 흥행 시 발행 규모가 최대 1조9천500억원까지 증액될 수 있는 상황임",
+          "이번 행사는 새해 첫주 크레딧 발행과 CJ제일제당 등 기업들의 줄줄이 수요예측 일정이 예정되어 증권 시장의 관심사임"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20261231122700008?input=1195m",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      }
+    ],
     "ma": [
       {
         "top": true,
@@ -210,6 +230,44 @@
         "insight": "",
         "reporter": "",
         "url": "https://www.edaily.co.kr/News/Read?newsId=02214006648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치\"",
+        "source": "연합뉴스",
+        "pubDate": "2027-01-01",
+        "pubTime": "10:44 KST",
+        "publishedAt": "2027-01-01T10:44:54+09:00",
+        "summary": [
+          "월가, 올해 엔비디아 전망 '낙관'…\"자사주 확대 등 반전 조치",
+          "(서울=연합뉴스) 박상돈 기자 = 엔비디아 주가가 지난해 30% 가까이 내리며",
+          "2022년 이후 최악의 연간 성적을 냈지만, 미 월가에서는 올해"
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20270101033200009",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
+        "headline": "올해 국제유가 82달러로 하락 전망…공급과잉 예고",
+        "source": "연합뉴스",
+        "pubDate": "2027-01-01",
+        "pubTime": "09:48 KST",
+        "publishedAt": "2027-01-01T09:48:00+09:00",
+        "summary": [
+          "국제유가가 올해 82달러로 하락할 전망이며 공급과잉이 예고되고 있음.",
+          "지난해 중동 전쟁 및 호르무즈 해협 수송 차질로 브렌트유가 48.5%, WTI가 40.8% 상승하는 등 급등했음.",
+          "미국의 이란 공습 재개 검토 보도가 나와 브렌트유가 배럴당 90.33달러까지 상승하는 등 국제유가 변동성이 높음."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://www.yna.co.kr/view/AKR20270101028100009?input=1195m",
         "edition": "0730",
         "editionLabel": "07:30"
       }
