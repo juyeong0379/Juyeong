@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 11:51 KST",
+  "generated_at": "2027-01-02 11:57 KST",
   "last_edition": "0730",
   "editions_completed": [
     "0730"
@@ -88,6 +88,25 @@
     "ecm": [
       {
         "top": true,
+        "headline": "공모주투자자, 청약증거금 이용료 받는다",
+        "source": "딜사이트경제TV",
+        "pubDate": "2027-01-02",
+        "pubTime": "07:02 KST",
+        "publishedAt": "2027-01-02T07:02:00+09:00",
+        "summary": [
+          "공모주 청약증거금 이용료 부과가 시행되어 청약증거금의 비용 부담이 발생함을 알리는 변화가 감지됨.",
+          "공모주 청약증거금은 IPO 과정에서 매수대금 결제 담보로 사용되며, 청약일부터 환불일까지 별도로 관리되고 인출이 제한된다는 특징이 있음.",
+          "청약증거금 이용료 부과로 투자자들의 비용 부담 증가와 증거금 관리 방식 변화가 예상되어 투자자 반응 및 제도 정착 과정이 관전 포인트임."
+        ],
+        "summary_mode": "preview_digest",
+        "insight": "",
+        "reporter": "",
+        "url": "https://news.dealsitetv.com/articles/180709",
+        "edition": "0730",
+        "editionLabel": "07:30"
+      },
+      {
+        "top": false,
         "headline": "일론 머스크 순자산 1260조원 '1위'…AI·IPO 열풍 속 부호 지형 요동",
         "source": "한국일보",
         "pubDate": "2027-01-01",
